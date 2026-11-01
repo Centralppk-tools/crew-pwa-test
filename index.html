@@ -12463,6 +12463,17 @@
             return 'С этим табельным зарегистрировано несколько сотрудников. Войдите по Email.';
         }
         if (code === 'employee_not_found') return 'Сотрудник не найден.';
+        if (code === 'email_taken') return 'Этот email уже зарегистрирован. Попробуйте войти или восстановить пароль.';
+        if (code === 'account_already_registered') {
+            return 'Аккаунт на этом устройстве уже есть. Войдите по email или восстановите пароль.';
+        }
+        if (code === 'sync_user_id_taken') {
+            return 'Профиль устройства уже создан. Войдите по email или восстановите пароль.';
+        }
+        if (code === 'tab_number_taken') return 'Табельный номер уже привязан к другому аккаунту.';
+        if (code === 'weak_password') return 'Пароль не короче 6 символов.';
+        if (code === 'invalid_email') return 'Укажите корректный email.';
+        if (code === 'register_failed') return 'Не удалось создать аккаунт. Попробуйте позже.';
         if (code === 'invalid_sync_user_id') {
             return 'Сбой идентификатора устройства. Обновите страницу и попробуйте снова.';
         }
@@ -12473,6 +12484,10 @@
             return 'Сервер входа временно недоступен. Попробуйте через минуту.';
         }
         if (err && err.payload && err.payload.message) return err.payload.message;
+        if (String(code).startsWith('http_')) {
+            const status = code.replace('http_', '');
+            return `Ошибка сервера (${status}). Попробуйте позже.`;
+        }
         return err && err.message ? String(err.message) : 'Не удалось войти.';
     }
 
