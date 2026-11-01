@@ -262,14 +262,21 @@
 <div id="profileEmailBindModal" class="da-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="profileEmailBindTitle">
     <div class="da-modal-card">
         <h2 class="da-modal-title" id="profileEmailBindTitle">Привязка email</h2>
-        <p class="da-modal-hint">Email нужен для восстановления пароля и защиты аккаунта.</p>
+        <p class="da-modal-hint">Email и пароль нужны для входа с другого устройства и восстановления доступа.</p>
         <input type="email" id="profileEmailBindInput" class="user-auth-input" placeholder="name@example.com" autocomplete="email">
+        <input type="password" id="profileEmailBindPasswordInput" class="user-auth-input" placeholder="Пароль (не короче 6 символов)" autocomplete="new-password" minlength="6">
         <p id="profileEmailBindError" class="user-auth-error" role="alert"></p>
         <div class="da-modal-actions">
             <button type="button" class="user-auth-back" id="profileEmailBindCancel">Отмена</button>
             <button type="button" class="user-auth-btn da-modal-submit" id="profileEmailBindSave">Сохранить</button>
         </div>
     </div>
+</div>
+
+<div id="appEmailUpgradeBanner" class="app-email-upgrade-banner" hidden role="region" aria-label="Привязка email">
+    <p class="app-email-upgrade-banner__text">Привяжите email, чтобы не потерять смены и график при смене устройства</p>
+    <button type="button" class="app-email-upgrade-banner__action" id="appEmailUpgradeBtn">Привязать</button>
+    <button type="button" class="app-email-upgrade-banner__close" id="appEmailUpgradeDismiss" aria-label="Скрыть до следующего входа">×</button>
 </div>
 
 <nav class="bottom-tabbar" aria-label="Главная навигация">
@@ -650,7 +657,7 @@
             </div>
 
             <div class="profile-email-bind" id="profileEmailBindBanner" hidden>
-                <p class="profile-email-bind__text">Привяжите Email для защиты аккаунта и восстановления пароля</p>
+                <p class="profile-email-bind__text">Привяжите email, чтобы не потерять смены и график при смене устройства</p>
                 <button type="button" class="profile-email-bind__btn" id="profileEmailBindBtn">Привязать email</button>
             </div>
 
@@ -12338,22 +12345,77 @@
         return active?.dataset.authRoleReg === 'assistant' ? 'assistant' : 'machinist';
     }
 
+    function hasLocalShiftDataForEmailUpgrade() {
+        try {
+            const map = collectOfflineCalendarShiftsMap();
+            return Boolean(map && Object.keys(map).length > 0);
+        } catch (_) {
+            return false;
+        }
+    }
+
+    function needsEmailUpgradeCore() {
+        if (!window.DaCrewApi?.isEnabled?.()) return false;
+        if (window.DaAuthSession?.hasEmailOnAccount?.()) return false;
+        const tab = getLegacyLocalTab() || getAuthSessionTab();
+        if (!tab) return false;
+        return hasLocalShiftDataForEmailUpgrade();
+    }
+
+    function shouldOfferEmailUpgradeBanner() {
+        if (!needsEmailUpgradeCore()) return false;
+        try {
+            return sessionStorage.getItem('da_email_upgrade_banner_dismiss') !== '1';
+        } catch (_) {
+            return true;
+        }
+    }
+
+    function syncEmailUpgradeUi() {
+        const showTop = shouldOfferEmailUpgradeBanner();
+        const top = document.getElementById('appEmailUpgradeBanner');
+        if (top) top.hidden = !showTop;
+        document.body.classList.toggle('has-email-upgrade-banner', showTop);
+
+        const profileBanner = document.getElementById('profileEmailBindBanner');
+        if (profileBanner) {
+            let dismissed = false;
+            try {
+                dismissed = sessionStorage.getItem('da_email_upgrade_banner_dismiss') === '1';
+            } catch (_) { /* */ }
+            profileBanner.hidden = !(needsEmailUpgradeCore() && dismissed);
+        }
+    }
+
     function syncProfileEmailBindBanner() {
-        const banner = document.getElementById('profileEmailBindBanner');
-        if (!banner) return;
-        const show = window.DaCrewApi?.isEnabled?.()
-            && window.DaAuthSession?.getJwt?.()
-            && !window.DaAuthSession?.hasEmailOnAccount?.();
-        banner.hidden = !show;
+        syncEmailUpgradeUi();
+    }
+
+    function getProfileRegisterRolePayload() {
+        const raw = String(localStorage.getItem('depotPosition') || 'machinist').toLowerCase();
+        const roleKind = raw.includes('assist') ? 'assistant' : 'machinist';
+        return {
+            roleKind,
+            role: roleKind === 'assistant' ? 'assistant' : 'driver',
+        };
+    }
+
+    function dismissEmailUpgradeBannerForSession() {
+        try {
+            sessionStorage.setItem('da_email_upgrade_banner_dismiss', '1');
+        } catch (_) { /* */ }
+        syncEmailUpgradeUi();
     }
 
     async function openProfileEmailBindPrompt() {
         const modal = document.getElementById('profileEmailBindModal');
         const input = document.getElementById('profileEmailBindInput');
+        const passInput = document.getElementById('profileEmailBindPasswordInput');
         const errEl = document.getElementById('profileEmailBindError');
         if (!modal || !input) return;
         if (errEl) errEl.textContent = '';
         input.value = '';
+        if (passInput) passInput.value = '';
         modal.classList.remove('hidden');
         input.focus();
     }
@@ -12364,20 +12426,58 @@
 
     async function submitProfileEmailBind() {
         const input = document.getElementById('profileEmailBindInput');
+        const passInput = document.getElementById('profileEmailBindPasswordInput');
         const errEl = document.getElementById('profileEmailBindError');
+        const saveBtn = document.getElementById('profileEmailBindSave');
         const email = String(input?.value || '').trim();
+        const password = String(passInput?.value || '');
         if (!email) {
             if (errEl) errEl.textContent = 'Укажите email.';
             return;
         }
+        if (password.length < 6) {
+            if (errEl) errEl.textContent = 'Пароль не короче 6 символов.';
+            return;
+        }
+        const tabNumber = normalizeTabNumber(getLegacyLocalTab() || getAuthSessionTab());
+        if (!tabNumber) {
+            if (errEl) errEl.textContent = 'Укажите табельный в профиле.';
+            return;
+        }
+        const syncUserId = typeof getOrCreateSyncUserId === 'function' ? getOrCreateSyncUserId() : '';
+        if (!syncUserId) {
+            if (errEl) errEl.textContent = 'Обновите страницу и попробуйте снова.';
+            return;
+        }
+        const { roleKind, role } = getProfileRegisterRolePayload();
+        const name = String(localStorage.getItem('depotFio') || 'Сотрудник').trim() || 'Сотрудник';
+        if (saveBtn) saveBtn.disabled = true;
+        if (errEl) errEl.textContent = '';
         try {
-            await window.DaAuthSession.bindEmail(email);
+            if (!window.DaAuthSession?.upgradeProfile) {
+                if (errEl) errEl.textContent = 'Сервис привязки недоступен. Обновите crew-api.';
+                return;
+            }
+            const authData = await window.DaAuthSession.upgradeProfile({
+                tab_number: tabNumber,
+                email,
+                password,
+                sync_user_id: syncUserId,
+                name,
+                role,
+            });
             closeProfileEmailBindModal();
-            showDaActionToast('Email привязан');
-            syncProfileEmailBindBanner();
+            await completeAuthSessionAfterApi(authData, {
+                toast: 'Email привязан',
+                roleKind,
+                role,
+            });
+            syncEmailUpgradeUi();
         } catch (err) {
-            const msg = err?.payload?.message || 'Не удалось привязать email';
+            const msg = formatAuthLoginError(err);
             if (errEl) errEl.textContent = msg;
+        } finally {
+            if (saveBtn) saveBtn.disabled = false;
         }
     }
 
@@ -12474,6 +12574,7 @@
         if (code === 'weak_password') return 'Пароль не короче 6 символов.';
         if (code === 'invalid_email') return 'Укажите корректный email.';
         if (code === 'register_failed') return 'Не удалось создать аккаунт. Попробуйте позже.';
+        if (code === 'upgrade_profile_failed') return 'Не удалось привязать email. Попробуйте позже.';
         if (code === 'invalid_sync_user_id') {
             return 'Сбой идентификатора устройства. Обновите страницу и попробуйте снова.';
         }
@@ -12552,7 +12653,7 @@
             calendarRenderCalendar({ keepSelectedDay: true, skipConstructor: true });
         }
         void ensureWebPushSubscription(true);
-        syncProfileEmailBindBanner();
+        syncEmailUpgradeUi();
         if (opts.toast) showDaActionToast(opts.toast);
     }
 
@@ -12733,6 +12834,8 @@
             });
         });
         document.getElementById('profileEmailBindBtn')?.addEventListener('click', openProfileEmailBindPrompt);
+        document.getElementById('appEmailUpgradeBtn')?.addEventListener('click', openProfileEmailBindPrompt);
+        document.getElementById('appEmailUpgradeDismiss')?.addEventListener('click', dismissEmailUpgradeBannerForSession);
         document.getElementById('profileEmailBindCancel')?.addEventListener('click', closeProfileEmailBindModal);
         document.getElementById('profileEmailBindSave')?.addEventListener('click', submitProfileEmailBind);
         document.getElementById('profileEmailBindModal')?.addEventListener('click', (e) => {
@@ -12776,9 +12879,15 @@
             unlockAppAuth();
             void ensureWebPushSubscription();
             void ensureDepotTemplatesLoaded();
-            syncProfileEmailBindBanner();
+            syncEmailUpgradeUi();
         } else if (sessionTab && !window.DaCrewApi?.isEnabled?.()) {
             unlockAppAuth();
+            void ensureWebPushSubscription();
+            void ensureDepotTemplatesLoaded();
+        } else if (needsEmailUpgradeCore()) {
+            resetAuthForms();
+            unlockAppAuth({ skipCrewSync: true });
+            syncEmailUpgradeUi();
             void ensureWebPushSubscription();
             void ensureDepotTemplatesLoaded();
         } else {
@@ -12804,12 +12913,17 @@
         calendarSelectedDateKey = null;
         calendarGridHighlightDateKey = null;
         resetAuthForms();
-        lockAppAuth();
-        const legacyTab = getLegacyLocalTab();
-        if (legacyTab && window.DaCrewApi?.isEnabled?.()) {
-            enterAuthSyncProfileMode(legacyTab);
+        if (needsEmailUpgradeCore()) {
+            unlockAppAuth({ skipCrewSync: true });
+            syncEmailUpgradeUi();
         } else {
-            setAuthPanel('authPanelLogin');
+            lockAppAuth();
+            const legacyTab = getLegacyLocalTab();
+            if (legacyTab && window.DaCrewApi?.isEnabled?.()) {
+                enterAuthSyncProfileMode(legacyTab);
+            } else {
+                setAuthPanel('authPanelLogin');
+            }
         }
     }
 

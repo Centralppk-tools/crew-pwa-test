@@ -158,6 +158,12 @@
         return data;
     }
 
+    async function upgradeProfile(payload) {
+        const data = await authFetch('/api/auth/upgrade-profile', { body: payload });
+        if (data.token) persistSession(data.token, data.user);
+        return data;
+    }
+
     function hasEmailOnAccount() {
         const u = getStoredUser();
         return Boolean(u && u.email && String(u.email).trim());
@@ -175,6 +181,7 @@
         forgotPassword,
         resetPassword,
         bindEmail,
+        upgradeProfile,
         hasEmailOnAccount
     };
 })(typeof window !== 'undefined' ? window : globalThis);
