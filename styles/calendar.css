@@ -31,6 +31,15 @@
     line-height: 1.45;
 }
 
+/* Не обрезаем экран во viewport: иначе футер наезжает на сетку поверх overflow */
+#screen-calendar.screen:not(.hidden) {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 100dvh;
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+}
+
 #screen-calendar .info-row,
 #screen-profile .info-row {
     display: flex;
@@ -112,12 +121,18 @@
 }
 
 #screen-calendar .calendar-app-wrap {
-    padding-bottom: var(--bottom-tabbar-clearance);
+    padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px));
     box-sizing: border-box;
+    flex: 1 1 auto;
+    min-height: 0;
 }
 
 #screen-calendar .app-community-footer {
+    position: relative;
+    z-index: auto;
+    margin-top: 12px;
     margin-bottom: 0;
+    flex-shrink: 0;
 }
 
 #screen-calendar .phone-screen,
@@ -136,13 +151,22 @@
     margin-bottom: 0;
 }
 
+#screen-calendar .screen-card--calendar {
+    position: relative;
+    z-index: auto;
+    overflow: visible;
+    flex: 0 0 auto;
+    flex-shrink: 0;
+}
+
 #screen-calendar .calendar-top-block {
     width: 100%;
     margin-bottom: 8px;
     border: var(--card-border);
     border-radius: var(--card-radius);
     background: var(--surface-card-inner);
-    overflow: visible;
+    overflow: hidden;
+    touch-action: pan-y;
     box-sizing: border-box;
     flex-shrink: 0;
     display: flex;
@@ -590,6 +614,93 @@
     z-index: 2;
 }
 
+#screen-calendar .day.day--red-day {
+    background: linear-gradient(180deg, rgba(190, 48, 48, 0.28) 0%, rgba(145, 32, 32, 0.18) 100%);
+    border: 1px solid rgba(225, 75, 75, 0.42);
+}
+
+#screen-calendar .day.day--red-day:hover {
+    background: linear-gradient(180deg, rgba(205, 55, 55, 0.36) 0%, rgba(160, 38, 38, 0.24) 100%);
+    border-color: rgba(240, 90, 90, 0.65);
+}
+
+#screen-calendar .day .day-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 2px;
+}
+
+#screen-calendar .day.day--red-day .day-number {
+    color: #ffd6d6;
+    font-weight: 600;
+}
+
+#screen-calendar .day-rest-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 4px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    background: rgba(210, 55, 55, 0.65);
+    color: #fff0f0;
+    border: 1px solid rgba(255, 130, 130, 0.35);
+    flex-shrink: 0;
+}
+
+#screen-calendar .day-rest-badge--holiday {
+    background: rgba(220, 65, 65, 0.45);
+    color: #ffe2e2;
+}
+
+.shift-day-panel__head-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.shift-day-rest-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 30px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.15s ease;
+}
+
+.shift-day-rest-toggle:hover {
+    border-color: rgba(225, 75, 75, 0.5);
+    background: rgba(190, 48, 48, 0.18);
+    color: #ffe5e5;
+}
+
+.shift-day-rest-toggle.is-active,
+.shift-day-rest-toggle.is-holiday {
+    border-color: rgba(235, 85, 85, 0.7);
+    background: linear-gradient(90deg, rgba(185, 42, 42, 0.55) 0%, rgba(215, 60, 60, 0.45) 100%);
+    color: #ffffff;
+}
+
+.shift-day-rest-toggle.is-holiday {
+    cursor: default;
+}
+
 #screen-calendar .shift-constructor {
     background: var(--surface-card-inner);
     border: var(--card-border);
@@ -597,7 +708,8 @@
     padding: 16px 16px 20px;
     width: 100%;
     box-sizing: border-box;
-    margin-bottom: 4px;
+    margin-top: 0;
+    margin-bottom: 8px;
 }
 
 #screen-calendar .shift-constructor:not(.shift-constructor--has-summary) .shift-constructor-title {
@@ -718,6 +830,7 @@
 
 #screen-calendar .shift-constructor--has-summary {
     overflow: visible;
+    margin-bottom: 8px;
 }
 
 /* ===== Сводка смены (макет) ===== */
@@ -1327,7 +1440,7 @@
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.1);
     font-size: 22px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1;
     color: #ffe8e8;
     letter-spacing: 0.04em;
@@ -1361,7 +1474,7 @@
     padding: 1px 6px;
     border-radius: 6px;
     font-size: 10px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.4;
     vertical-align: middle;
     background: rgba(200, 60, 60, 0.28);
@@ -3017,3 +3130,889 @@ button.shift-card__time-slot {
     padding-top: 0 !important;
 }
 
+/* Контекстный поповер клетки календаря */
+.cal-cell-popover {
+    position: fixed;
+    z-index: 9999;
+    width: 288px;
+    max-width: calc(100vw - 24px);
+    padding: 12px;
+    border-radius: 14px;
+    background: #1b1d22;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.72);
+    color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    animation: calPopFadeIn 0.12s ease-out;
+}
+
+.cal-cell-popover[hidden] {
+    display: none !important;
+}
+
+@keyframes calPopFadeIn {
+    from { opacity: 0; transform: translateY(4px) scale(0.98); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.cal-cell-popover.is-bottom-sheet {
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    top: auto !important;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 18px 18px 0 0;
+    padding: 14px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+    border-bottom: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    background: #1b1d22;
+    box-shadow:
+        0 -1px 0 rgba(255, 255, 255, 0.08),
+        0 -16px 48px rgba(0, 0, 0, 0.78);
+    isolation: isolate;
+    animation: calPopSheetUp 0.18s ease-out;
+}
+
+.cal-cell-popover.is-bottom-sheet::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: rgba(4, 8, 14, 0.58);
+    pointer-events: none;
+}
+
+@keyframes calPopSheetUp {
+    from { transform: translateY(100%); }
+    to   { transform: translateY(0); }
+}
+
+.cal-pop__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.cal-pop__date {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.cal-pop__header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cal-pop__rest-btn {
+    min-width: 28px;
+    height: 26px;
+    padding: 0 9px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.06);
+    color: #e5e7eb;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.14s ease;
+}
+
+.cal-pop__rest-btn:hover {
+    border-color: rgba(225, 75, 75, 0.55);
+    background: rgba(190, 48, 48, 0.22);
+}
+
+.cal-pop__rest-btn.is-active,
+.cal-pop__rest-btn.is-holiday {
+    border-color: rgba(235, 85, 85, 0.75);
+    background: rgba(195, 45, 45, 0.65);
+    color: #ffffff;
+}
+
+.cal-pop__rest-btn.is-holiday {
+    cursor: default;
+}
+
+.cal-pop__close {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.06);
+    color: #9ca3af;
+    font-size: 13px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cal-pop__close:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.cal-pop__existing-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cal-pop__existing-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 8px 6px 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cal-pop__existing-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    flex-wrap: wrap;
+}
+
+.cal-pop__existing-name small {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.cal-pop__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #6b7280;
+    flex-shrink: 0;
+}
+
+.cal-pop__dot.has-day-shift { background: #10b981; }
+.cal-pop__dot.has-night-shift { background: #60a5fa; }
+.cal-pop__dot.has-vacation-shift { background: #f59e0b; }
+
+.cal-pop__del-btn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    background: rgba(239, 68, 68, 0.14);
+    color: #fca5a5;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.14s ease;
+    padding: 0;
+}
+
+.cal-pop__del-btn:hover {
+    background: rgba(239, 68, 68, 0.32);
+    border-color: rgba(248, 113, 113, 0.5);
+    color: #ffffff;
+}
+
+.cal-pop__del-btn svg {
+    display: block;
+}
+
+.cal-pop__group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.cal-pop__row-form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cal-pop__input {
+    flex: 1;
+    min-width: 0;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(0, 0, 0, 0.28);
+    color: #ffffff;
+    font-size: 13px;
+    outline: none;
+}
+
+.cal-pop__input:focus {
+    border-color: #06ca86;
+}
+
+.cal-pop__submit {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.cal-pop__submit--note {
+    background: #059669;
+    font-size: 13px;
+}
+
+.cal-pop__submit:hover {
+    filter: brightness(1.15);
+}
+
+.cal-pop__presets {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cal-pop__chips-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.cal-pop__chip {
+    min-width: 38px;
+    height: 32px;
+    padding: 0 11px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.04);
+    color: #d1d5db;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.14s ease;
+}
+
+.cal-pop__chip:hover {
+    border-color: rgba(255, 255, 255, 0.32);
+    background: rgba(255, 255, 255, 0.09);
+    color: #ffffff;
+}
+
+.cal-pop__chip--rest,
+.cal-pop__chip--sick {
+    border-color: rgba(220, 85, 85, 0.45);
+    color: #fca5a5;
+}
+
+.cal-pop__chip--rest:hover,
+.cal-pop__chip--sick:hover {
+    border-color: rgba(235, 95, 95, 0.75);
+    background: rgba(200, 50, 50, 0.22);
+    color: #ffffff;
+}
+
+.cal-pop__chip--rest.is-active {
+    border-color: rgba(235, 85, 85, 0.85);
+    background: rgba(195, 45, 45, 0.65);
+    color: #ffffff;
+}
+
+.cal-pop__chip--vac {
+    border-color: rgba(245, 158, 11, 0.45);
+    color: #fcd34d;
+}
+
+.cal-pop__chip--vac:hover {
+    border-color: rgba(245, 158, 11, 0.8);
+    background: rgba(245, 158, 11, 0.2);
+    color: #ffffff;
+}
+
+/* Вставь это в конец app/styles/calendar.css, заменив старые правила для блока времени */
+
+.shift-card__time-box {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.shift-card__time-row {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 10px 4px 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.shift-card__time-row + .shift-card__time-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.shift-card__time-range {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 6px;
+  flex: 0 1 auto;
+  width: auto !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.shift-card__time-slot,
+.shift-card__time-input {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  min-width: 62px;
+  height: 34px;
+  padding: 0 10px !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  color: #f3f4f6 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.shift-card__time-slot:hover,
+.shift-card__time-input:hover,
+.shift-card__time-input:focus {
+  background: rgba(255, 255, 255, 0.12) !important;
+  outline: none;
+}
+
+.shift-card__time-sep {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+  user-select: none;
+}
+
+.shift-card__time-tail {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 8px;
+  margin-left: auto !important;
+  flex-shrink: 0 !important;
+}
+
+.shift-card__time-dur {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.shift-card__time-add,
+.shift-card__time-del {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e5e7eb;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.shift-card__time-add[hidden] {
+  display: none !important;
+}
+
+/* === Пилюли времени + мини-модалка (v5.5) === */
+.shift-time-pills-wrap {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+}
+
+/* Адаптивный блок «Время работы» (1 кнопка слева / 2–3 сверху) */
+.shift-card__row--time > .shift-card__label,
+.shift-day-panel--design .shift-card__row--time > .shift-card__label,
+#screen-calendar .shift-card__row--time > .shift-card__label {
+    font-family: inherit !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    line-height: 1.3 !important;
+    color: rgba(255, 255, 255, 0.45) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.shift-card__row--time:not(.is-single-row),
+.shift-day-panel--design .shift-card__row--time:not(.is-single-row),
+#screen-calendar .shift-card__row--time:not(.is-single-row) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    width: 100% !important;
+    margin: 12px 0 !important;
+}
+
+.shift-card__row--time:not(.is-single-row) > .shift-card__label {
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.shift-card__row--time:not(.is-single-row) .da-time-pills {
+    width: 100% !important;
+    display: flex !important;
+    gap: 8px !important;
+}
+
+.shift-card__row--time:not(.is-single-row) .da-time-pill {
+    flex: 1 1 0 !important;
+    padding: 10px 8px !important;
+}
+
+.shift-card__row--time.is-single-row,
+.shift-day-panel--design .shift-card__row--time.is-single-row,
+#screen-calendar .shift-card__row--time.is-single-row {
+    display: grid !important;
+    grid-template-columns: 96px minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    margin: 10px 0 !important;
+}
+
+.shift-card__row--time.is-single-row > .shift-card__label {
+    text-align: left !important;
+}
+
+.shift-card__row--time.is-single-row .da-time-pills {
+    display: flex !important;
+    justify-content: flex-start !important;
+}
+
+.shift-card__row--time.is-single-row .da-time-pill {
+    flex: 0 0 auto !important;
+    min-width: 136px !important;
+    max-width: 160px !important;
+    padding: 10px 18px !important;
+}
+
+.shift-card__row--time .shift-card__field {
+    min-width: 0 !important;
+    width: 100% !important;
+}
+
+.shift-time-capsule__sync {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+body.shift-time-edit-modal-open {
+    overflow: hidden;
+}
+
+button.da-time-pill {
+    font: inherit;
+    margin: 0;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button.da-time-pill:focus-visible {
+    outline: 2px solid rgba(16, 185, 129, 0.55);
+    outline-offset: 2px;
+}
+
+.da-time-pills {
+    width: 100% !important;
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    margin: 0 !important;
+}
+
+.da-time-pills .da-time-pill {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    padding: 9px 6px !important;
+}
+
+.da-time-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    box-sizing: border-box;
+    color: #f3f4f6 !important;
+    border-radius: 14px !important;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.da-time-pill[hidden] {
+    display: none !important;
+}
+
+button.da-time-pill:active {
+    transform: scale(0.98);
+}
+
+.da-time-pill__tag {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+}
+
+.da-time-pill__val {
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* 1. Дневная смена Д / И / ТО (в цвет плашки «Д 78» в календаре) */
+.da-time-pill--shift {
+    background: rgba(52, 102, 76, 0.34) !important;
+    border: 1px solid rgba(82, 183, 136, 0.35) !important;
+}
+
+.da-time-pill--shift:hover {
+    background: rgba(52, 102, 76, 0.48) !important;
+    border-color: rgba(82, 183, 136, 0.55) !important;
+}
+
+.da-time-pill--shift .da-time-pill__tag {
+    color: #6ee7b7 !important;
+}
+
+/* 2. Ночная смена Н (в цвет плашки «Н 60» в календаре) */
+.da-time-pills.is-night .da-time-pill--shift,
+.da-time-pill--shift.is-night {
+    background: rgba(56, 72, 102, 0.42) !important;
+    border: 1px solid rgba(126, 162, 224, 0.35) !important;
+}
+
+.da-time-pills.is-night .da-time-pill--shift:hover,
+.da-time-pill--shift.is-night:hover {
+    background: rgba(56, 72, 102, 0.58) !important;
+    border-color: rgba(126, 162, 224, 0.55) !important;
+}
+
+.da-time-pills.is-night .da-time-pill--shift .da-time-pill__tag,
+.da-time-pill--shift.is-night .da-time-pill__tag {
+    color: #93b4f5 !important;
+}
+
+/* 3. Утренняя часть У (в цвет плашки «61 У» в календаре) */
+.da-time-pill--morning {
+    background: rgba(40, 82, 92, 0.42) !important;
+    border: 1px solid rgba(78, 205, 196, 0.35) !important;
+}
+
+.da-time-pill--morning:hover {
+    background: rgba(40, 82, 92, 0.58) !important;
+    border-color: rgba(78, 205, 196, 0.55) !important;
+}
+
+.da-time-pill--morning .da-time-pill__tag {
+    color: #5eead4 !important;
+}
+
+/* 4. Обед — спокойный нейтральный графит (как кнопки Д-99 / Н-99) */
+.da-time-pill--lunch {
+    background: rgba(255, 255, 255, 0.045) !important;
+    border: 1px solid rgba(255, 255, 255, 0.13) !important;
+}
+
+.da-time-pill--lunch:hover {
+    background: rgba(255, 255, 255, 0.085) !important;
+    border-color: rgba(255, 255, 255, 0.24) !important;
+}
+
+.da-time-pill--lunch .da-time-pill__tag {
+    color: rgba(255, 255, 255, 0.55) !important;
+}
+
+.da-time-pills.is-morning .da-time-pill--shift,
+.da-time-pill--shift.is-morning,
+.da-time-pill--morning {
+    background: rgba(40, 82, 92, 0.48) !important;
+    border: 1px solid rgba(78, 205, 196, 0.38) !important;
+}
+
+.da-time-pills.is-morning .da-time-pill--shift:hover,
+.da-time-pill--shift.is-morning:hover,
+.da-time-pill--morning:hover {
+    background: rgba(40, 82, 92, 0.65) !important;
+    border-color: rgba(78, 205, 196, 0.58) !important;
+}
+
+.da-time-pills.is-morning .da-time-pill--shift .da-time-pill__tag,
+.da-time-pill--shift.is-morning .da-time-pill__tag,
+.da-time-pill--morning .da-time-pill__tag {
+    color: #5eead4 !important;
+}
+
+/* Мини-модалка */
+#shiftSingleTimeModal {
+  position: fixed;
+  inset: 0;
+  z-index: 14500;
+  background: rgba(0, 0, 0, 0.74);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#shiftSingleTimeModal[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 900px), (hover: none) and (pointer: coarse) {
+    #shiftSingleTimeModal {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: rgba(0, 0, 0, 0.82);
+    }
+}
+
+#shiftSingleTimeModal .da-mini-modal {
+    width: 100%;
+    max-width: 310px;
+    background: #181a20;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 18px;
+    color: #f3f4f6;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    box-sizing: border-box;
+}
+
+#shiftSingleTimeModal .da-mini-modal__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+#shiftSingleTimeModal .da-mini-modal__title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+}
+
+#shiftSingleTimeModal .da-mini-modal__close {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#shiftSingleTimeModal .da-mini-modal__inputs {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+#shiftSingleTimeModal .da-mini-modal__field {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+#shiftSingleTimeModal .da-mini-modal__label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#shiftSingleTimeModal .da-mini-modal__input {
+    width: 100% !important;
+    height: 46px !important;
+    padding: 0 8px !important;
+    background: #22262f !important;
+    border: 1px solid rgba(16, 185, 129, 0.35) !important;
+    border-radius: 12px !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    outline: none !important;
+    color-scheme: dark !important;
+    box-sizing: border-box !important;
+    appearance: none;
+}
+
+#shiftSingleTimeModal .da-mini-modal__input:focus {
+    border-color: #10b981 !important;
+    background: #272c37 !important;
+}
+
+#shiftSingleTimeModal .da-mini-modal__dash {
+    height: 46px;
+    display: inline-flex;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.35);
+    font-weight: 700;
+}
+
+#shiftSingleTimeModal .da-mini-modal__actions {
+    display: flex;
+    gap: 8px;
+}
+
+#shiftSingleTimeModal .da-mini-modal__btn-clear {
+    flex: 1;
+    height: 42px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#shiftSingleTimeModal .da-mini-modal__btn-clear[hidden] {
+    display: none !important;
+}
+
+#shiftSingleTimeModal .da-mini-modal__btn-save {
+    flex: 1.4;
+    height: 42px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* === Маршрутные отметки в панели смены Календаря === */
+.shift-card__row--marks {
+    align-items: flex-start;
+}
+
+.shift-summary__marks-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.shift-mark-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.25;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    background: rgba(148, 163, 184, 0.12);
+    color: inherit;
+}
+
+.shift-mark-chip--consist {
+    border-color: rgba(56, 189, 248, 0.38);
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+}
+
+.shift-mark-chip--take {
+    border-color: rgba(16, 185, 129, 0.4);
+    background: rgba(16, 185, 129, 0.12);
+    color: #34d399;
+}
+
+.shift-mark-chip--prepare {
+    border-color: rgba(245, 158, 11, 0.4);
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+}
+
+.shift-mark-chip--handover {
+    border-color: rgba(168, 85, 247, 0.4);
+    background: rgba(168, 85, 247, 0.12);
+    color: #c084fc;
+}
+
+.shift-mark-chip--passenger {
+    border-color: rgba(99, 102, 241, 0.4);
+    background: rgba(99, 102, 241, 0.12);
+    color: #a5b4fc;
+}
+
+
+.calendar-sync-message {
+    display: block;
+    margin: 0.25rem 0 0.5rem;
+    color: inherit;
+    font: inherit;
+}
+
+.calendar-sync-message[hidden] {
+    display: none;
+}
+
+.calendar-sync-message:disabled {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    opacity: 1;
+}

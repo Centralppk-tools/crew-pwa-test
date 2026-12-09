@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "depots": ["mked", "mned", "mcd4"],
+    "description": "Привязка станций, о.п., КТСМ и переездов к км и пикетам для МКЭД, МНЭД и МЦД-4 (без скоростей)",
+    "tracks_note": {
+      "track_2": "2 путь / Из Москвы (Москва-Курская -> Владимир, Москва-Курская -> Апрелевка)",
+      "track_1": "1 путь / На Москву (Владимир -> Москва-Курская, Апрелевка -> Москва-Курская)"
+    }
+  },
+  "branches": {
+    "gorkovsky": {
+      "name": "Горьковский ход (Москва-Курская — Владимир)",
+      "objects": [
+        {"name": "Москва-Курская", "type": "station", "track_2": {"km": 0, "pk": 0, "raw": "0 км"}, "track_1": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Серп и Молот", "type": "op", "track_2": {"km": 2, "pk": 9, "raw": "2 км 9 пк"}, "track_1": {"km": 2, "pk": 7, "raw": "2 км 7 пк"}},
+        {"name": "Карачарово / Нижегородская", "type": "station_op", "track_2": {"km": 6, "pk": 6, "raw": "6 км 6 пк"}, "track_1": {"km": 6, "pk": 3, "raw": "6 км 3 пк"}},
+        {"name": "Чухлинка", "type": "op", "track_2": {"km": 8, "pk": 8, "raw": "8 км 8 пк"}, "track_1": {"km": 8, "pk": 5, "raw": "8 км 5 пк"}},
+        {"name": "Кусково", "type": "station_op", "track_2": {"km": 10, "pk": 8, "raw": "10 км 8 пк"}, "track_1": {"km": 10, "pk": 5, "raw": "10 км 5 пк"}},
+        {"name": "Новогиреево", "type": "op", "track_2": {"km": 12, "pk": 5, "raw": "12 км 5 пк"}, "track_1": {"km": 12, "pk": 2, "raw": "12 км 2 пк"}},
+        {"name": "Реутово", "type": "station_op", "track_2": {"km": 14, "pk": 9, "raw": "14 км 9 пк"}, "track_1": {"km": 14, "pk": 6, "raw": "14 км 6 пк"}},
+        {"name": "Никольское", "type": "op", "track_2": {"km": 17, "pk": 7, "raw": "17 км 7 пк"}, "track_1": {"km": 17, "pk": 4, "raw": "17 км 4 пк"}},
+        {"name": "КТСМ (18 км)", "type": "ktsm", "track_2": {"km": 18, "pk": 5, "raw": "18 км 5 пк"}, "track_1": null},
+        {"name": "Салтыковская", "type": "op", "track_2": {"km": 19, "pk": 3, "raw": "19 км 3 пк"}, "track_1": {"km": 18, "pk": 10, "raw": "18 км 10 пк"}},
+        {"name": "КТСМ (20 км)", "type": "ktsm", "track_2": null, "track_1": {"km": 20, "pk": 10, "raw": "20 км 10 пк"}},
+        {"name": "Кучино", "type": "op", "track_2": {"km": 21, "pk": 3, "raw": "21 км 3 пк"}, "track_1": {"km": 21, "pk": 1, "raw": "21 км 1 пк"}},
+        {"name": "Ольгино", "type": "op", "track_2": {"km": 23, "pk": 1, "raw": "23 км 1 пк"}, "track_1": {"km": 22, "pk": 8, "raw": "22 км 8 пк"}},
+        {"name": "Железнодорожная", "type": "station_op", "track_2": {"km": 24, "pk": 8, "raw": "24 км 8 пк"}, "track_1": {"km": 24, "pk": 5, "raw": "24 км 5 пк"}},
+        {"name": "Чёрное", "type": "op", "track_2": {"km": 27, "pk": 10, "raw": "27 км 10 пк"}, "track_1": {"km": 27, "pk": 7, "raw": "27 км 7 пк"}},
+        {"name": "Переезд (28 км)", "type": "crossing", "track_2": {"km": 28, "pk": 1, "raw": "28 км 1 пк"}, "track_1": {"km": 28, "pk": 1, "raw": "28 км 1 пк"}},
+        {"name": "Заря", "type": "op", "track_2": {"km": 29, "pk": 7, "raw": "29 км 7 пк"}, "track_1": {"km": 29, "pk": 4, "raw": "29 км 4 пк"}},
+        {"name": "Переезд (31 км)", "type": "crossing", "track_2": {"km": 31, "pk": 3, "raw": "31 км 3 пк"}, "track_1": {"km": 31, "pk": 3, "raw": "31 км 3 пк"}},
+        {"name": "Купавна", "type": "station_op", "track_2": {"km": 31, "pk": 8, "raw": "31 км 8 пк"}, "track_1": {"km": 31, "pk": 6, "raw": "31 км 6 пк"}},
+        {"name": "КТСМ (33 км)", "type": "ktsm", "track_2": {"km": 33, "pk": 6, "raw": "33 км 6 пк"}, "track_1": null},
+        {"name": "33 км", "type": "op", "track_2": {"km": 34, "pk": 1, "raw": "34 км 1 пк"}, "track_1": {"km": 33, "pk": 9, "raw": "33 км 9 пк"}},
+        {"name": "Переезд (36 км)", "type": "crossing", "track_2": {"km": 36, "pk": 7, "raw": "36 км 7 пк"}, "track_1": {"km": 36, "pk": 7, "raw": "36 км 7 пк"}},
+        {"name": "Электроугли", "type": "station_op", "track_2": {"km": 37, "pk": 6, "raw": "37 км 6 пк"}, "track_1": {"km": 37, "pk": 6, "raw": "37 км 6 пк"}},
+        {"name": "43 км", "type": "op", "track_2": {"km": 43, "pk": 3, "raw": "43 км 3 пк"}, "track_1": {"km": 43, "pk": 1, "raw": "43 км 1 пк"}},
+        {"name": "Переезд (43 км)", "type": "crossing", "track_2": {"km": 43, "pk": 6, "raw": "43 км 6 пк"}, "track_1": {"km": 43, "pk": 6, "raw": "43 км 6 пк"}},
+        {"name": "КТСМ (45 км)", "type": "ktsm", "track_2": null, "track_1": {"km": 45, "pk": 5, "raw": "45 км 5 пк"}},
+        {"name": "Храпуново", "type": "station_op", "track_2": {"km": 46, "pk": 9, "raw": "46 км 9 пк"}, "track_1": {"km": 46, "pk": 6, "raw": "46 км 6 пк"}},
+        {"name": "Переезд (48 км)", "type": "crossing", "track_2": {"km": 48, "pk": 4, "raw": "48 км 4 пк"}, "track_1": {"km": 48, "pk": 4, "raw": "48 км 4 пк"}},
+        {"name": "Есино", "type": "op", "track_2": {"km": 48, "pk": 9, "raw": "48 км 9 пк"}, "track_1": {"km": 48, "pk": 6, "raw": "48 км 6 пк"}},
+        {"name": "Фрязево", "type": "station_op", "track_2": {"km": 54, "pk": 5, "raw": "54 км 5 пк"}, "track_1": {"km": 54, "pk": 2, "raw": "54 км 2 пк"}},
+        {"name": "Переезд (59 км)", "type": "crossing", "track_2": {"km": 59, "pk": 2, "raw": "59 км 2 пк"}, "track_1": {"km": 59, "pk": 2, "raw": "59 км 2 пк"}},
+        {"name": "Казанское", "type": "op", "track_2": {"km": 61, "pk": 8, "raw": "61 км 8 пк"}, "track_1": {"km": 61, "pk": 6, "raw": "61 км 6 пк"}},
+        {"name": "КТСМ (64 км)", "type": "ktsm", "track_2": {"km": 64, "pk": 10, "raw": "64 км 10 пк"}, "track_1": {"km": 64, "pk": 10, "raw": "64 км 10 пк"}},
+        {"name": "Вохна", "type": "op", "track_2": {"km": 65, "pk": 7, "raw": "65 км 7 пк"}, "track_1": {"km": 65, "pk": 5, "raw": "65 км 5 пк"}},
+        {"name": "Павловский Посад", "type": "station_op", "track_2": {"km": 68, "pk": 5, "raw": "68 км 5 пк"}, "track_1": {"km": 68, "pk": 3, "raw": "68 км 3 пк"}},
+        {"name": "Назарьево", "type": "op", "track_2": {"km": 75, "pk": 5, "raw": "75 км 5 пк"}, "track_1": {"km": 75, "pk": 2, "raw": "75 км 2 пк"}},
+        {"name": "Переезд (79 км)", "type": "crossing", "track_2": {"km": 79, "pk": 9, "raw": "79 км 9 пк"}, "track_1": {"km": 79, "pk": 9, "raw": "79 км 9 пк"}},
+        {"name": "Дрезна", "type": "station_op", "track_2": {"km": 80, "pk": 4, "raw": "80 км 4 пк"}, "track_1": {"km": 80, "pk": 1, "raw": "80 км 1 пк"}},
+        {"name": "КТСМ (84 км)", "type": "ktsm", "track_2": {"km": 84, "pk": 9, "raw": "84 км 9 пк"}, "track_1": null},
+        {"name": "Кабаново", "type": "op", "track_2": {"km": 85, "pk": 7, "raw": "85 км 7 пк"}, "track_1": {"km": 85, "pk": 5, "raw": "85 км 5 пк"}},
+        {"name": "87 км", "type": "op", "track_2": {"km": 87, "pk": 9, "raw": "87 км 9 пк"}, "track_1": {"km": 87, "pk": 6, "raw": "87 км 6 пк"}},
+        {"name": "Орехово-Зуево", "type": "station_op", "track_2": {"km": 90, "pk": 6, "raw": "90 км 6 пк"}, "track_1": {"km": 90, "pk": 3, "raw": "90 км 3 пк"}},
+        {"name": "Крутое", "type": "op", "track_2": {"km": 93, "pk": 1, "raw": "93 км 1 пк"}, "track_1": {"km": 92, "pk": 8, "raw": "92 км 8 пк"}},
+        {"name": "Б/П 97 км", "type": "block_post", "track_2": {"km": 97, "pk": 0, "raw": "97 км"}, "track_1": {"km": 97, "pk": 0, "raw": "97 км"}},
+        {"name": "Воиново", "type": "op", "track_2": {"km": 98, "pk": 3, "raw": "98 км 3 пк"}, "track_1": {"km": 97, "pk": 10, "raw": "97 км 10 пк"}},
+        {"name": "КТСМ (98 км)", "type": "ktsm", "track_2": null, "track_1": {"km": 98, "pk": 5, "raw": "98 км 5 пк"}},
+        {"name": "Переезд (101 км)", "type": "crossing", "track_2": {"km": 101, "pk": 5, "raw": "101 км 5 пк"}, "track_1": {"km": 101, "pk": 5, "raw": "101 км 5 пк"}},
+        {"name": "Усад", "type": "station_op", "track_2": {"km": 102, "pk": 1, "raw": "102 км 1 пк"}, "track_1": {"km": 101, "pk": 8, "raw": "101 км 8 пк"}},
+        {"name": "Глубоково", "type": "op", "track_2": {"km": 106, "pk": 1, "raw": "106 км 1 пк"}, "track_1": {"km": 105, "pk": 9, "raw": "105 км 9 пк"}},
+        {"name": "Переезд (108 км)", "type": "crossing", "track_2": {"km": 108, "pk": 8, "raw": "108 км 8 пк"}, "track_1": {"km": 108, "pk": 8, "raw": "108 км 8 пк"}},
+        {"name": "Покров", "type": "station_op", "track_2": {"km": 109, "pk": 8, "raw": "109 км 8 пк"}, "track_1": {"km": 109, "pk": 5, "raw": "109 км 5 пк"}},
+        {"name": "113 км", "type": "op", "track_2": {"km": 114, "pk": 2, "raw": "114 км 2 пк"}, "track_1": {"km": 113, "pk": 9, "raw": "113 км 9 пк"}},
+        {"name": "Переезд (116 км)", "type": "crossing", "track_2": {"km": 116, "pk": 4, "raw": "116 км 4 пк"}, "track_1": {"km": 116, "pk": 4, "raw": "116 км 4 пк"}},
+        {"name": "Омутище", "type": "op", "track_2": {"km": 116, "pk": 7, "raw": "116 км 7 пк"}, "track_1": {"km": 116, "pk": 4, "raw": "116 км 4 пк"}},
+        {"name": "КТСМ (117 км)", "type": "ktsm", "track_2": {"km": 117, "pk": 9, "raw": "117 км 9 пк"}, "track_1": null},
+        {"name": "Леоново", "type": "op", "track_2": {"km": 121, "pk": 3, "raw": "121 км 3 пк"}, "track_1": {"km": 120, "pk": 10, "raw": "120 км 10 пк"}},
+        {"name": "Петушки", "type": "station_op", "track_2": {"km": 125, "pk": 6, "raw": "125 км 6 пк"}, "track_1": {"km": 125, "pk": 3, "raw": "125 км 3 пк"}},
+        {"name": "Переезд (127 км)", "type": "crossing", "track_2": {"km": 127, "pk": 1, "raw": "127 км 1 пк"}, "track_1": {"km": 127, "pk": 1, "raw": "127 км 1 пк"}},
+        {"name": "КТСМ (133 км)", "type": "ktsm", "track_2": null, "track_1": {"km": 133, "pk": 2, "raw": "133 км 2 пк"}},
+        {"name": "Костерёво", "type": "station_op", "track_2": {"km": 135, "pk": 7, "raw": "135 км 7 пк"}, "track_1": {"km": 135, "pk": 2, "raw": "135 км 2 пк"}},
+        {"name": "Переезд (136 км)", "type": "crossing", "track_2": {"km": 136, "pk": 4, "raw": "136 км 4 пк"}, "track_1": {"km": 136, "pk": 4, "raw": "136 км 4 пк"}},
+        {"name": "Переезд (142 км)", "type": "crossing", "track_2": {"km": 142, "pk": 9, "raw": "142 км 9 пк"}, "track_1": {"km": 142, "pk": 9, "raw": "142 км 9 пк"}},
+        {"name": "Болдино", "type": "station_op", "track_2": {"km": 143, "pk": 4, "raw": "143 км 4 пк"}, "track_1": {"km": 143, "pk": 2, "raw": "143 км 2 пк"}},
+        {"name": "Сушнево", "type": "op", "track_2": {"km": 145, "pk": 10, "raw": "145 км 10 пк"}, "track_1": {"km": 145, "pk": 9, "raw": "145 км 9 пк"}},
+        {"name": "Переезд (146 км)", "type": "crossing", "track_2": {"km": 146, "pk": 2, "raw": "146 км 2 пк"}, "track_1": {"km": 146, "pk": 2, "raw": "146 км 2 пк"}},
+        {"name": "КТСМ (154 км)", "type": "ktsm", "track_2": {"km": 154, "pk": 4, "raw": "154 км 4 пк"}, "track_1": {"km": 154, "pk": 4, "raw": "154 км 4 пк"}},
+        {"name": "Переезд (154 км)", "type": "crossing", "track_2": {"km": 154, "pk": 7, "raw": "154 км 7 пк"}, "track_1": {"km": 154, "pk": 7, "raw": "154 км 7 пк"}},
+        {"name": "Ундол", "type": "station_op", "track_2": {"km": 160, "pk": 9, "raw": "160 км 9 пк"}, "track_1": {"km": 160, "pk": 9, "raw": "160 км 9 пк"}},
+        {"name": "Переезд + КТСМ (167 км)", "type": "crossing_ktsm", "track_2": {"km": 167, "pk": 10, "raw": "167 км 10 пк"}, "track_1": {"km": 167, "pk": 10, "raw": "167 км 10 пк"}},
+        {"name": "Переезд (170 км)", "type": "crossing", "track_2": {"km": 170, "pk": 7, "raw": "170 км 7 пк"}, "track_1": {"km": 170, "pk": 8, "raw": "170 км 8 пк"}},
+        {"name": "170 км", "type": "op", "track_2": {"km": 170, "pk": 9, "raw": "170 км 9 пк"}, "track_1": {"km": 170, "pk": 8, "raw": "170 км 8 пк"}},
+        {"name": "Переезд (173 км)", "type": "crossing", "track_2": {"km": 173, "pk": 9, "raw": "173 км 9 пк"}, "track_1": {"km": 173, "pk": 9, "raw": "173 км 9 пк"}},
+        {"name": "Колокша", "type": "station_op", "track_2": {"km": 174, "pk": 5, "raw": "174 км 5 пк"}, "track_1": {"km": 174, "pk": 2, "raw": "174 км 2 пк"}},
+        {"name": "Юрьевец", "type": "station_op", "track_2": {"km": 181, "pk": 6, "raw": "181 км 6 пк"}, "track_1": {"km": 181, "pk": 3, "raw": "181 км 3 пк"}},
+        {"name": "КТСМ (185 км)", "type": "ktsm", "track_2": {"km": 185, "pk": 6, "raw": "185 км 6 пк"}, "track_1": null},
+        {"name": "Переезд (189 км)", "type": "crossing", "track_2": {"km": 189, "pk": 2, "raw": "189 км 2 пк"}, "track_1": {"km": 189, "pk": 2, "raw": "189 км 2 пк"}},
+        {"name": "Владимир", "type": "station_op", "track_2": {"km": 191, "pk": 7, "raw": "191 км 7 пк"}, "track_1": {"km": 191, "pk": 4, "raw": "191 км 4 пк"}}
+      ]
+    },
+    "balashikha": {
+      "name": "Ветка Реутово — Балашиха",
+      "junction": {"station": "Реутово", "main_branch": "gorkovsky"},
+      "objects": [
+        {"name": "Реутово", "type": "station", "track_2": {"km": 0, "pk": 0, "raw": "0 км"}, "track_1": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Стройка", "type": "station_op", "track_2": {"km": 4, "pk": 9, "raw": "4 км 9 пк"}, "track_1": {"km": 4, "pk": 7, "raw": "4 км 7 пк"}},
+        {"name": "Горенки", "type": "op", "track_2": {"km": 10, "pk": 4, "raw": "10 км 4 пк"}, "track_1": {"km": 10, "pk": 2, "raw": "10 км 2 пк"}},
+        {"name": "Балашиха", "type": "station_op", "track_2": {"km": 12, "pk": 1, "raw": "12 км 1 пк"}, "track_1": {"km": 12, "pk": 3, "raw": "12 км 3 пк"}}
+      ]
+    },
+    "noginsk": {
+      "name": "Ветка Фрязево — Ногинск (Захарово)",
+      "junction": {"station": "Фрязево", "main_branch": "gorkovsky"},
+      "objects": [
+        {"name": "Фрязево", "type": "station", "track_2": {"km": 0, "pk": 0, "raw": "0 км"}, "track_1": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Металлург", "type": "op", "track_2": {"km": 5, "pk": 7, "raw": "5 км 7 пк"}, "track_1": {"km": 5, "pk": 6, "raw": "5 км 6 пк"}},
+        {"name": "Электросталь", "type": "station_op", "track_2": {"km": 7, "pk": 7, "raw": "7 км 7 пк"}, "track_1": {"km": 7, "pk": 5, "raw": "7 км 5 пк"}},
+        {"name": "Машиностроитель", "type": "op", "track_2": {"km": 9, "pk": 3, "raw": "9 км 3 пк"}, "track_1": {"km": 9, "pk": 1, "raw": "9 км 1 пк"}},
+        {"name": "Ногинск", "type": "station_op", "track_2": {"km": 14, "pk": 10, "raw": "14 км 10 пк"}, "track_1": {"km": 15, "pk": 2, "raw": "15 км 2 пк"}},
+        {"name": "Парк Захарово", "type": "park_station", "track_2": {"km": 18, "pk": 0, "raw": "~18 км (ст. №8)"}, "track_1": {"km": 18, "pk": 0, "raw": "~18 км (ст. №8)"}}
+      ]
+    },
+    "elektrogorsk": {
+      "name": "Ветка Павловский Посад — Электрогорск",
+      "junction": {"station": "Павловский Посад", "main_branch": "gorkovsky"},
+      "objects": [
+        {"name": "Павловский Посад", "type": "station", "track_2": {"km": 0, "pk": 0, "raw": "0 км"}, "track_1": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Ленская", "type": "op", "track_2": {"km": 2, "pk": 8, "raw": "2 км 8 пк"}, "track_1": {"km": 2, "pk": 5, "raw": "2 км 5 пк"}},
+        {"name": "Ковригино", "type": "op", "track_2": {"km": 5, "pk": 7, "raw": "5 км 7 пк"}, "track_1": {"km": 5, "pk": 4, "raw": "5 км 4 пк"}},
+        {"name": "14 км", "type": "op", "track_2": {"km": 14, "pk": 7, "raw": "14 км 7 пк"}, "track_1": {"km": 14, "pk": 4, "raw": "14 км 4 пк"}},
+        {"name": "Электрогорск", "type": "station_op", "track_2": {"km": 16, "pk": 7, "raw": "16 км 7 пк"}, "track_1": {"km": 16, "pk": 5, "raw": "16 км 5 пк"}}
+      ]
+    },
+    "d4_link": {
+      "name": "Соединительная ветвь МЦД-4 (Москва-Курская — Москва-Пасс.-Киевская)",
+      "objects": [
+        {"name": "Москва-Курская", "type": "station", "track_2": {"km": 0, "pk": 0, "raw": "0 км"}, "track_1": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Москва-Каланчёвская (Пл. 3-х вокзалов)", "type": "station_op", "track_2": {"km": 3, "pk": 3, "raw": "3 км 3 пк"}, "track_1": {"km": 2, "pk": 10, "raw": "2 км 10 пк"}},
+        {"name": "Москва-Рижская / Марьина Роща", "type": "station_op", "track_2": {"km": 7, "pk": 1, "raw": "7 км 1 пк"}, "track_1": {"km": 7, "pk": 1, "raw": "7 км 1 пк (6 км 8 пк)"}},
+        {"name": "Савёловская", "type": "op", "track_2": {"km": 9, "pk": 2, "raw": "9 км 2 пк"}, "track_1": {"km": 8, "pk": 9, "raw": "8 км 9 пк"}},
+        {"name": "Москва-Пасс.-Смоленская (Белорусская)", "type": "station_op", "track_2": {"km": 11, "pk": 3, "raw": "11 км 3 пк"}, "track_1": {"km": 10, "pk": 10, "raw": "10 км 10 пк"}},
+        {"name": "Беговая", "type": "op", "track_2": {"km": 12, "pk": 4, "raw": "12 км 4 пк"}, "track_1": {"km": 14, "pk": 0, "raw": "~14 км"}},
+        {"name": "Москва-Тов.-Смоленская", "type": "station", "track_2": {"km": 5, "pk": 9, "raw": "~5 км (5пк9–4пк10)"}, "track_1": {"km": 5, "pk": 5, "raw": "~5 км (5пк5–5пк9)"}},
+        {"name": "Москва-Сити", "type": "op", "track_2": {"km": 3, "pk": 6, "raw": "3 км 6 пк"}, "track_1": {"km": 3, "pk": 8, "raw": "3 км 8 пк"}},
+        {"name": "Кутузовская", "type": "op", "track_2": {"km": 2, "pk": 7, "raw": "2 км 7 пк"}, "track_1": {"km": 2, "pk": 9, "raw": "2 км 9 пк"}}
+      ]
+    },
+    "kievsky": {
+      "name": "Киевский ход (Москва-Пасс.-Киевская — Апрелевка)",
+      "objects": [
+        {"name": "Москва-Пасс.-Киевская", "type": "station", "track_1_from_moscow": {"km": 0, "pk": 0, "raw": "0 км"}, "track_2_to_moscow": {"km": 0, "pk": 0, "raw": "0 км"}},
+        {"name": "Поклонная", "type": "op", "track_1_from_moscow": {"km": 1, "pk": 4, "raw": "1 км 4 пк"}, "track_2_to_moscow": {"km": 4, "pk": 1, "raw": "4 км 1 пк"}},
+        {"name": "Москва-Сорт.-Киевская / Минская", "type": "station_op", "track_1_from_moscow": {"km": 5, "pk": 5, "raw": "5 км 5 пк"}, "track_2_to_moscow": {"km": 5, "pk": 6, "raw": "5 км 6 пк"}},
+        {"name": "Матвеевская", "type": "op", "track_1_from_moscow": {"km": 8, "pk": 1, "raw": "8 км 1 пк"}, "track_2_to_moscow": {"km": 8, "pk": 2, "raw": "8 км 2 пк"}},
+        {"name": "Аминьевская", "type": "op", "track_1_from_moscow": {"km": 9, "pk": 2, "raw": "9 км 2 пк"}, "track_2_to_moscow": {"km": 9, "pk": 3, "raw": "9 км 3 пк"}},
+        {"name": "Очаково-1", "type": "station_op", "track_1_from_moscow": {"km": 11, "pk": 6, "raw": "11 км 6 пк"}, "track_2_to_moscow": {"km": 11, "pk": 3, "raw": "11 км 3 пк"}},
+        {"name": "Мещёрская", "type": "op", "track_1_from_moscow": {"km": 14, "pk": 1, "raw": "14 км 1 пк"}, "track_2_to_moscow": {"km": 13, "pk": 8, "raw": "13 км 8 пк"}},
+        {"name": "Солнечная", "type": "station_op", "track_1_from_moscow": {"km": 16, "pk": 8, "raw": "16 км 8 пк"}, "track_2_to_moscow": {"km": 16, "pk": 5, "raw": "16 км 5 пк"}},
+        {"name": "Переделкино", "type": "op", "track_1_from_moscow": {"km": 18, "pk": 7, "raw": "18 км 7 пк"}, "track_2_to_moscow": {"km": 18, "pk": 4, "raw": "18 км 4 пк"}},
+        {"name": "КТСМ (20 км)", "type": "ktsm", "track_1_from_moscow": null, "track_2_to_moscow": {"km": 20, "pk": 1, "raw": "20 км 1 пк"}},
+        {"name": "Мичуринец", "type": "op", "track_1_from_moscow": {"km": 21, "pk": 7, "raw": "21 км 7 пк"}, "track_2_to_moscow": {"km": 21, "pk": 4, "raw": "21 км 4 пк"}},
+        {"name": "Внуково", "type": "station_op", "track_1_from_moscow": {"km": 24, "pk": 6, "raw": "24 км 6 пк"}, "track_2_to_moscow": {"km": 24, "pk": 3, "raw": "24 км 3 пк"}},
+        {"name": "Лесной Городок", "type": "station_op", "track_1_from_moscow": {"km": 28, "pk": 5, "raw": "28 км 5 пк"}, "track_2_to_moscow": {"km": 28, "pk": 2, "raw": "28 км 2 пк"}},
+        {"name": "Толстопальцево", "type": "station_op", "track_1_from_moscow": {"km": 32, "pk": 1, "raw": "32 км 1 пк"}, "track_2_to_moscow": {"km": 31, "pk": 9, "raw": "31 км 9 пк"}},
+        {"name": "Кокошкино", "type": "op", "track_1_from_moscow": {"km": 33, "pk": 4, "raw": "33 км 4 пк"}, "track_2_to_moscow": {"km": 33, "pk": 2, "raw": "33 км 2 пк"}},
+        {"name": "Санино", "type": "op", "track_1_from_moscow": {"km": 36, "pk": 3, "raw": "36 км 3 пк"}, "track_2_to_moscow": {"km": 35, "pk": 10, "raw": "35 км 10 пк"}},
+        {"name": "Крёкшино", "type": "station_op", "track_1_from_moscow": {"km": 38, "pk": 2, "raw": "38 км 2 пк"}, "track_2_to_moscow": {"km": 37, "pk": 9, "raw": "37 км 9 пк"}},
+        {"name": "Победа", "type": "op", "track_1_from_moscow": {"km": 39, "pk": 10, "raw": "39 км 10 пк"}, "track_2_to_moscow": {"km": 39, "pk": 7, "raw": "39 км 7 пк"}},
+        {"name": "Апрелевка", "type": "station_op", "track_1_from_moscow": {"km": 42, "pk": 4, "raw": "42 км 4 пк"}, "track_2_to_moscow": {"km": 42, "pk": 1, "raw": "42 км 1 пк"}}
+      ]
+    }
+  }
+}

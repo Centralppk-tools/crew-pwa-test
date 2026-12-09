@@ -168,6 +168,25 @@
         return `<span class="${pillClass} plan-detail-days-badge">${escapeHtml(foot)}</span>`;
     }
 
+    function eventItemDaysRemaining(item, data) {
+        const q = getQuarterInfo();
+        if (item.kind === 'ot_eb') return daysUntil(data.otEb?.nextCheck);
+        if (item.kind === 'prmo') return daysUntil(data.pmo?.nextDeadline);
+        if (item.kind === 'quarter') {
+            if (data.quarter?.passedKey === q.key) return null;
+            return daysUntil(q.windowEndIso);
+        }
+        return daysUntil(getDateIsoFromData(data, item));
+    }
+
+    function eventItemDaysChipHtml(item, data) {
+        const days = eventItemDaysRemaining(item, data);
+        if (days === null || days === undefined) return '';
+        const pillClass = pillClassForDays(days);
+        const label = countdownFoot(days);
+        return `<span class="${pillClass} event-item-days-chip">${escapeHtml(label)}</span>`;
+    }
+
     function defaultReminderDays(cardId) {
         if (cardId === 'prmo') return 21;
         if (cardId === 'quarter') return 7;
@@ -198,9 +217,11 @@
     function ebGroupDisplay(groupText) {
         const s = String(groupText || '');
         const m = s.match(/\b([IV]+)\s*групп/i);
-        const roman = m ? m[1] : '—';
-        if (/1000/i.test(s)) return `Группа: ${roman} (до 1000В)`;
-        return roman !== '—' ? `Группа: ${roman}` : 'Группа не указана';
+        const roman = m ? m[1] : '';
+        if (!roman) return 'Группа не указана';
+        if (/выше\s*1000|и\s+выше/i.test(s)) return `Группа ${roman} (≥1000 В)`;
+        if (/1000/i.test(s)) return `Группа ${roman} (до 1000 В)`;
+        return `Группа ${roman}`;
     }
 
     function eventCardDataAttr(item) {
@@ -349,6 +370,13 @@
     }
 
     function migrateData(data) {
+        const defaults = defaultComplianceData();
+        ['otEb', 'pmo', 'quarter', 'exam'].forEach((key) => {
+            if (!data[key] || typeof data[key] !== 'object' || Array.isArray(data[key])) {
+                data[key] = { ...defaults[key] };
+                data._needsPersist = true;
+            }
+        });
         if (!data.cardVisible) data.cardVisible = { ...DEFAULT_VISIBLE };
         BUILTIN_IDS.forEach((id) => {
             if (data.cardVisible[id] === undefined) data.cardVisible[id] = DEFAULT_VISIBLE[id];
@@ -571,9 +599,9 @@
         if (item.kind === 'ot_eb') {
             const groupRaw = String(data.otEb?.ebGroup || '').trim();
             if (!groupRaw) {
-                return { text: 'группа не указана', success: false };
+                return { text: 'Группа не указана', success: false };
             }
-            return { text: ebGroupDisplay(groupRaw).toLowerCase(), success: true };
+            return { text: ebGroupDisplay(groupRaw), success: true };
         }
         if (item.kind === 'prmo') {
             if (data.pmo?.fit === false) {
@@ -598,12 +626,14 @@
         const iconClass = eventItemIconClass(item);
         const iconSvg = eventItemIconSvg(item);
         const dataEvent = eventCardDataAttr(item);
+        const daysChip = eventItemDaysChipHtml(item, data);
         return `<button type="button" class="profile-event-item" data-event="${escapeHtml(dataEvent)}" data-compliance-action="open-card" data-card-id="${escapeHtml(item.id)}" aria-label="${escapeHtml(title)}">
   <div class="event-item-icon ${iconClass}" aria-hidden="true">${iconSvg}</div>
   <div class="event-item-text">
     <div class="event-item-title">${escapeHtml(title)}</div>
     <div class="event-item-status ${statusClass}">${escapeHtml(status.text)}</div>
   </div>
+  ${daysChip ? `<div class="event-item-aside">${daysChip}</div>` : ''}
 </button>`;
     }
 
@@ -623,12 +653,22 @@
 
     function setDateOnData(data, dateField, iso) {
         if (!dateField || !iso) return;
-        if (dateField === 'otEb.nextCheck') data.otEb.nextCheck = iso;
-        else if (dateField === 'pmo.nextDeadline') data.pmo.nextDeadline = iso;
-        else if (dateField === 'pmo.lastDate') data.pmo.lastDate = iso;
-        else if (dateField === 'exam.scheduled') data.exam.scheduled = iso;
-        else if (dateField === 'other.deadline') data.other.deadline = iso;
-        else if (dateField === 'quarter.windowEnd') { /* derived from calendar */ }
+        if (dateField === 'otEb.nextCheck') {
+            if (!data.otEb) data.otEb = {};
+            data.otEb.nextCheck = iso;
+        } else if (dateField === 'pmo.nextDeadline') {
+            if (!data.pmo) data.pmo = {};
+            data.pmo.nextDeadline = iso;
+        } else if (dateField === 'pmo.lastDate') {
+            if (!data.pmo) data.pmo = {};
+            data.pmo.lastDate = iso;
+        } else if (dateField === 'exam.scheduled') {
+            if (!data.exam) data.exam = {};
+            data.exam.scheduled = iso;
+        } else if (dateField === 'other.deadline') {
+            if (!data.other) data.other = {};
+            data.other.deadline = iso;
+        } else if (dateField === 'quarter.windowEnd') { /* derived from calendar */ }
         else if (dateField === 'quarter.passedDate') {
             if (!data.quarter) data.quarter = {};
             data.quarter.passedDate = iso;
@@ -893,12 +933,19 @@
                 } else if (item.dateField && item.dateField !== 'quarter.windowEnd') {
                     setDateOnData(data, item.dateField, dateInput.value);
                 }
-                if (item.kind === 'ot_eb') data.otEb.passed = true;
-                if (item.kind === 'trans_sec') data.other.done = false;
+                if (item.kind === 'ot_eb') {
+                    if (!data.otEb) data.otEb = {};
+                    data.otEb.passed = true;
+                }
+                if (item.kind === 'trans_sec') {
+                    if (!data.other) data.other = defaultComplianceData().other;
+                    data.other.done = false;
+                }
             }
 
             if (item.kind === 'ot_eb') {
                 const groupInput = document.getElementById('planDetailEbGroup');
+                if (!data.otEb) data.otEb = {};
                 if (groupInput) data.otEb.ebGroup = groupInput.value.trim();
             }
 
@@ -1270,8 +1317,10 @@
         if (!events || typeof events !== 'object') return;
         const payload = events.data && typeof events.data === 'object' ? events.data : events;
         if (!payload || typeof payload !== 'object') return;
+        const migrated = migrateData({ ...payload });
+        delete migrated._needsPersist;
         try {
-            localStorage.setItem(STORAGE_PREFIX + String(tab || 'default'), JSON.stringify(payload));
+            localStorage.setItem(STORAGE_PREFIX + String(tab || 'default'), JSON.stringify(migrated));
         } catch (_) { /* quota */ }
         renderProfileCompliance(tab);
     };

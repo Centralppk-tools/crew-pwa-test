@@ -1,0 +1,3667 @@
+{
+  "brakes": {
+    "from_moscow": [],
+    "to_moscow": [],
+    "dead_ends": []
+  },
+  "mked_brakes": {
+    "depot": "mked",
+    "source": "Приложение № 1 к поручению от 03.09.2025 № 3662-П",
+    "defaultDepartureRule": {
+      "description": "При отправлении со станции, не указанной в перечне, проверка автоматических и электропневматических тормозов выполняется на первом блок-участке отправления в интервале скорости 40–60 км/ч.",
+      "speedKmh": "40-60",
+      "location": "первый блок-участок"
+    },
+    "terminalArrivals": [
+      {
+        "station": "Москва-Киевская",
+        "direction": "Киевское",
+        "pt": {
+          "location": "5 км 4–1 пк",
+          "speedKmh": "40-60",
+          "note": null
+        },
+        "via": "Поклонная"
+      },
+      {
+        "station": "Калуга-1",
+        "direction": "Киевское",
+        "pt": {
+          "location": "159 км 6–10 пк",
+          "speedKmh": "40-60",
+          "note": null
+        },
+        "via": "Азарово"
+      },
+      {
+        "station": "Москва-Курская",
+        "direction": "Горьковское",
+        "pt": {
+          "location": "5 км 4 пк – 4 км 4 пк",
+          "speedKmh": "Уст.",
+          "note": "тупики"
+        },
+        "via": "Нижегородская"
+      },
+      {
+        "station": "Москва-Каланчёвская",
+        "direction": "Курское / МЦД-4",
+        "pt": null,
+        "ept": {
+          "location": "начало тупикового пути",
+          "speedKmh": "до полной остановки",
+          "note": "при следовании до тупиковых путей"
+        }
+      },
+      {
+        "station": "Балашиха",
+        "direction": "Горьковское",
+        "pt": {
+          "location": "9 км пк 1 по 9 пк",
+          "speedKmh": "Уст.",
+          "note": null
+        },
+        "via": "Горенки"
+      }
+    ],
+    "departures": [
+      {
+        "from": "Москва-Киевская",
+        "to": "Москва-Сортировочная",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "2 км 4–10 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "4 км 2–7 пк",
+          "speedKmh": "40-80"
+        },
+        "via": "Поклонная"
+      },
+      {
+        "from": "Солнечная",
+        "to": "Внуково",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "19 км 1–5 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "21 км 1–5 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Солнечная",
+        "to": "Очаково-1",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "15 км 5–1 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "14 км 4–2 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Новопеределкино",
+        "to": "Солнечная",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "2 км 7–5 пк",
+          "speedKmh": "30-40"
+        },
+        "ept": {
+          "location": "1 км 10–7 пк",
+          "speedKmh": "30-40"
+        }
+      },
+      {
+        "from": "Аэропорт Внуково",
+        "to": "Терминал-Внуково",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "5 км 4–8 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": null
+      },
+      {
+        "from": "Аэропорт Внуково",
+        "to": "Лесной Городок",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "4 км 8–4 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "3 км 8–4 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Терминал-Внуково",
+        "to": "Аэропорт Внуково",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "6 км 8–6 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "5 км 8–6 пк",
+          "speedKmh": "40-60"
+        }
+      },
+      {
+        "from": "Лесной Городок",
+        "to": "Толстопальцево",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "29 км 4–9 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "31 км 5–9 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Лесной Городок",
+        "to": "Внуково",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "27 км 3–1 пк",
+          "speedKmh": "30-40"
+        },
+        "ept": {
+          "location": "24 км 9–6 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Апрелевка",
+        "to": "Селятино",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "43 км 2–6 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "44 км 1–5 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Апрелевка",
+        "to": "Крёкшино",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "40 км 10–7 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "40 км 4–2 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Бекасово-1",
+        "to": "Нара",
+        "direction": "Киевское (нечётное)",
+        "pt": {
+          "location": "63 км 2–4 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "64 км 2–5 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Бекасово-1",
+        "to": "Селятино",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "60 км 2 пк – 59 км 9 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "59 км 3 пк – 58 км 9 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Бекасово-1",
+        "to": "Пожитково",
+        "direction": "БМО (чётное)",
+        "pt": {
+          "location": "62 км 8 пк – 63 км 2 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "231 км 10–6 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Нара",
+        "to": "Бекасово-1",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "68 км 10–5 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "67 км 7–2 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Малоярославец",
+        "to": "Шемякино",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "120 км 7–2 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "119 км 6–1 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Калуга-1",
+        "to": "Азарово",
+        "direction": "Киевское (чётное)",
+        "pt": {
+          "location": "163 км 9–2 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "162 км 7–1 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Калуга-2",
+        "to": "Горенская",
+        "direction": "Сухиничский ход (чётное)",
+        "pt": {
+          "location": "179 км 2 пк – 178 км 9 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "175 км 2 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Сухиничи-Гл.",
+        "to": "Сухиничи-Узловые",
+        "direction": "Сухиничский ход (чётное)",
+        "pt": {
+          "location": "259 км 7–5 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "258 км 5–3 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Москва-Курская",
+        "to": "Нижегородская",
+        "direction": "Горьковское (чётное)",
+        "pt": {
+          "location": "2 км 2–5 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "После ПТ до пл. Серп и Молот",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Нижегородская",
+        "to": "Кусково",
+        "direction": "Горьковское (чётное)",
+        "pt": {
+          "location": "4 км 9–10 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "7 км 4–7 пк",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Железнодорожная",
+        "to": "Реутов",
+        "direction": "Горьковское (нечётное)",
+        "pt": {
+          "location": "23 км 8–4 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "После ПТ до пл. Кучино",
+          "speedKmh": "40-80"
+        }
+      },
+      {
+        "from": "Балашиха",
+        "to": "Стройка",
+        "direction": "Горьковское (нечётное)",
+        "pt": {
+          "location": "11 км 3–1 пк",
+          "speedKmh": "40-60"
+        },
+        "ept": {
+          "location": "После ПТ до пл. Горенки",
+          "speedKmh": "40-80"
+        }
+      }
+    ]
+  },
+  "stations_path": [
+    {
+      "station": "Москва Киевская",
+      "kind": "station",
+      "code": "2000007",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Поклонная",
+      "kind": "station",
+      "code": "2001034",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Минская",
+      "kind": "station",
+      "code": "2001175",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Матвеевское",
+      "kind": "halt",
+      "code": "2000105",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Аминьевская",
+      "kind": "halt",
+      "code": "2001145",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Очаково-1",
+      "kind": "station",
+      "code": "2000215",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Мещерская",
+      "kind": "halt",
+      "code": "2000690",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Солнечная",
+      "kind": "station",
+      "code": "2000315",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_novoperedelkino",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Переделкино",
+      "kind": "halt",
+      "code": "2001795",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Мичуринец",
+      "kind": "halt",
+      "code": "2001143",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Внуково",
+      "kind": "station",
+      "code": "2002950",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Лесной Городок",
+      "kind": "station",
+      "code": "2000730",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_vnukovo",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Толстопальцево",
+      "kind": "halt",
+      "code": "2000036",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Кокошкино",
+      "kind": "station",
+      "code": "2000525",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Санино",
+      "kind": "halt",
+      "code": "2001681",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Крёкшино",
+      "kind": "station",
+      "code": "2002088",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Победа",
+      "kind": "halt",
+      "code": "2001119",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Апрелевка",
+      "kind": "station",
+      "code": "2000440",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Дачная",
+      "kind": "halt",
+      "code": "2002996",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Алабино",
+      "kind": "halt",
+      "code": "2001063",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Селятино",
+      "kind": "station",
+      "code": "2000745",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Рассудово",
+      "kind": "station",
+      "code": "2001043",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Ожигово",
+      "kind": "halt",
+      "code": "2001259",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty"
+      ]
+    },
+    {
+      "station": "Бекасово-1",
+      "kind": "station",
+      "code": "2000998",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Зосимова Пустынь",
+      "kind": "halt",
+      "code": "2001142",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Нара",
+      "kind": "station",
+      "code": "2000475",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Латышская",
+      "kind": "halt",
+      "code": "2001258",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Башкино",
+      "kind": "halt",
+      "code": "2001239",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Ворсино",
+      "kind": "halt",
+      "code": "2001167",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Балабаново",
+      "kind": "halt",
+      "code": "2000695",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Обнинское",
+      "kind": "station",
+      "code": "2001375",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Шемякино",
+      "kind": "halt",
+      "code": "2002990",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Малоярославец",
+      "kind": "station",
+      "code": "2000336",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Ерденево",
+      "kind": "halt",
+      "code": "2001163",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 140 км",
+      "kind": "halt",
+      "code": "2002997",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Суходрев",
+      "kind": "halt",
+      "code": "2000338",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Родинка",
+      "kind": "halt",
+      "code": "2001221",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Сляднево",
+      "kind": "halt",
+      "code": "2001256",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 167 км",
+      "kind": "halt",
+      "code": "2001642",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Тихонова Пустынь",
+      "kind": "station",
+      "code": "2000342",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Муратовка",
+      "kind": "halt",
+      "code": "2000343",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kaluga_suhinichi",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Садовая",
+      "kind": "halt",
+      "code": "2001082",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kaluga_suhinichi",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Азарово",
+      "kind": "halt",
+      "code": "2000369",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kaluga_suhinichi",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Калуга-1",
+      "kind": "station",
+      "code": "2000345",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kaluga",
+        "kaluga_suhinichi",
+        "kresty_kaluga"
+      ]
+    },
+    {
+      "station": "Горенская",
+      "kind": "halt",
+      "code": "2000344",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Калуга - Сергиев Скит",
+      "kind": "station",
+      "code": "2000350",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 188 км",
+      "kind": "halt",
+      "code": "2002998",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Воротынск",
+      "kind": "halt",
+      "code": "2000346",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 196 км",
+      "kind": "halt",
+      "code": "2000451",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 200 км",
+      "kind": "halt",
+      "code": "2002999",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Дяглевка",
+      "kind": "halt",
+      "code": "2001421",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Бабынино",
+      "kind": "halt",
+      "code": "2000348",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 218 км",
+      "kind": "halt",
+      "code": "2001663",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Домашевка",
+      "kind": "halt",
+      "code": "2000349",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Липицы",
+      "kind": "halt",
+      "code": "2001388",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Кудринская",
+      "kind": "halt",
+      "code": "2000352",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 245 км",
+      "kind": "halt",
+      "code": "2003951",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Хотень",
+      "kind": "halt",
+      "code": "2000578",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Сухиничи Узловые",
+      "kind": "station",
+      "code": "2000360",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Сухиничи-Гл.",
+      "kind": "station",
+      "code": "2000370",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kaluga_suhinichi"
+      ]
+    },
+    {
+      "station": "Аэропорт Внуково",
+      "kind": "station",
+      "code": "2001027",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_vnukovo"
+      ]
+    },
+    {
+      "station": "Терминал-Внуково",
+      "kind": "station",
+      "code": "2000714",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_vnukovo"
+      ]
+    },
+    {
+      "station": "Новопеределкино",
+      "kind": "station",
+      "code": "2001004",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_novoperedelkino"
+      ]
+    },
+    {
+      "station": "Поселок Киевский",
+      "kind": "halt",
+      "code": "2001965",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Бекасово-Сорт.",
+      "kind": "station",
+      "code": "2000471",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Бекасово Центральное",
+      "kind": "station",
+      "code": "2001960",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 240 км",
+      "kind": "halt",
+      "code": "2001966",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 241 км",
+      "kind": "halt",
+      "code": "2001967",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Мачихино",
+      "kind": "halt",
+      "code": "2001377",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 250 км",
+      "kind": "halt",
+      "code": "2002033",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 252 км",
+      "kind": "halt",
+      "code": "2001968",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Кресты",
+      "kind": "station",
+      "code": "2001886",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "kiev_kresty",
+        "kresty_kaluga",
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Кутузовская",
+      "kind": "station",
+      "code": "2001222",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва-Сити МЦД-4",
+      "kind": "station",
+      "code": "2001217",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Беговая",
+      "kind": "halt",
+      "code": "2001060",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва Белорусская",
+      "kind": "station",
+      "code": "2000006",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Савеловская D4",
+      "kind": "halt",
+      "code": "2000744",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Марьина Роща",
+      "kind": "halt",
+      "code": "2001196",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Рижская",
+      "kind": "halt",
+      "code": "2000605",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Пл. Трёх Вокзалов",
+      "kind": "station",
+      "code": "2001210",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва Курская",
+      "kind": "station",
+      "code": "2000001",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Серп и Молот",
+      "kind": "halt",
+      "code": "2001230",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Нижегородская",
+      "kind": "station",
+      "code": "2001280",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Чухлинка",
+      "kind": "halt",
+      "code": "2001310",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Кусково",
+      "kind": "halt",
+      "code": "2001066",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Новогиреево",
+      "kind": "halt",
+      "code": "2001150",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Реутов",
+      "kind": "station",
+      "code": "2001036",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Никольское",
+      "kind": "halt",
+      "code": "2000515",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Салтыковская",
+      "kind": "halt",
+      "code": "2001370",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Кучино",
+      "kind": "halt",
+      "code": "2001190",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ольгино",
+      "kind": "halt",
+      "code": "2001185",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Железнодорожная",
+      "kind": "station",
+      "code": "2001070",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Черное",
+      "kind": "halt",
+      "code": "2000640",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Заря",
+      "kind": "halt",
+      "code": "2002000",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Купавна",
+      "kind": "station",
+      "code": "2000530",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Вишняково",
+      "kind": "halt",
+      "code": "2000107",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Электроугли",
+      "kind": "station",
+      "code": "2001325",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Посёлок Воровского",
+      "kind": "halt",
+      "code": "2001006",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Храпуново",
+      "kind": "station",
+      "code": "2001845",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Есино",
+      "kind": "halt",
+      "code": "2001212",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Фрязево",
+      "kind": "station",
+      "code": "2001076",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Казанское",
+      "kind": "halt",
+      "code": "2001211",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Вохна",
+      "kind": "halt",
+      "code": "2001047",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Павловский Посад",
+      "kind": "station",
+      "code": "2001330",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Назарьево",
+      "kind": "halt",
+      "code": "2001177",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Дрезна",
+      "kind": "halt",
+      "code": "2001900",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Кабаново",
+      "kind": "halt",
+      "code": "2000033",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 87 км",
+      "kind": "halt",
+      "code": "2002001",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Орехово-Зуево",
+      "kind": "station",
+      "code": "2000912",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Крутое",
+      "kind": "station",
+      "code": "2001925",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Воиново",
+      "kind": "halt",
+      "code": "2001147",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Усад",
+      "kind": "halt",
+      "code": "2000018",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Глубоково",
+      "kind": "halt",
+      "code": "2001229",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Покров",
+      "kind": "halt",
+      "code": "2001038",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Новое Перепечино",
+      "kind": "halt",
+      "code": "2000719",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Омутище",
+      "kind": "halt",
+      "code": "2001247",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Леоново",
+      "kind": "halt",
+      "code": "2001268",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Петушки",
+      "kind": "station",
+      "code": "2060336",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Костерево",
+      "kind": "halt",
+      "code": "2060337",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Болдино",
+      "kind": "halt",
+      "code": "2060338",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Сушнево",
+      "kind": "halt",
+      "code": "2061489",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Ундол",
+      "kind": "halt",
+      "code": "2060339",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Угор",
+      "kind": "halt",
+      "code": "2060794",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Колокша",
+      "kind": "halt",
+      "code": "2060341",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Юрьевец",
+      "kind": "halt",
+      "code": "2060342",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Владимир",
+      "kind": "station",
+      "code": "2060340",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Металлург",
+      "kind": "halt",
+      "code": "2001132",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Электросталь",
+      "kind": "halt",
+      "code": "2000450",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Машиностроитель",
+      "kind": "halt",
+      "code": "2000660",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Ногинск",
+      "kind": "station",
+      "code": "2001415",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Захарово",
+      "kind": "station",
+      "code": "2001121",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Ленская",
+      "kind": "halt",
+      "code": "2002094",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ковригино",
+      "kind": "halt",
+      "code": "2000317",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 14 км",
+      "kind": "halt",
+      "code": "2001338",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Электрогорск",
+      "kind": "station",
+      "code": "2000011",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Стройка",
+      "kind": "halt",
+      "code": "2000169",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Горенки",
+      "kind": "halt",
+      "code": "2001059",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Балашиха",
+      "kind": "station",
+      "code": "2001940",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Детково",
+      "kind": "station",
+      "code": "2000636",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Столбовая",
+      "kind": "halt",
+      "code": "2000999",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 283 км",
+      "kind": "halt",
+      "code": "2001972",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Сандарово",
+      "kind": "halt",
+      "code": "2001418",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Вяткино",
+      "kind": "halt",
+      "code": "2001971",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 274 км",
+      "kind": "halt",
+      "code": "2001969",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Чернецкое",
+      "kind": "halt",
+      "code": "2001426",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Новогромово",
+      "kind": "halt",
+      "code": "2000707",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Пожитково",
+      "kind": "halt",
+      "code": "2001950",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 221 км",
+      "kind": "halt",
+      "code": "2001964",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Акулово",
+      "kind": "halt",
+      "code": "2001118",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 214 км",
+      "kind": "halt",
+      "code": "2001963",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 211 км",
+      "kind": "halt",
+      "code": "2002028",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Кубинка-1",
+      "kind": "station",
+      "code": "2000082",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Кубинка-2",
+      "kind": "station",
+      "code": "2000316",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 198 км",
+      "kind": "halt",
+      "code": "2001962",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ястребки",
+      "kind": "halt",
+      "code": "2001884",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 191 км",
+      "kind": "halt",
+      "code": "2001961",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 189 км",
+      "kind": "halt",
+      "code": "2000712",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Дюдьково",
+      "kind": "halt",
+      "code": "2001922",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 183 км",
+      "kind": "halt",
+      "code": "2001321",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 178 км",
+      "kind": "halt",
+      "code": "2001958",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 174 км",
+      "kind": "halt",
+      "code": "2002029",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Лукино",
+      "kind": "halt",
+      "code": "2001903",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 165 км",
+      "kind": "halt",
+      "code": "2001849",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Манихино-2",
+      "kind": "halt",
+      "code": "2001864",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Манихино-1",
+      "kind": "halt",
+      "code": "2001044",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 159 км",
+      "kind": "halt",
+      "code": "2000948",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 155 км",
+      "kind": "halt",
+      "code": "2001957",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Жилино",
+      "kind": "halt",
+      "code": "2000940",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Локомотив",
+      "kind": "halt",
+      "code": "2001956",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Поварово-3",
+      "kind": "station",
+      "code": "2000631",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Пост 142 км",
+      "kind": "halt",
+      "code": "2000358",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    },
+    {
+      "station": "Поварово-2",
+      "kind": "station",
+      "code": "2001090",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "bmo_detkovo_povarovo"
+      ]
+    }
+  ],
+  "routes": {},
+  "route_reference": {
+    "source_trains": {
+      "kiev_kaluga": "6149",
+      "kaluga_suhinichi": "6131",
+      "kiev_vnukovo": "7105",
+      "kiev_novoperedelkino": "6003",
+      "kiev_kresty": "6201",
+      "kresty_kaluga": "6148",
+      "mcd4_vladimir": "6993",
+      "mcd4_zakharovo": "6678",
+      "mcd4_electrogorsk": "6660",
+      "mcd4_balashikha": "6644",
+      "bmo_detkovo_povarovo": "6898"
+    },
+    "kiev_kaluga": {
+      "from_moscow": [
+        "Москва Киевская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка",
+        "Дачная",
+        "Алабино",
+        "Селятино",
+        "Рассудово",
+        "Ожигово",
+        "Бекасово-1",
+        "Зосимова Пустынь",
+        "Нара",
+        "Латышская",
+        "Башкино",
+        "Ворсино",
+        "Балабаново",
+        "Обнинское",
+        "Шемякино",
+        "Малоярославец",
+        "Ерденево",
+        "Ост.Пункт 140 км",
+        "Суходрев",
+        "Родинка",
+        "Сляднево",
+        "Ост.Пункт 167 км",
+        "Тихонова Пустынь",
+        "Муратовка",
+        "Садовая",
+        "Азарово",
+        "Калуга-1"
+      ],
+      "to_moscow": [
+        "Калуга-1",
+        "Азарово",
+        "Садовая",
+        "Муратовка",
+        "Тихонова Пустынь",
+        "Ост.Пункт 167 км",
+        "Сляднево",
+        "Родинка",
+        "Суходрев",
+        "Ост.Пункт 140 км",
+        "Ерденево",
+        "Малоярославец",
+        "Шемякино",
+        "Обнинское",
+        "Балабаново",
+        "Ворсино",
+        "Башкино",
+        "Латышская",
+        "Нара",
+        "Зосимова Пустынь",
+        "Бекасово-1",
+        "Ожигово",
+        "Рассудово",
+        "Селятино",
+        "Алабино",
+        "Дачная",
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Москва Киевская"
+      ]
+    },
+    "kaluga_suhinichi": {
+      "from_moscow": [
+        "Калуга-1",
+        "Азарово",
+        "Садовая",
+        "Муратовка",
+        "Горенская",
+        "Калуга - Сергиев Скит",
+        "Ост.Пункт 188 км",
+        "Воротынск",
+        "Ост.Пункт 196 км",
+        "Ост.Пункт 200 км",
+        "Дяглевка",
+        "Бабынино",
+        "Ост.Пункт 218 км",
+        "Домашевка",
+        "Липицы",
+        "Кудринская",
+        "Ост.Пункт 245 км",
+        "Хотень",
+        "Сухиничи Узловые",
+        "Сухиничи-Гл."
+      ],
+      "to_moscow": [
+        "Сухиничи-Гл.",
+        "Сухиничи Узловые",
+        "Хотень",
+        "Ост.Пункт 245 км",
+        "Кудринская",
+        "Липицы",
+        "Домашевка",
+        "Ост.Пункт 218 км",
+        "Бабынино",
+        "Дяглевка",
+        "Ост.Пункт 200 км",
+        "Ост.Пункт 196 км",
+        "Воротынск",
+        "Ост.Пункт 188 км",
+        "Калуга - Сергиев Скит",
+        "Горенская",
+        "Муратовка",
+        "Садовая",
+        "Азарово",
+        "Калуга-1"
+      ]
+    },
+    "kiev_vnukovo": {
+      "from_moscow": [
+        "Москва Киевская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Аэропорт Внуково",
+        "Терминал-Внуково"
+      ],
+      "to_moscow": [
+        "Терминал-Внуково",
+        "Аэропорт Внуково",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Москва Киевская"
+      ]
+    },
+    "kiev_novoperedelkino": {
+      "from_moscow": [
+        "Солнечная",
+        "Новопеределкино"
+      ],
+      "to_moscow": [
+        "Новопеределкино",
+        "Солнечная"
+      ]
+    },
+    "kiev_kresty": {
+      "from_moscow": [
+        "Москва Киевская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка",
+        "Дачная",
+        "Алабино",
+        "Селятино",
+        "Рассудово",
+        "Ожигово",
+        "Бекасово-1",
+        "Поселок Киевский",
+        "Бекасово-Сорт.",
+        "Бекасово Центральное",
+        "Ост.Пункт 240 км",
+        "Ост.Пункт 241 км",
+        "Мачихино",
+        "Ост.Пункт 250 км",
+        "Ост.Пункт 252 км",
+        "Кресты"
+      ],
+      "to_moscow": [
+        "Кресты",
+        "Ост.Пункт 252 км",
+        "Ост.Пункт 250 км",
+        "Мачихино",
+        "Ост.Пункт 241 км",
+        "Ост.Пункт 240 км",
+        "Бекасово Центральное",
+        "Бекасово-Сорт.",
+        "Поселок Киевский",
+        "Бекасово-1",
+        "Ожигово",
+        "Рассудово",
+        "Селятино",
+        "Алабино",
+        "Дачная",
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Москва Киевская"
+      ]
+    },
+    "kresty_kaluga": {
+      "from_moscow": [
+        "Кресты",
+        "Ост.Пункт 252 км",
+        "Ост.Пункт 250 км",
+        "Мачихино",
+        "Ост.Пункт 241 км",
+        "Ост.Пункт 240 км",
+        "Бекасово Центральное",
+        "Бекасово-Сорт.",
+        "Поселок Киевский",
+        "Бекасово-1",
+        "Зосимова Пустынь",
+        "Нара",
+        "Латышская",
+        "Башкино",
+        "Ворсино",
+        "Балабаново",
+        "Обнинское",
+        "Шемякино",
+        "Малоярославец",
+        "Ерденево",
+        "Ост.Пункт 140 км",
+        "Суходрев",
+        "Родинка",
+        "Сляднево",
+        "Ост.Пункт 167 км",
+        "Тихонова Пустынь",
+        "Муратовка",
+        "Садовая",
+        "Азарово",
+        "Калуга-1"
+      ],
+      "to_moscow": [
+        "Калуга-1",
+        "Азарово",
+        "Садовая",
+        "Муратовка",
+        "Тихонова Пустынь",
+        "Ост.Пункт 167 км",
+        "Сляднево",
+        "Родинка",
+        "Суходрев",
+        "Ост.Пункт 140 км",
+        "Ерденево",
+        "Малоярославец",
+        "Шемякино",
+        "Обнинское",
+        "Балабаново",
+        "Ворсино",
+        "Башкино",
+        "Латышская",
+        "Нара",
+        "Зосимова Пустынь",
+        "Бекасово-1",
+        "Поселок Киевский",
+        "Бекасово-Сорт.",
+        "Бекасово Центральное",
+        "Ост.Пункт 240 км",
+        "Ост.Пункт 241 км",
+        "Мачихино",
+        "Ост.Пункт 250 км",
+        "Ост.Пункт 252 км",
+        "Кресты"
+      ]
+    },
+    "mcd4_vladimir": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Казанское",
+        "Вохна",
+        "Павловский Посад",
+        "Назарьево",
+        "Дрезна",
+        "Кабаново",
+        "Ост.Пункт 87 км",
+        "Орехово-Зуево",
+        "Крутое",
+        "Воиново",
+        "Усад",
+        "Глубоково",
+        "Покров",
+        "Новое Перепечино",
+        "Омутище",
+        "Леоново",
+        "Петушки",
+        "Костерево",
+        "Болдино",
+        "Сушнево",
+        "Ундол",
+        "Угор",
+        "Колокша",
+        "Юрьевец",
+        "Владимир"
+      ],
+      "to_moscow": [
+        "Владимир",
+        "Юрьевец",
+        "Колокша",
+        "Угор",
+        "Ундол",
+        "Сушнево",
+        "Болдино",
+        "Костерево",
+        "Петушки",
+        "Леоново",
+        "Омутище",
+        "Новое Перепечино",
+        "Покров",
+        "Глубоково",
+        "Усад",
+        "Воиново",
+        "Крутое",
+        "Орехово-Зуево",
+        "Ост.Пункт 87 км",
+        "Кабаново",
+        "Дрезна",
+        "Назарьево",
+        "Павловский Посад",
+        "Вохна",
+        "Казанское",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_zakharovo": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Металлург",
+        "Электросталь",
+        "Машиностроитель",
+        "Ногинск",
+        "Захарово"
+      ],
+      "to_moscow": [
+        "Захарово",
+        "Ногинск",
+        "Машиностроитель",
+        "Электросталь",
+        "Металлург",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_electrogorsk": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Казанское",
+        "Вохна",
+        "Павловский Посад",
+        "Ленская",
+        "Ковригино",
+        "Ост.Пункт 14 км",
+        "Электрогорск"
+      ],
+      "to_moscow": [
+        "Электрогорск",
+        "Ост.Пункт 14 км",
+        "Ковригино",
+        "Ленская",
+        "Павловский Посад",
+        "Вохна",
+        "Казанское",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_balashikha": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Стройка",
+        "Горенки",
+        "Балашиха"
+      ],
+      "to_moscow": [
+        "Балашиха",
+        "Горенки",
+        "Стройка",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "bmo_detkovo_povarovo": {
+      "from_moscow": [
+        "Детково",
+        "Столбовая",
+        "Ост.Пункт 283 км",
+        "Сандарово",
+        "Вяткино",
+        "Ост.Пункт 274 км",
+        "Чернецкое",
+        "Новогромово",
+        "Кресты",
+        "Ост.Пункт 252 км",
+        "Ост.Пункт 250 км",
+        "Мачихино",
+        "Ост.Пункт 241 км",
+        "Ост.Пункт 240 км",
+        "Бекасово Центральное",
+        "Бекасово-Сорт.",
+        "Поселок Киевский",
+        "Бекасово-1",
+        "Пожитково",
+        "Ост.Пункт 221 км",
+        "Акулово",
+        "Ост.Пункт 214 км",
+        "Ост.Пункт 211 км",
+        "Кубинка-1",
+        "Кубинка-2",
+        "Ост.Пункт 198 км",
+        "Ястребки",
+        "Ост.Пункт 191 км",
+        "Ост.Пункт 189 км",
+        "Дюдьково",
+        "Ост.Пункт 183 км",
+        "Ост.Пункт 178 км",
+        "Ост.Пункт 174 км",
+        "Лукино",
+        "Ост.Пункт 165 км",
+        "Манихино-2",
+        "Манихино-1",
+        "Манихино-2",
+        "Ост.Пункт 159 км",
+        "Ост.Пункт 155 км",
+        "Жилино",
+        "Локомотив",
+        "Поварово-3",
+        "Пост 142 км",
+        "Поварово-2"
+      ],
+      "to_moscow": [
+        "Поварово-2",
+        "Пост 142 км",
+        "Поварово-3",
+        "Локомотив",
+        "Жилино",
+        "Ост.Пункт 155 км",
+        "Ост.Пункт 159 км",
+        "Манихино-2",
+        "Манихино-1",
+        "Манихино-2",
+        "Ост.Пункт 165 км",
+        "Лукино",
+        "Ост.Пункт 174 км",
+        "Ост.Пункт 178 км",
+        "Ост.Пункт 183 км",
+        "Дюдьково",
+        "Ост.Пункт 189 км",
+        "Ост.Пункт 191 км",
+        "Ястребки",
+        "Ост.Пункт 198 км",
+        "Кубинка-2",
+        "Кубинка-1",
+        "Ост.Пункт 211 км",
+        "Ост.Пункт 214 км",
+        "Акулово",
+        "Ост.Пункт 221 км",
+        "Пожитково",
+        "Бекасово-1",
+        "Поселок Киевский",
+        "Бекасово-Сорт.",
+        "Бекасово Центральное",
+        "Ост.Пункт 240 км",
+        "Ост.Пункт 241 км",
+        "Мачихино",
+        "Ост.Пункт 250 км",
+        "Ост.Пункт 252 км",
+        "Кресты",
+        "Новогромово",
+        "Чернецкое",
+        "Ост.Пункт 274 км",
+        "Вяткино",
+        "Сандарово",
+        "Ост.Пункт 283 км",
+        "Столбовая",
+        "Детково"
+      ]
+    }
+  },
+  "line_sections": {
+    "version": 1,
+    "updatedAt": "2026-12-02",
+    "description": "Участки работы МКЭД (Киевское направление, МЦД-4, Горьковское направление, БМО)",
+    "origin": {
+      "title": "Москва Киевская",
+      "yandexCode": "s2000007"
+    },
+    "sections": [
+      {
+        "id": "kiev_kaluga",
+        "title": "Москва Киевская — Калуга-1",
+        "from_moscow": [
+          "Москва Киевская",
+          "Поклонная",
+          "Минская",
+          "Матвеевское",
+          "Аминьевская",
+          "Очаково-1",
+          "Мещерская",
+          "Солнечная",
+          "Переделкино",
+          "Мичуринец",
+          "Внуково",
+          "Лесной Городок",
+          "Толстопальцево",
+          "Кокошкино",
+          "Санино",
+          "Крёкшино",
+          "Победа",
+          "Апрелевка",
+          "Дачная",
+          "Алабино",
+          "Селятино",
+          "Рассудово",
+          "Ожигово",
+          "Бекасово-1",
+          "Зосимова Пустынь",
+          "Нара",
+          "Латышская",
+          "Башкино",
+          "Ворсино",
+          "Балабаново",
+          "Обнинское",
+          "Шемякино",
+          "Малоярославец",
+          "Ерденево",
+          "Ост.Пункт 140 км",
+          "Суходрев",
+          "Родинка",
+          "Сляднево",
+          "Ост.Пункт 167 км",
+          "Тихонова Пустынь",
+          "Муратовка",
+          "Садовая",
+          "Азарово",
+          "Калуга-1"
+        ]
+      },
+      {
+        "id": "kaluga_suhinichi",
+        "title": "Калуга-1 — Сухиничи-Главные",
+        "from_moscow": [
+          "Калуга-1",
+          "Азарово",
+          "Садовая",
+          "Муратовка",
+          "Горенская",
+          "Калуга - Сергиев Скит",
+          "Ост.Пункт 188 км",
+          "Воротынск",
+          "Ост.Пункт 196 км",
+          "Ост.Пункт 200 км",
+          "Дяглевка",
+          "Бабынино",
+          "Ост.Пункт 218 км",
+          "Домашевка",
+          "Липицы",
+          "Кудринская",
+          "Ост.Пункт 245 км",
+          "Хотень",
+          "Сухиничи Узловые",
+          "Сухиничи-Гл."
+        ]
+      },
+      {
+        "id": "kiev_vnukovo",
+        "title": "Москва Киевская — Терминал-Внуково",
+        "from_moscow": [
+          "Москва Киевская",
+          "Поклонная",
+          "Минская",
+          "Матвеевское",
+          "Аминьевская",
+          "Очаково-1",
+          "Мещерская",
+          "Солнечная",
+          "Переделкино",
+          "Мичуринец",
+          "Внуково",
+          "Лесной Городок",
+          "Аэропорт Внуково",
+          "Терминал-Внуково"
+        ]
+      },
+      {
+        "id": "kiev_novoperedelkino",
+        "title": "Солнечная — Новопеределкино",
+        "from_moscow": [
+          "Солнечная",
+          "Новопеределкино"
+        ]
+      },
+      {
+        "id": "kiev_kresty",
+        "title": "Москва Киевская — Кресты",
+        "from_moscow": [
+          "Москва Киевская",
+          "Поклонная",
+          "Минская",
+          "Матвеевское",
+          "Аминьевская",
+          "Очаково-1",
+          "Мещерская",
+          "Солнечная",
+          "Переделкино",
+          "Мичуринец",
+          "Внуково",
+          "Лесной Городок",
+          "Толстопальцево",
+          "Кокошкино",
+          "Санино",
+          "Крёкшино",
+          "Победа",
+          "Апрелевка",
+          "Дачная",
+          "Алабино",
+          "Селятино",
+          "Рассудово",
+          "Ожигово",
+          "Бекасово-1",
+          "Поселок Киевский",
+          "Бекасово-Сорт.",
+          "Бекасово Центральное",
+          "Ост.Пункт 240 км",
+          "Ост.Пункт 241 км",
+          "Мачихино",
+          "Ост.Пункт 250 км",
+          "Ост.Пункт 252 км",
+          "Кресты"
+        ]
+      },
+      {
+        "id": "kresty_kaluga",
+        "title": "Кресты — Калуга-1",
+        "from_moscow": [
+          "Кресты",
+          "Ост.Пункт 252 км",
+          "Ост.Пункт 250 км",
+          "Мачихино",
+          "Ост.Пункт 241 км",
+          "Ост.Пункт 240 км",
+          "Бекасово Центральное",
+          "Бекасово-Сорт.",
+          "Поселок Киевский",
+          "Бекасово-1",
+          "Зосимова Пустынь",
+          "Нара",
+          "Латышская",
+          "Башкино",
+          "Ворсино",
+          "Балабаново",
+          "Обнинское",
+          "Шемякино",
+          "Малоярославец",
+          "Ерденево",
+          "Ост.Пункт 140 км",
+          "Суходрев",
+          "Родинка",
+          "Сляднево",
+          "Ост.Пункт 167 км",
+          "Тихонова Пустынь",
+          "Муратовка",
+          "Садовая",
+          "Азарово",
+          "Калуга-1"
+        ]
+      },
+      {
+        "id": "mcd4_vladimir",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Владимир",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Казанское",
+          "Вохна",
+          "Павловский Посад",
+          "Назарьево",
+          "Дрезна",
+          "Кабаново",
+          "Ост.Пункт 87 км",
+          "Орехово-Зуево",
+          "Крутое",
+          "Воиново",
+          "Усад",
+          "Глубоково",
+          "Покров",
+          "Новое Перепечино",
+          "Омутище",
+          "Леоново",
+          "Петушки",
+          "Костерево",
+          "Болдино",
+          "Сушнево",
+          "Ундол",
+          "Угор",
+          "Колокша",
+          "Юрьевец",
+          "Владимир"
+        ]
+      },
+      {
+        "id": "mcd4_zakharovo",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Захарово",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Металлург",
+          "Электросталь",
+          "Машиностроитель",
+          "Ногинск",
+          "Захарово"
+        ]
+      },
+      {
+        "id": "mcd4_electrogorsk",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Электрогорск",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Казанское",
+          "Вохна",
+          "Павловский Посад",
+          "Ленская",
+          "Ковригино",
+          "Ост.Пункт 14 км",
+          "Электрогорск"
+        ]
+      },
+      {
+        "id": "mcd4_balashikha",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Балашиха",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Стройка",
+          "Горенки",
+          "Балашиха"
+        ]
+      },
+      {
+        "id": "bmo_detkovo_povarovo",
+        "title": "БМО: Детково — Бекасово-1 — Кубинка-2 — Поварово-2",
+        "from_moscow": [
+          "Детково",
+          "Столбовая",
+          "Ост.Пункт 283 км",
+          "Сандарово",
+          "Вяткино",
+          "Ост.Пункт 274 км",
+          "Чернецкое",
+          "Новогромово",
+          "Кресты",
+          "Ост.Пункт 252 км",
+          "Ост.Пункт 250 км",
+          "Мачихино",
+          "Ост.Пункт 241 км",
+          "Ост.Пункт 240 км",
+          "Бекасово Центральное",
+          "Бекасово-Сорт.",
+          "Поселок Киевский",
+          "Бекасово-1",
+          "Пожитково",
+          "Ост.Пункт 221 км",
+          "Акулово",
+          "Ост.Пункт 214 км",
+          "Ост.Пункт 211 км",
+          "Кубинка-1",
+          "Кубинка-2",
+          "Ост.Пункт 198 км",
+          "Ястребки",
+          "Ост.Пункт 191 км",
+          "Ост.Пункт 189 км",
+          "Дюдьково",
+          "Ост.Пункт 183 км",
+          "Ост.Пункт 178 км",
+          "Ост.Пункт 174 км",
+          "Лукино",
+          "Ост.Пункт 165 км",
+          "Манихино-2",
+          "Манихино-1",
+          "Манихино-2",
+          "Ост.Пункт 159 км",
+          "Ост.Пункт 155 км",
+          "Жилино",
+          "Локомотив",
+          "Поварово-3",
+          "Пост 142 км",
+          "Поварово-2"
+        ]
+      }
+    ]
+  }
+}

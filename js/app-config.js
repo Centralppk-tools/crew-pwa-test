@@ -1,11 +1,10 @@
-window.APP_BUILD_ID = '4.1.4';
+window.APP_BUILD_ID = '6.1.12';
 
 window.APP_CONFIG = {
-    APP_BUILD_ID: window.APP_BUILD_ID,
+    APP_BUILD_ID: '6.1.12',
     yandexProxy: '',
     yandexClientToken: '',
-    webPushVapidPublicKey: 'BPKYfiRk4SLmag3Q4xclEcQB8TkYY-3r-jfzo00lXFjW6JSIDi8-F7MDH72MEIhsLeFSSY62fYlrR-h5-hMVA1A',
-    depotApiUrl: 'https://script.google.com/macros/s/AKfycbyXZtOedTna78AwC4bvdGnMqXxqZ1cflSwODYXYIjm7zWA2BfYqpBJlhDZ0JzqozW4RkA/exec',
+    webPushVapidPublicKey: 'BAPWYGUxo-sOl6osknXeMQy3J7YEutFIey-S9fNc1fFgMa7CSe-waVrXeFLVDv4uvbErUDYaRVjDxZ9GDeRvH8o',
     cloudtipsLayoutId: '0c990fdb',
     cloudtipsPaymentUrl: 'https://pay.cloudtips.ru/p/0c990fdb',
     cloudtipsFeeApiUrl: 'https://api.cloudtips.ru/api/payment/fee',
@@ -16,9 +15,10 @@ window.APP_CONFIG = {
         enabled: true
     },
     sheduleMax: {
-        s3BaseUrl: 'https://shedulemax-public.s3.cloud.ru',
+        s3BaseUrl: '',
         functionUrl: '',
-        useDirectS3: true,
+        useCrewDataMirror: true,
+        useDirectS3: false,
         preferStopsApi: false,
         preferBoardApi: false,
         threadRev: 14

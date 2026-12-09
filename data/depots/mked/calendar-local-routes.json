@@ -1,0 +1,72 @@
+{
+  "version": "1.1.0",
+  "description": "Быстрые локальные маршруты календаря. Основные маршруты — из shift-templates.json.",
+  "presets": [
+    {
+      "id": "d99",
+      "route": "Д99",
+      "label": "Д99",
+      "kind": "day",
+      "hours": 11,
+      "startTime": "7:00",
+      "endTime": "18:00",
+      "hint": "День · 7:00–18:00 · 11 ч"
+    },
+    {
+      "id": "n99",
+      "route": "Н99",
+      "label": "Н99",
+      "kind": "night",
+      "hours": 5,
+      "nightHours": 5,
+      "startTime": "19:00",
+      "endTime": "1:00",
+      "morningRoute": "У99",
+      "hint": "Ночь · 19:00–1:00 · 5 ч"
+    },
+    {
+      "id": "u99",
+      "route": "У99",
+      "label": "У99",
+      "kind": "morning",
+      "hours": 6,
+      "startTime": "1:00",
+      "endTime": "7:00",
+      "hint": "Утро · 1:00–7:00 · 6 ч"
+    },
+    {
+      "id": "to",
+      "route": "ТО",
+      "label": "ТО",
+      "kind": "tech",
+      "hours": 6,
+      "payHours": 6,
+      "hint": "ТО · 6 ч"
+    },
+    {
+      "id": "i",
+      "route": "И",
+      "label": "И",
+      "kind": "tech",
+      "hoursEditable": true,
+      "defaultHours": 8,
+      "hint": "Инструктаж · часы вручную"
+    },
+    {
+      "id": "v",
+      "route": "В",
+      "label": "В",
+      "kind": "rest",
+      "hours": 0,
+      "hint": "Выходной · замена на смену — оплата ×2 за этот день"
+    },
+    {
+      "id": "bl",
+      "route": "БЛ",
+      "label": "БЛ",
+      "kind": "rest",
+      "hours": 0,
+      "hint": "Больничный лист"
+    }
+  ]
+}

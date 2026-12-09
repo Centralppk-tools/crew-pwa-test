@@ -319,17 +319,40 @@
     line-height: 1.25;
 }
 
+#screen-profile .profile-unified-card .event-item-aside {
+    flex-shrink: 0;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    max-width: 42%;
+}
+
+#screen-profile .profile-unified-card .event-item-days-chip {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 9999px;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: normal;
+    text-align: center;
+    box-sizing: border-box;
+}
+
 #screen-profile .profile-unified-card .text-muted { color: #64748b; }
 #screen-profile .profile-unified-card .text-success { color: #34d399; font-weight: 500; }
 
 #screen-profile .profile-unified-card .profile-bottom-actions {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 10px;
+    display: block;
     width: 100%;
     margin: 10px 0 0;
     padding: 0 14px 12px;
     box-sizing: border-box;
+}
+
+#screen-profile .profile-unified-card .profile-bottom-actions .profile-action-btn {
+    width: 100%;
 }
 
 #screen-profile .profile-unified-card .profile-action-btn {
@@ -352,66 +375,6 @@
     background: transparent;
     border: 1px dashed rgba(255, 255, 255, 0.18);
     color: #94a3b8;
-}
-
-#screen-profile .profile-unified-card .avg-salary-input-box {
-    height: 50px;
-    box-sizing: border-box;
-    background: #22262f;
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    border-radius: 14px;
-    padding: 6px 12px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0;
-    min-width: 0;
-}
-
-#screen-profile .profile-unified-card .avg-salary-label {
-    font-size: 10px;
-    font-weight: 500;
-    color: #64748b;
-    line-height: 1;
-    letter-spacing: 0.02em;
-}
-
-#screen-profile .profile-unified-card .avg-salary-field-wrap {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-top: 3px;
-    width: 100%;
-    min-width: 0;
-}
-
-#screen-profile .profile-unified-card .avg-salary-field {
-    flex: 1;
-    min-width: 0;
-    width: 100%;
-    border: none;
-    outline: none;
-    background: transparent;
-    color: #f8fafc;
-    font-size: 14px;
-    font-weight: 600;
-    font-family: inherit;
-    padding: 0;
-    line-height: 1.2;
-}
-
-#screen-profile .profile-unified-card .avg-salary-field::placeholder {
-    color: #475569;
-    font-weight: 500;
-}
-
-#screen-profile .profile-unified-card .currency-sign {
-    flex-shrink: 0;
-    font-size: 13px;
-    font-weight: 500;
-    color: #94a3b8;
-    line-height: 1;
 }
 
 #screen-profile .profile-unified-card .card-drag-handle {
@@ -625,8 +588,1064 @@
     color: var(--text-muted, #64748b);
 }
 
+#screen-profile .profile-card--payroll-settings {
+    animation-delay: 0.16s;
+    margin-top: 0;
+    padding: 12px 14px;
+    background: var(--profile-surface, #16181f);
+    border: 1px solid var(--profile-border, rgba(255, 255, 255, 0.07));
+    border-radius: var(--profile-radius, 18px);
+    box-shadow: none;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: clip;
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-settings-sheet {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#screen-profile .payroll-settings-sheet__summary {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    text-align: inherit;
+    cursor: pointer;
+    min-width: 0;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.28s var(--app-ease, ease);
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__summary {
+    cursor: default;
+    pointer-events: none;
+}
+
+#screen-profile .payroll-settings-sheet__title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    color: #f1f5f9;
+    letter-spacing: -0.01em;
+}
+
+#screen-profile .payroll-settings-sheet__handle {
+    display: block;
+    width: 36px;
+    height: 4px;
+    margin: 0 auto;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.22);
+    flex-shrink: 0;
+    transition: transform 0.35s var(--app-ease, ease), opacity 0.28s ease, background 0.2s ease;
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__handle {
+    background: rgba(255, 255, 255, 0.32);
+}
+
+#screen-profile .payroll-settings-sheet__expand {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+        grid-template-rows 0.5s var(--app-ease, cubic-bezier(0.22, 1, 0.36, 1)),
+        opacity 0.4s var(--app-ease, ease);
+    min-width: 0;
+    will-change: grid-template-rows;
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__expand {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+#screen-profile .payroll-settings-sheet__body {
+    overflow: hidden;
+    min-height: 0;
+    margin-top: 0;
+    padding-top: 10px;
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__body {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-ui-section {
+    animation: payrollSheetSectionIn 0.42s var(--app-ease, ease) backwards;
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-ui-section--extra {
+    animation-delay: 0.07s;
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__save-block {
+    animation: payrollSheetSectionIn 0.42s var(--app-ease, ease) 0.12s backwards;
+}
+
+@keyframes payrollSheetSectionIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#screen-profile .payroll-settings-sheet__handle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 2px 0 0;
+    padding: 8px 0 2px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    -webkit-tap-highlight-color: transparent;
+    transition: margin-top 0.5s var(--app-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+#screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__handle-btn {
+    margin-top: 10px;
+}
+
+#screen-profile .payroll-settings-sheet__handle-btn:active .payroll-settings-sheet__handle {
+    transform: scaleX(0.88);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #screen-profile .payroll-settings-sheet__expand,
+    #screen-profile .payroll-settings-sheet__handle,
+    #screen-profile .payroll-settings-sheet__handle-btn,
+    #screen-profile .payroll-settings-sheet.is-expanded .payroll-ui-section,
+    #screen-profile .payroll-settings-sheet.is-expanded .payroll-settings-sheet__save-block {
+        transition-duration: 0.01ms !important;
+        animation: none !important;
+    }
+}
+
+#screen-profile .payroll-settings-sheet__save-block {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+}
+
+#screen-profile .payroll-settings-sheet__save-hint {
+    margin: 0;
+    min-height: 1.25em;
+    font-size: 12px;
+    line-height: 1.35;
+    color: #94a3b8;
+    text-align: center;
+}
+
+#screen-profile .payroll-settings-sheet__save-hint.is-ok {
+    color: #6ee7b7;
+}
+
+#screen-profile .payroll-settings-sheet__save-hint.is-warn {
+    color: #fbbf24;
+}
+
+#screen-profile .payroll-settings-sheet__save-hint.is-error {
+    color: #f87171;
+}
+
+#screen-profile .payroll-settings-sheet__actions {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+#screen-profile .payroll-settings-sheet__save {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    height: 44px;
+    margin: 0;
+    padding: 0 16px;
+    border: none;
+    border-radius: 12px;
+    background: var(--brand-grad);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.15s ease, transform 0.12s ease;
+    white-space: nowrap;
+}
+
+#screen-profile .payroll-settings-sheet__save:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+#screen-profile .payroll-settings-sheet__save:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+#screen-profile .payroll-settings-sheet__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0 12px;
+    height: 44px;
+    border: 1px solid rgba(52, 211, 153, 0.28);
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(6, 199, 133, 0.12), rgba(2, 76, 78, 0.18));
+    color: #6ee7b7;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+    white-space: nowrap;
+}
+
+#screen-profile .payroll-settings-sheet__cta:active {
+    transform: scale(0.98);
+    background: linear-gradient(135deg, rgba(6, 199, 133, 0.18), rgba(2, 76, 78, 0.26));
+}
+
+#screen-profile .profile-payroll-settings__hint {
+    margin: 12px 0 0;
+    font-size: 12px;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+#screen-profile .payroll-live-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #252833;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    min-width: 0;
+}
+
+#screen-profile .payroll-live-card__role {
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f1f5f9;
+    white-space: nowrap;
+}
+
+#screen-profile .payroll-live-card__rate {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: #34d399;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#screen-profile .payroll-live-card__shift {
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 500;
+    color: #8e8e93;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 420px) {
+    #screen-profile .payroll-ui-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    #screen-profile .payroll-ui-row__ctrl .payroll-seg--row4 {
+        max-width: none;
+    }
+
+    #screen-profile .payroll-live-card__rate {
+        font-size: 14px;
+    }
+}
+
+#screen-profile .payroll-ui-section {
+    margin-bottom: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    background: #1e2129;
+}
+
+#screen-profile .payroll-ui-section__head {
+    margin: 0;
+    padding: 8px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    text-align: center;
+    color: #d8d4e8;
+}
+
+#screen-profile .payroll-ui-section--main .payroll-ui-section__head {
+    background: #3f3d56;
+}
+
+#screen-profile .payroll-ui-section--extra .payroll-ui-section__head {
+    background: #563f3d;
+    color: #e8d0d0;
+}
+
+#screen-profile .payroll-ui-section__body {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#screen-profile .payroll-ui-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+#screen-profile .payroll-ui-row--tools {
+    align-items: center;
+}
+
+#screen-profile .payroll-ui-row__text {
+    min-width: 0;
+}
+
+#screen-profile .payroll-ui-row__ctrl {
+    min-width: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#screen-profile .payroll-ui-row__ctrl .payroll-seg {
+    min-width: 168px;
+    max-width: 220px;
+}
+
+#screen-profile .payroll-ui-row__ctrl--income {
+    justify-content: flex-start;
+}
+
+#screen-profile .payroll-ui-row__ctrl--income .payroll-inline-input {
+    max-width: 100%;
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 4px;
+    min-width: 148px;
+    max-width: 220px;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact {
+    display: flex;
+    width: 100%;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    min-height: 0;
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact .payroll-switch__track {
+    width: 30px;
+    height: 17px;
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact.is-on .payroll-switch__track,
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact .payroll-switch__input:checked + .payroll-switch__track {
+    border: none;
+    box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.32);
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact .payroll-switch__thumb {
+    top: 2px;
+    left: 2px;
+    width: 13px;
+    height: 13px;
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact.is-on .payroll-switch__thumb,
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact .payroll-switch__input:checked + .payroll-switch__track .payroll-switch__thumb {
+    transform: translateX(13px);
+}
+
+#screen-profile .payroll-ui-row__ctrl--toggles .payroll-switch--compact .payroll-switch__text {
+    flex: 1 1 auto;
+    margin-left: 0;
+    text-align: right;
+    font-size: 11px;
+    font-weight: 500;
+    color: #cbd5e1;
+    white-space: nowrap;
+}
+
+#screen-profile .payroll-ui-hint {
+    margin: 4px 0 0;
+    font-size: 10px;
+    line-height: 1.35;
+    color: #64748b;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+#screen-profile .payroll-inline-input {
+    width: 100%;
+    min-width: 120px;
+    max-width: 200px;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #252833;
+    color: #f1f5f9;
+    font-size: 12px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-inline-input::placeholder {
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+}
+
+#screen-profile .payroll-inline-input--num::placeholder {
+    text-transform: none;
+    font-size: 11px;
+    letter-spacing: 0;
+}
+
+#screen-profile .payroll-inline-input-wrap {
+    display: inline-flex;
+    align-items: center;
+    max-width: 200px;
+    width: 100%;
+}
+
+#screen-profile .payroll-inline-input-wrap--suffix .payroll-inline-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-right: none;
+}
+
+#screen-profile .payroll-inline-input__suffix {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 0 10px 10px 0;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: none;
+    background: #1e2129;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 600;
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-ui-label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+#screen-profile .payroll-seg {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    padding: 3px;
+    border-radius: 12px;
+    background: #1c222b;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-seg--cols3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#screen-profile .payroll-seg--row4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#screen-profile .payroll-seg--compact .payroll-seg__btn {
+    font-size: 12px;
+    padding: 6px 4px;
+    min-height: 36px;
+}
+
+#screen-profile .payroll-seg--row4 .payroll-seg__btn {
+    min-height: 36px;
+    padding: 6px 4px;
+    font-size: 12px;
+}
+
+#screen-profile .payroll-seg__btn {
+    margin: 0;
+    padding: 6px 4px;
+    min-height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+}
+
+#screen-profile .payroll-seg__btn small {
+    display: block;
+    margin-top: 2px;
+    font-size: 9px;
+    font-weight: 500;
+    opacity: 0.85;
+}
+
+#screen-profile .payroll-ui-section--main .payroll-seg__btn.is-active,
+#screen-profile .payroll-seg__btn.is-active {
+    background: rgba(52, 211, 153, 0.22);
+    color: #ecfdf5;
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    box-shadow: none;
+}
+
+#screen-profile .payroll-seg--accent-warn .payroll-seg__btn.is-active {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fecaca;
+    border-color: rgba(248, 113, 113, 0.45);
+}
+
+#screen-profile .payroll-seg__btn:not(.is-active) {
+    border: 1px solid transparent;
+}
+
+#screen-profile .payroll-switch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1 1 0;
+    min-width: 0;
+    cursor: pointer;
+    user-select: none;
+}
+
+#screen-profile .payroll-switch--compact .payroll-switch__text {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#screen-profile .payroll-switch__track {
+    position: relative;
+    width: 40px;
+    height: 22px;
+    flex-shrink: 0;
+    border-radius: 999px;
+    background: #3f4a59;
+    transition: background 0.2s;
+}
+
+#screen-profile .payroll-switch.is-on .payroll-switch__track,
+#screen-profile .payroll-switch__input:checked + .payroll-switch__track {
+    background: rgba(16, 80, 72, 0.85);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    box-sizing: border-box;
+}
+
+#screen-profile .payroll-switch__thumb {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #e8eef7;
+    box-shadow: none;
+    transition: transform 0.2s;
+}
+
+#screen-profile .payroll-switch.is-on .payroll-switch__thumb,
+#screen-profile .payroll-switch__input:checked + .payroll-switch__track .payroll-switch__thumb {
+    transform: translateX(18px);
+}
+
+#screen-profile .payroll-switch__text {
+    font-size: 12px;
+    color: #e8eef7;
+    line-height: 1.2;
+    min-width: 0;
+}
+
+#screen-profile .payroll-switch__text small {
+    display: block;
+    margin-top: 1px;
+    font-size: 10px;
+    color: #64748b;
+}
+
 #screen-profile .profile-card--split {
     animation-delay: 0.12s;
+}
+
+/* === Payroll screen === */
+#screen-payroll {
+    --profile-page-bg: #0e1015;
+    background: var(--profile-page-bg);
+    color: #f8fafc;
+    overflow-x: clip;
+}
+
+#screen-payroll .phone-screen,
+#screen-payroll .payroll-app-wrap {
+    background: var(--profile-page-bg);
+    padding: 0;
+    min-height: auto;
+    border: none;
+    border-radius: 0;
+}
+
+#screen-payroll .payroll-screen-header {
+    width: 100%;
+    box-sizing: border-box;
+    padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: linear-gradient(180deg, rgba(22, 24, 31, 0.98) 0%, rgba(14, 16, 21, 0.92) 100%);
+}
+
+#screen-payroll .payroll-header-bar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 0 10px;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+#screen-payroll .payroll-screen-back {
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    color: #e8eef7;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#screen-payroll .payroll-screen-back:active {
+    transform: scale(0.96);
+    background: rgba(255, 255, 255, 0.07);
+}
+
+#screen-payroll .payroll-screen-head {
+    width: 100%;
+    min-width: 0;
+    padding: 0 44px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#screen-payroll .payroll-screen-title {
+    margin: 0 0 8px;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #f1f5f9;
+}
+
+#screen-payroll .payroll-month-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    max-width: 100%;
+    padding: 4px 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+#screen-payroll .payroll-month-chip__btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: #94a3b8;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#screen-payroll .payroll-month-chip__btn:hover {
+    color: #e8eef7;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+#screen-payroll .payroll-month-chip__btn:active {
+    transform: scale(0.94);
+}
+
+#screen-payroll .payroll-screen-month {
+    min-width: 108px;
+    padding: 0 4px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #e8eef7;
+    white-space: nowrap;
+}
+
+#screen-payroll .screen-card--payroll {
+    width: calc(100% - 32px);
+    max-width: none;
+    margin: 0 16px calc(16px + env(safe-area-inset-bottom, 0px));
+    padding: 4px 0 8px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    box-sizing: border-box;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+#screen-payroll .payroll-live-card--screen {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #252833;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    min-width: 0;
+    flex-shrink: 0;
+}
+
+#screen-payroll .payroll-live-card__role {
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f1f5f9;
+    white-space: nowrap;
+}
+
+#screen-payroll .payroll-live-card__rate {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: #34d399;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#screen-payroll .payroll-live-card__shift {
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 500;
+    color: #8e8e93;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+#screen-payroll .payroll-screen-body {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+#screen-payroll .payroll-sheet {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+#screen-payroll .payroll-empty {
+    margin: 0;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+#screen-payroll .payroll-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+}
+
+#screen-payroll .payroll-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-height: 76px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #16181f;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-sizing: border-box;
+}
+
+#screen-payroll .payroll-card--primary {
+    grid-column: 1 / -1;
+    min-height: 84px;
+    background: #1c222b;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+#screen-payroll .payroll-card--primary .payroll-card__value {
+    font-size: 22px;
+    color: #34d399;
+}
+
+#screen-payroll .payroll-card__label {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted, #94a3b8);
+}
+
+#screen-payroll .payroll-card__value {
+    display: block;
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.25;
+}
+
+#screen-payroll .payroll-card__sub {
+    display: block;
+    margin-top: 2px;
+    font-size: 10px;
+    line-height: 1.2;
+    color: #64748b;
+}
+
+#screen-payroll .payroll-block {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #16181f;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-sizing: border-box;
+}
+
+#screen-payroll .payroll-block__title {
+    margin: 0 0 4px;
+    padding: 0 2px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+}
+
+#screen-payroll .payroll-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+#screen-payroll .payroll-lines > * + * {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#screen-payroll .payroll-line__label {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-right: 10px;
+    color: var(--text-muted, #94a3b8);
+    line-height: 1.35;
+}
+
+#screen-payroll .payroll-line__value {
+    color: #e8eef7;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+#screen-payroll .payroll-accrual-fold {
+    width: 100%;
+    margin: 0;
+    border: none;
+}
+
+#screen-payroll .payroll-accrual-fold__summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    margin: 6px 0 0;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #a7f3d0;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(6, 199, 133, 0.14), rgba(2, 76, 78, 0.22));
+    border: 1px solid rgba(52, 211, 153, 0.28);
+    box-sizing: border-box;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+#screen-payroll .payroll-accrual-fold__summary::-webkit-details-marker {
+    display: none;
+}
+
+#screen-payroll .payroll-accrual-fold__summary-text {
+    flex: 1 1 auto;
+    text-align: left;
+}
+
+#screen-payroll .payroll-accrual-fold__chev {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    margin-top: -2px;
+    opacity: 0.9;
+    transition: transform 0.2s ease;
+}
+
+#screen-payroll .payroll-accrual-fold[open] .payroll-accrual-fold__chev {
+    transform: rotate(-135deg);
+    margin-top: 2px;
+}
+
+#screen-payroll .payroll-accrual-fold[open] .payroll-accrual-fold__summary {
+    border-color: rgba(52, 211, 153, 0.4);
+    background: linear-gradient(135deg, rgba(6, 199, 133, 0.2), rgba(2, 76, 78, 0.3));
+}
+
+#screen-payroll .payroll-lines--nested > .payroll-line {
+    padding: 8px 0 8px 8px;
+    font-size: 12px;
+}
+
+#screen-payroll .payroll-lines--nested > * + * {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#screen-payroll .payroll-accrual-fold[open] .payroll-lines--nested {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+#screen-payroll .payroll-refs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+#screen-payroll .payroll-ref {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #16181f;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--text-muted, #94a3b8);
+    box-sizing: border-box;
 }
 
 #screen-profile .profile-footer {
@@ -1028,6 +2047,23 @@
     min-width: 0;
 }
 
+#screen-profile .profile-stats-fact--open-sheet {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.15s ease;
+}
+
+#screen-profile .profile-stats-fact--open-sheet:active {
+    opacity: 0.88;
+}
+
 #screen-profile .profile-stats-fact__label {
     font-size: 11px;
     font-weight: 400;
@@ -1046,6 +2082,17 @@
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
+}
+
+@keyframes profile-money-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
+}
+
+#screen-profile #profileEarnedFact.is-loading,
+#screen-profile #profileSchedulePay.is-loading {
+    animation: profile-money-pulse 1.1s ease-in-out infinite;
+    will-change: opacity;
 }
 
 #screen-profile .profile-subtle-divider {
@@ -2297,7 +3344,7 @@
     background: #2c2533;
     border-radius: 10px 10px 0 0;
     font-size: 12.5px;
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: -0.01em;
     line-height: 1.15;
 }
@@ -2803,7 +3850,7 @@ body.plan-sheet-open {
     color: #0f172a;
     font: inherit;
     font-size: 12px;
-    font-weight: 800;
+    font-weight: 700;
     white-space: nowrap;
     cursor: pointer;
     transition: background 0.15s ease, transform 0.12s ease;
@@ -3187,7 +4234,7 @@ body.plan-sheet-open {
 .plan-settings-add__title {
     margin: 0 0 10px;
     font-size: 11px;
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--pe-cyan, #38c8de);
@@ -3275,8 +4322,9 @@ body.plan-sheet-open {
 
 /* === Profile premium layout (header, events, QR, menu) === */
 #screen-profile .profile-header-card {
+    position: relative;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 0;
     padding: 16px;
     margin: -16px -16px 0;
@@ -3364,28 +4412,31 @@ body.plan-sheet-open {
 
 #screen-profile .profile-header-card__info {
     margin-left: 16px;
+    padding-right: 0;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: flex-start;
     gap: 6px;
     min-width: 0;
     flex: 1;
+    width: 0;
 }
 
 #screen-profile .profile-header-card__name-row {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: 6px;
+    width: 100%;
     max-width: 100%;
-    width: auto;
+    min-width: 0;
 }
 
 #screen-profile .profile-header-card__name-input {
-    flex: 0 1 auto;
-    width: auto;
+    flex: 1 1 auto;
+    width: 100%;
     min-width: 0;
-    max-width: min(100%, 16em);
+    max-width: 100%;
     field-sizing: content;
     background: transparent;
     border: none;
@@ -3433,7 +4484,10 @@ body.plan-sheet-open {
 }
 
 #screen-profile .role-switcher {
-    display: inline-flex;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    align-items: center;
     background: var(--profile-inner-bg);
     padding: 3px;
     border-radius: 10px;
@@ -3445,6 +4499,8 @@ body.plan-sheet-open {
 }
 
 #screen-profile .role-switcher .role-btn {
+    position: relative;
+    flex: 0 0 auto;
     border: none;
     background: transparent;
     color: var(--profile-text-secondary);
@@ -3503,6 +4559,19 @@ body.plan-sheet-open {
     stroke: var(--profile-text-secondary);
 }
 
+#screen-profile .profile-header-card__email,
+#screen-profile #profileAccountEmail.profile-header-card__email {
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.35;
+    color: #94a3b8;
+    word-break: break-all;
+}
+
+#screen-profile .profile-header-card__email[data-state="loading"] {
+    opacity: 0.55;
+}
+
 #screen-profile .profile-header-card__tab-badge,
 #screen-profile #profileUserTab.profile-header-card__tab-badge {
     display: inline-flex;
@@ -3550,11 +4619,6 @@ body.plan-sheet-open {
 
 #screen-profile .events-card .profile-event-item:last-child {
     border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-}
-
-#screen-profile .events-card .avg-salary-input-box {
-    background: var(--profile-inner-bg);
-    border: 1px solid var(--profile-border);
 }
 
 #screen-profile .aspozh-compact-card {
@@ -3691,15 +4755,42 @@ body.plan-sheet-open {
     display: none;
 }
 
-#screen-profile .profile-menu-list.menu-list {
-    background: var(--profile-card-bg);
-    border-radius: var(--profile-radius);
-    border: 1px solid var(--profile-border);
-    overflow: hidden;
-    margin-top: 16px;
-    margin-bottom: 12px;
+#screen-profile a.menu-list__item.menu-list__item--doc {
+    text-decoration: none;
+    color: #f1f5f9;
+}
+
+#screen-profile .profile-menu-block {
+    margin: 12px 0 0;
     width: 100%;
     box-sizing: border-box;
+}
+
+#screen-profile .profile-menu-block:last-of-type {
+    margin-bottom: 10px;
+}
+
+#screen-profile .profile-menu-block__title {
+    margin: 0 0 8px 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+    letter-spacing: -0.01em;
+}
+
+#screen-profile .profile-menu-list.menu-list {
+    background: #12171a;
+    border-radius: var(--profile-radius);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    margin-top: 0;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#screen-profile .profile-menu-block .profile-menu-list.menu-list {
+    margin-bottom: 0;
 }
 
 #screen-profile .menu-list__item {
@@ -3710,15 +4801,226 @@ body.plan-sheet-open {
     gap: 12px;
     padding: 14px 16px;
     border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
     background: transparent;
     font: inherit;
     font-size: 14px;
     font-weight: 500;
+    color: #f1f5f9;
     cursor: pointer;
     text-align: left;
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
     transition: background 0.15s ease;
+}
+
+#screen-profile .menu-list__label {
+    color: #f1f5f9;
+}
+
+#screen-profile .menu-list__item:last-child {
+    border-bottom: none;
+}
+
+#screen-profile .menu-list__item--value .menu-list__label {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+#screen-profile .menu-list__value {
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: 52%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: right;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--profile-text-muted);
+}
+
+#screen-profile .menu-list__value.is-active,
+#screen-profile .menu-list__value[data-sub-tone="ok"] {
+    color: #00e59b;
+}
+
+#screen-profile .menu-list__value[data-sub-tone="warn"] {
+    color: #f59e0b;
+}
+
+#screen-profile .menu-list__value[data-sub-tone="danger"] {
+    color: #f87171;
+}
+
+#screen-profile .profile-menu-list__editor {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0 16px;
+    border-bottom: 0 solid rgba(255, 255, 255, 0.08);
+    background: #0d1113;
+    transition:
+        max-height 0.28s ease,
+        opacity 0.22s ease,
+        padding 0.28s ease,
+        border-bottom-width 0.28s ease;
+}
+
+#screen-profile .profile-menu-list__editor.is-open {
+    max-height: 72px;
+    opacity: 1;
+    padding: 0 16px 12px;
+    border-bottom-width: 1px;
+}
+
+#screen-profile .profile-menu-list__editor--cards.is-open {
+    max-height: 280px;
+}
+
+#screen-profile .profile-bound-cards {
+    list-style: none;
+    margin: 0;
+    padding: 8px 0 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#screen-profile .profile-bound-cards__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #0a0e10;
+}
+
+#screen-profile .profile-bound-cards__main {
+    flex: 1;
+    min-width: 0;
+}
+
+#screen-profile .profile-bound-cards__title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+#screen-profile .profile-bound-cards__meta {
+    margin-top: 2px;
+    font-size: 12px;
+    color: var(--profile-text-muted);
+}
+
+#screen-profile .profile-bound-cards__unbind {
+    flex-shrink: 0;
+    height: 36px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(248, 113, 113, 0.14);
+    color: #fca5a5;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#screen-profile .profile-bound-cards__unbind:hover,
+#screen-profile .profile-bound-cards__unbind:active {
+    background: rgba(248, 113, 113, 0.22);
+}
+
+#screen-profile .profile-bound-cards__unbind:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+#screen-profile .profile-bound-cards__demo {
+    margin: 8px 0 4px;
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--profile-text-muted);
+}
+
+#screen-profile .profile-bound-cards__empty-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 8px 0 4px;
+}
+
+#screen-profile .profile-bound-cards__empty-row[hidden] {
+    display: none !important;
+}
+
+#screen-profile .profile-bound-cards__empty-text {
+    flex: 1;
+    min-width: 0;
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--profile-text-muted);
+}
+
+#screen-profile .profile-bound-cards__bind {
+    flex-shrink: 0;
+    min-width: 108px;
+}
+
+#screen-profile .profile-menu-list__editor-row {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+#screen-profile .profile-menu-list__email-input {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #0a0e10;
+    color: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+#screen-profile .profile-menu-list__email-input:focus {
+    outline: none;
+    border-color: #00e59b;
+    box-shadow: none;
+}
+
+#screen-profile .profile-menu-list__save {
+    flex-shrink: 0;
+    height: 40px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 10px;
+    background: #00e59b;
+    color: #05130e;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgba(0, 229, 155, 0.16);
+}
+
+#screen-profile .profile-menu-list__save:active {
+    transform: scale(0.98);
+}
+
+#screen-profile .menu-list__item--value[aria-expanded="true"] .menu-list__chevron {
+    transform: rotate(90deg);
 }
 
 #screen-profile .menu-list__item:hover {
@@ -3730,14 +5032,29 @@ body.plan-sheet-open {
     border-bottom: 1px solid rgba(255, 255, 255, 0.04);
 }
 
-#screen-profile .menu-list__item--danger {
-    color: var(--profile-danger);
+#screen-profile .profile-menu-list .profile-logout-btn,
+#screen-profile .profile-account-menu .profile-logout-btn,
+#screen-profile .profile-menu-list .profile-logout-btn .menu-list__label,
+#screen-profile .profile-account-menu .profile-logout-btn .menu-list__label {
+    color: #f1f5f9;
+}
+
+#screen-profile .menu-list__item--delete {
+    color: #ef4444;
+}
+
+#screen-profile .menu-list__item--delete .menu-list__label {
+    color: #ef4444;
+    text-decoration: none;
 }
 
 #screen-profile .menu-list__chevron {
+    display: inline-block;
     color: rgba(255, 255, 255, 0.25);
     font-size: 18px;
     line-height: 1;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
 }
 
 #screen-profile .app-community-block {
@@ -3783,4 +5100,632 @@ body.plan-sheet-open {
 
 #screen-profile .profile-card--nearest.profile-card--nearest {
     padding: 16px !important;
+}
+
+#screen-profile .profile-menu-list__editor--brake-transit.is-open {
+    max-height: 220px;
+}
+
+#screen-profile .profile-brake-transit {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 0 4px;
+}
+
+#screen-profile .profile-brake-transit__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+#screen-profile .profile-brake-transit__title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--profile-text-secondary);
+}
+
+#screen-profile .profile-brake-transit__switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#screen-profile .profile-brake-transit__switch-input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+#screen-profile .profile-brake-transit__switch-track {
+    position: relative;
+    width: 42px;
+    height: 24px;
+    border-radius: 999px;
+    background: #273038;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-sizing: border-box;
+    transition: background 0.24s cubic-bezier(0.32, 0.72, 0, 1), border-color 0.24s ease;
+}
+
+#screen-profile .profile-brake-transit__switch-thumb {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+    transition: transform 0.24s cubic-bezier(0.32, 0.72, 0, 1), width 0.16s ease;
+}
+
+#screen-profile .profile-brake-transit__switch-input:checked + .profile-brake-transit__switch-track {
+    background: #00e59b;
+    border-color: #00e59b;
+}
+
+#screen-profile .profile-brake-transit__switch-input:checked + .profile-brake-transit__switch-track .profile-brake-transit__switch-thumb {
+    transform: translateX(18px);
+}
+
+#screen-profile .profile-brake-transit__switch:active .profile-brake-transit__switch-thumb {
+    width: 22px;
+}
+
+#screen-profile .profile-brake-transit__switch:active .profile-brake-transit__switch-input:checked + .profile-brake-transit__switch-track .profile-brake-transit__switch-thumb {
+    transform: translateX(14px);
+}
+
+#screen-profile .profile-brake-transit__interval-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#screen-profile .profile-brake-transit__interval-group[hidden] {
+    display: none !important;
+}
+
+#screen-profile .profile-brake-transit__stepper {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border-radius: 10px;
+    background: #0a0e10;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    gap: 2px;
+    transition: border-color 0.15s ease;
+}
+
+#screen-profile .profile-brake-transit__stepper:focus-within {
+    border-color: rgba(0, 229, 155, 0.45);
+}
+
+#screen-profile .profile-brake-transit__step-btn {
+    width: 30px;
+    height: 28px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--profile-text-secondary);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+#screen-profile .profile-brake-transit__step-btn:active:not(:disabled) {
+    background: rgba(0, 229, 155, 0.22);
+    color: #00e59b;
+}
+
+#screen-profile .profile-brake-transit__step-btn:disabled {
+    opacity: 0.32;
+    cursor: default;
+}
+
+#screen-profile .profile-brake-transit__step-value {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 3px;
+    padding: 0 8px;
+    min-width: 68px;
+    cursor: text;
+}
+
+#screen-profile .profile-brake-transit__step-input {
+    width: 24px;
+    padding: 2px 0;
+    border: none;
+    background: transparent;
+    color: var(--profile-text-primary, #eef3f1);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+    outline: none;
+    box-shadow: none;
+    -moz-appearance: textfield;
+    appearance: textfield;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#screen-profile .profile-brake-transit__step-input::selection {
+    background: rgba(0, 229, 155, 0.28);
+    color: #eef3f1;
+}
+
+#screen-profile .profile-brake-transit__step-input::-webkit-inner-spin-button,
+#screen-profile .profile-brake-transit__step-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#screen-profile .profile-brake-transit__step-unit {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--profile-text-muted);
+    user-select: none;
+}
+
+#screen-profile .profile-menu-block {
+    scroll-margin-top: 84px;
+}
+
+#screen-profile .menu-list__label-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+#screen-profile .menu-list__item--brake-transit .profile-brake-transit__switch {
+    flex-shrink: 0;
+}
+
+#screen-profile .menu-list__item.is-new .menu-list__label::after {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-left: 8px;
+    vertical-align: middle;
+    border-radius: 50%;
+    background: var(--sub-neon, #00e59b);
+    box-shadow: 0 0 0 2px rgba(0, 229, 155, 0.22), 0 0 8px rgba(0, 229, 155, 0.45);
+}
+
+/* Полноэкранная модалка «Настройка таймера» с интерактивным макетом */
+.da-timer-modal-overlay[hidden] {
+    display: none !important;
+}
+
+.da-timer-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1320;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(16px + env(safe-area-inset-top, 0px)) 16px calc(16px + env(safe-area-inset-bottom, 0px));
+    background: rgba(6, 10, 18, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    box-sizing: border-box;
+}
+
+.da-timer-modal-overlay.is-open {
+    opacity: 1;
+}
+
+.da-timer-modal {
+    width: 100%;
+    max-width: 410px;
+    max-height: 100%;
+    overflow-y: auto;
+    padding: 20px 18px 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    background: linear-gradient(180deg, #131a29 0%, #0d121d 100%);
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    box-sizing: border-box;
+    transform: scale(0.96);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.da-timer-modal-overlay.is-open .da-timer-modal {
+    transform: scale(1);
+}
+
+.da-timer-modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.da-timer-modal__title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #f8fafc;
+    letter-spacing: -0.01em;
+}
+
+.da-timer-modal__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 10px;
+    background: rgba(30, 41, 59, 0.55);
+    color: #cbd5e1;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.da-timer-modal__close:hover {
+    background: rgba(51, 65, 85, 0.7);
+    color: #ffffff;
+}
+
+.da-timer-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    padding: 4px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    background: rgba(10, 14, 23, 0.85);
+}
+
+.da-timer-tab {
+    min-width: 0;
+    padding: 9px 6px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #94a3b8;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.da-timer-tab.is-active {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+}
+
+.da-timer-tab--soon {
+    color: rgba(148, 163, 184, 0.45);
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 9px 4px;
+}
+
+@media (max-width: 380px) {
+    .da-timer-tab {
+        font-size: 11.5px;
+        padding: 8px 4px;
+    }
+
+    .da-timer-tab--soon {
+        font-size: 10.5px;
+    }
+}
+
+.da-timer-tab--soon:hover {
+    color: rgba(148, 163, 184, 0.72);
+}
+
+.da-timer-modal__toast[hidden] {
+    display: none !important;
+}
+
+.da-timer-modal__toast {
+    margin: -4px 0 12px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    background: rgba(20, 27, 40, 0.95);
+    color: #cbd5e1;
+    font-size: 12px;
+    line-height: 1.35;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.da-timer-modal__toast.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.da-timer-preview-frame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 18px 14px 24px;
+    margin-bottom: 12px;
+    border-radius: 16px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    background: radial-gradient(circle at 50% 55%, rgba(16, 185, 129, 0.08), rgba(8, 11, 18, 0.94));
+    box-sizing: border-box;
+}
+
+.da-timer-states {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    background: rgba(14, 20, 32, 0.85);
+}
+
+.da-timer-state-btn {
+    padding: 5px 10px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: #94a3b8;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.16s ease, color 0.16s ease;
+}
+
+.da-timer-state-btn.is-active {
+    background: rgba(52, 211, 153, 0.16);
+    color: #34d399;
+}
+
+.da-timer-preview-el.is-accent-dwell {
+    color: #38bdf8;
+}
+
+.da-timer-preview-el.is-accent-ok {
+    color: #94a3b8;
+}
+
+.da-timer-preview-el.is-unavailable,
+.da-timer-preview-reset.is-unavailable {
+    opacity: 0.22 !important;
+}
+
+.da-timer-preview-capsule {
+    display: inline-flex;
+    align-items: stretch;
+    border: 1px solid rgba(148, 163, 184, 0.26);
+    border-radius: 14px;
+    background: rgba(14, 20, 32, 0.96);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.03);
+    overflow: hidden;
+}
+
+.da-timer-preview-capsule__main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 12px 18px;
+    min-width: 170px;
+}
+
+.da-timer-preview-clock {
+    font-size: 1.48rem;
+    font-weight: 700;
+    line-height: 1.05;
+    color: #34d399;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+    margin-bottom: 2px;
+}
+
+.da-timer-preview-el {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.18s ease, background 0.16s ease, transform 0.14s ease;
+}
+
+.da-timer-preview-el:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.da-timer-preview-el:active {
+    transform: scale(0.96);
+}
+
+.da-timer-preview-el.is-switching {
+    opacity: 0.45;
+    transform: translateY(2px);
+}
+
+.da-timer-preview-el--motion {
+    color: #cbd5e1;
+}
+
+.da-timer-preview-el--pt {
+    color: #fbbf24;
+}
+
+.da-timer-preview-el.is-off {
+    opacity: 0.34;
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.da-timer-preview-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    border: 0;
+    border-left: 1px solid rgba(148, 163, 184, 0.16);
+    background: rgba(52, 211, 153, 0.07);
+    color: #34d399;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity 0.18s ease, background 0.16s ease, color 0.16s ease;
+}
+
+.da-timer-preview-reset:hover {
+    background: rgba(52, 211, 153, 0.16);
+}
+
+.da-timer-preview-reset.is-off {
+    opacity: 0.3;
+    color: #64748b;
+    background: rgba(148, 163, 184, 0.03);
+}
+
+.da-timer-modal__hint {
+    margin: 0 0 16px;
+    font-size: 12px;
+    line-height: 1.35;
+    color: rgba(148, 163, 184, 0.78);
+    text-align: center;
+}
+
+.da-timer-toggle-all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 13px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    background: rgba(17, 24, 38, 0.9);
+    cursor: pointer;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.da-timer-toggle-all__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+.da-timer-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 28px;
+}
+
+.da-timer-switch__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    pointer-events: none;
+}
+
+.da-timer-switch__track {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 28px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: #1e293b;
+    box-sizing: border-box;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.da-timer-switch__thumb {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.da-timer-switch__input:checked + .da-timer-switch__track {
+    background: #10b981;
+    border-color: #34d399;
+}
+
+.da-timer-switch__input:checked + .da-timer-switch__track .da-timer-switch__thumb {
+    transform: translateX(20px);
+}
+
+.da-timer-row-dot {
+    margin-left: 8px;
+    margin-right: auto;
+    flex-shrink: 0;
+    animation: daTimerDotPulse 2s ease-in-out infinite;
+}
+
+.da-timer-row-dot[hidden],
+.da-timer-tab-dot[hidden] {
+    display: none !important;
+}
+
+@keyframes daTimerDotPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.24), 0 0 8px rgba(16, 185, 129, 0.55);
+    }
+    50% {
+        box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.36), 0 0 12px rgba(52, 211, 153, 0.75);
+    }
 }

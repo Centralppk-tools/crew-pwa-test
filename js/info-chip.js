@@ -53,8 +53,17 @@
         return { prefix: '', value: raw, variant: 'warn' };
     }
 
+    function formatBrakeLocation(location) {
+        const text = String(location || '').trim();
+        const span = text.match(/^(\d+) км (?:пк )?(\d+)(?: пк)?\s*(?:[–-]|по)\s*(?:\d+ км )?\d+ пк$/);
+        // Границы в справочнике записаны по ходу движения.
+        if (span) return formatKmPiket(span[1], span[2]);
+        const point = text.match(/^(\d+) км (\d+) пк$/);
+        return point ? formatKmPiket(point[1], point[2]) : text;
+    }
+
     function fromBrake(prefix, rec, extra) {
-        const bits = [formatKmPiket(rec?.km, rec?.piket)];
+        const bits = [formatKmPiket(rec?.km, rec?.piket) || formatBrakeLocation(rec?.location)];
         const extraText = String(extra || '').trim();
         if (extraText) bits.push(extraText);
         const value = bits.filter(Boolean).join(' · ');

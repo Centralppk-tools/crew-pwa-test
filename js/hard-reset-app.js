@@ -75,7 +75,6 @@
         const stored = global.localStorage.getItem(BUILD_KEY);
         if (stored === localId) return;
 
-        // Только метка сборки. hardResetAppData — только при явном вызове из UI (не автоматически).
         global.localStorage.setItem(BUILD_KEY, localId);
     }
 

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "defaultDepotId": "yaroslavl",
+  "depots": [
+    {
+      "id": "yaroslavl",
+      "title": "Ярославское направление (МЯЭД)",
+      "shortTitle": "МЯЭД",
+      "active": true,
+      "legacyRootAlias": true
+    },
+    {
+      "id": "mked",
+      "title": "МКЭД (Киевское · МЦД-4)",
+      "shortTitle": "МКЭД",
+      "active": true,
+      "legacyRootAlias": false
+    },
+    {
+      "id": "mcd4",
+      "title": "МЦД-4 (Д4)",
+      "shortTitle": "Д4",
+      "active": false,
+      "legacyRootAlias": false
+    },
+    {
+      "id": "mned",
+      "title": "МНЭД",
+      "shortTitle": "МНЭД",
+      "active": false,
+      "legacyRootAlias": false
+    }
+  ]
+}

@@ -1,4 +1,32 @@
 /* === Сообщество и changelog === */
+.app-community-legal {
+    margin: 8px 0 0;
+    text-align: center;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: #64748b;
+}
+
+.app-community-legal a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.app-community-legal a:hover {
+    color: #cbd5e1;
+}
+
+.app-community-legal__sep {
+    margin: 0 6px;
+    color: rgba(148, 163, 184, 0.45);
+}
+
+#screen-profile .app-community-legal {
+    margin-top: 6px;
+    margin-bottom: 2px;
+}
+
 .app-community-footer {
     width: 100%;
     margin-top: 14px;
@@ -240,6 +268,74 @@ body.feedback-sheet-open {
     overflow: hidden;
 }
 
+.feedback-sheet {
+    padding-top: 8px;
+    max-height: min(92vh, 720px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+}
+
+.feedback-sheet-overlay.is-open .feedback-sheet {
+    transform: translateY(0);
+}
+
+#feedbackSheet .feedback-category-tab,
+#feedbackSheet .donate-sheet-close,
+#feedbackSheet .feedback-attach-btn,
+#feedbackSheet .feedback-send-btn,
+#feedbackSheet .feedback-screenshot-preview__remove {
+    -webkit-appearance: none;
+    appearance: none;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.feedback-sheet-handle {
+    width: 40px;
+    height: 4px;
+    margin: 0 auto 14px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.45);
+}
+
+.feedback-sheet-header {
+    margin-bottom: 10px !important;
+}
+
+.feedback-category-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 0 0 12px;
+    padding: 4px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.feedback-category-tab {
+    min-height: 40px;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #94a3b8;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.feedback-category-tab.is-active {
+    color: #ecfdf5;
+    background: var(--brand-grad, linear-gradient(135deg, #06C785, #024C4E));
+    box-shadow: 0 4px 14px rgba(6, 199, 133, 0.22);
+}
+
 .feedback-sheet-title {
     font-size: 18px !important;
     font-weight: 700 !important;
@@ -249,8 +345,127 @@ body.feedback-sheet-open {
 .feedback-sheet-intro {
     margin: 0 0 14px;
     color: #94a3b8;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
+}
+
+.feedback-compose {
+    position: relative;
+    margin: 0 0 10px;
+}
+
+.feedback-char-count {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    color: #64748b;
+    pointer-events: none;
+    user-select: none;
+}
+
+.feedback-char-count.is-limit {
+    color: #fbbf24;
+}
+
+.feedback-attach-block {
+    margin: 0 0 12px;
+}
+
+.feedback-screenshot-auto-label {
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #a7f3d0;
+    line-height: 1.35;
+}
+
+.feedback-screenshot-status {
+    margin: 0 0 8px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #94a3b8;
+}
+
+.feedback-attach-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.feedback-attach-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px dashed rgba(148, 163, 184, 0.35);
+    border-radius: 10px;
+    background: rgba(30, 33, 43, 0.55);
+    color: #cbd5e1;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.feedback-attach-btn:hover {
+    border-color: rgba(6, 199, 133, 0.55);
+    color: #e2e8f0;
+    background: rgba(30, 41, 59, 0.7);
+}
+
+.feedback-attach-btn__icon {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.feedback-screenshot-preview {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(15, 23, 42, 0.45);
+    box-sizing: border-box;
+}
+
+.feedback-screenshot-preview:not([hidden]) {
+    display: block;
+}
+
+.feedback-screenshot-preview__img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    object-position: top center;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.feedback-screenshot-preview__remove {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #0f172a;
+    color: #f8fafc;
+    font-size: 12px;
+    line-height: 22px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .feedback-sheet-hint {
@@ -263,9 +478,9 @@ body.feedback-sheet-open {
 
 .feedback-message-input {
     width: 100%;
-    min-height: 120px !important;
-    margin: 0 0 12px;
-    padding: 14px 16px !important;
+    min-height: 132px !important;
+    margin: 0;
+    padding: 14px 16px 28px !important;
     box-sizing: border-box;
     border: 1px solid rgba(255, 255, 255, 0.08) !important;
     border-radius: 14px !important;
@@ -275,6 +490,7 @@ body.feedback-sheet-open {
     font-size: 14px !important;
     line-height: 1.45;
     resize: none !important;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .feedback-message-input::placeholder {
@@ -283,8 +499,8 @@ body.feedback-sheet-open {
 
 .feedback-message-input:focus {
     outline: none !important;
-    border-color: rgba(16, 185, 129, 0.6) !important;
-    box-shadow: none;
+    border-color: rgba(6, 199, 133, 0.65) !important;
+    box-shadow: 0 0 0 3px rgba(6, 199, 133, 0.14);
 }
 
 .feedback-send-btn {
@@ -347,14 +563,11 @@ body.feedback-sheet-open {
 }
 
 .feedback-sheet-telegram {
-    margin: 14px 0 0;
-    padding: 10px 12px;
-    border-radius: 12px;
-    background: #1e212b;
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    margin: 12px 0 0;
+    padding: 0;
     font-size: 12px;
     line-height: 1.45;
-    color: #94a3b8;
+    color: #64748b;
     text-align: center;
 }
 
@@ -386,18 +599,31 @@ body.feedback-sheet-open {
 
 .feedback-success.is-visible {
     display: flex;
+    animation: feedback-success-in 0.35s ease;
+}
+
+@keyframes feedback-success-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 .feedback-success__icon {
-    width: 52px;
-    height: 52px;
+    width: 56px;
+    height: 56px;
     border-radius: 50%;
-    background: rgba(16, 185, 129, 0.15);
-    border: 2px solid rgba(16, 185, 129, 0.45);
+    background: rgba(6, 199, 133, 0.12);
+    border: 2px solid rgba(6, 199, 133, 0.4);
     color: #34d399;
-    font-size: 26px;
+    font-size: 28px;
     font-weight: 700;
-    line-height: 48px;
+    line-height: 52px;
+    box-shadow: 0 8px 24px rgba(6, 199, 133, 0.18);
 }
 
 .feedback-success__text {

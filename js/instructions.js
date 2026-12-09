@@ -234,7 +234,8 @@
             const rel = String(doc.pdfPath || '').replace(/^\.\//, '');
             if (!rel) return null;
             const pdfUrl = window.AppDataSource?.resolveAssetUrl?.(rel) || `./${rel}`;
-            const res = await fetch(pdfUrl, { cache: 'no-store' });
+            const fetchFn = window.AppDataSource?.fetchResource || fetch;
+            const res = await fetchFn(pdfUrl, { cache: 'no-store' });
             if (!res.ok) return null;
             return res.blob();
         }
@@ -278,7 +279,8 @@
             let catalog = null;
             for (const url of catalogUrls) {
                 try {
-                    const res = await fetch(url, { cache: 'no-store' });
+                    const fetchFn = window.AppDataSource?.fetchResource || fetch;
+                    const res = await fetchFn(url, { cache: 'no-store' });
                     if (!res.ok) continue;
                     catalog = await res.json();
                     break;
@@ -330,7 +332,8 @@
                     let pack = null;
                     for (const curl of chunkUrls) {
                         try {
-                            const chunkRes = await fetch(curl, { cache: 'no-store' });
+                            const fetchFn = window.AppDataSource?.fetchResource || fetch;
+                            const chunkRes = await fetchFn(curl, { cache: 'no-store' });
                             if (!chunkRes.ok) continue;
                             pack = await chunkRes.json();
                             break;
@@ -1612,7 +1615,7 @@
     let wallDetailHistoryActive = false;
     let wallDetailPopstateBound = false;
 
-    const WALL_DESC_PLACEHOLDER = 'Опишите неисправность или примечание для смены';
+    const WALL_DESC_PLACEHOLDER = 'Что произошло? Что нужно знать следующей бригаде?';
 
     function wallFormDescBlock(labelText) {
         const label = labelText || 'Что случилось';
@@ -1683,6 +1686,7 @@
         const mySync = getWallMySyncUserId();
         const authorSync = String(item.authorSyncUserId || item.author_sync_user_id || '').trim();
         if (mySync && authorSync && mySync === authorSync) return true;
+        if (item._fromServer && authorSync) return false;
         const myTab = getWallCurrentTab();
         const authorTab = String(item.authorTab || '').trim();
         if (myTab && authorTab && myTab === authorTab) return true;
@@ -1926,12 +1930,15 @@
         return !already;
     }
 
+    const wallHammerInFlight = new Set();
+
     async function handleHammerClick(postId) {
         const id = Number(postId);
         const item = wallItems.find((x) => x.id === id);
-        if (!item) return;
+        if (!item || item.category === 'contacts' || wallHammerInFlight.has(id)) return;
 
         if (wallPostUsesServerApi(item)) {
+            wallHammerInFlight.add(id);
             const snap = snapshotHammerState(item);
             toggleHammerLocalState(item);
             patchWallHammerUi(id);
@@ -1952,8 +1959,9 @@
                 restoreHammerState(item, snap);
                 patchWallHammerUi(id);
                 renderWall();
-                setStatus(wallHammerErrorText(err));
-                window.setTimeout(() => setStatus(''), 4000);
+                setWallMessage('wallFeedStatus', wallHammerErrorText(err));
+            } finally {
+                wallHammerInFlight.delete(id);
             }
             return;
         }
@@ -1987,7 +1995,7 @@
                 saveWallItems();
                 renderWall();
             } catch (err) {
-                console.warn('[wall] like', err);
+                setWallMessage('wallFeedStatus', 'Не удалось сохранить реакцию. Попробуйте ещё раз.');
             }
             return;
         }
@@ -2045,10 +2053,7 @@
 
     function loadWallItems() {
         try {
-            localStorage.removeItem('da_crew_wall_v1');
-        } catch (_) { /* ignore */ }
-        try {
-            const raw = localStorage.getItem(WALL_STORAGE_KEY);
+            const raw = localStorage.getItem(WALL_STORAGE_KEY) || localStorage.getItem('da_crew_wall_v1');
             const parsed = raw ? JSON.parse(raw) : null;
             if (Array.isArray(parsed)) {
                 return parsed.map((item) => normalizeWallItem(item));
@@ -2089,9 +2094,9 @@
         const votes = wallHammerCount(item);
         const voted = hasMyHammerVote(item.id, item);
         const countClass = votes ? '' : ' is-muted';
-        const label = voted ? 'Вы отметили запись как неактуальную' : 'Неактуально, спам или ошибка';
+        const label = voted ? 'Снять отметку «Решено»' : 'Отметить как решённое';
         return `
-            <button type="button" class="action-btn vote-btn wall-action-btn btn-hammer${voted ? ' active is-voted' : ''}" data-wall-hammer="${item.id}" aria-pressed="${voted ? 'true' : 'false'}" aria-label="${label}" title="Молоток — неактуально / спам">
+            <button type="button" class="action-btn vote-btn wall-action-btn btn-hammer${voted ? ' active is-voted' : ''}" data-wall-hammer="${item.id}" aria-pressed="${voted ? 'true' : 'false'}" aria-label="${label}" title="Решено · ${votes} из ${WALL_HAMMER_ARCHIVE_AT}">
                 <span class="hammer-icon-wrap" aria-hidden="true">${WALL_HAMMER_INLINE}</span>
                 <span class="vote-btn__count${countClass}" aria-hidden="true">${votes}</span>
             </button>`;
@@ -2100,7 +2105,7 @@
     function renderWallIconActions(item) {
         const comments = renderWallCommentsButton(item);
         const like = renderWallLikeButton(item);
-        const hammer = renderWallHammerBlock(item);
+        const hammer = item.category === 'contacts' ? '' : renderWallHammerBlock(item);
         const canManage = wallIsCurrentUserAuthor(item);
         const editBtn = canManage
             ? `<button type="button" class="action-btn edit-btn wall-action-btn btn-doc" data-wall-edit="${item.id}" aria-label="Редактировать" title="Редактировать">${WALL_EDIT_ICON}</button>`
@@ -2141,13 +2146,27 @@
         }).join('')}</div>`;
     }
 
+    const WALL_CATEGORY_ICONS = {
+        machines: ['fault', '<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 21l2-3m6 0 2 3M9 15h.01M15 15h.01"/>'],
+        line: ['place', '<path d="M8 3v18M16 3v18M5 6h14M5 12h14M5 18h14"/>'],
+        office: ['office', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/>'],
+        contacts: ['contact', '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M6 16c0-3 6-3 6 0m3-6h3m-3 4h3"/>']
+    };
+
     function renderWallCardHeader(item) {
-        const time = wallCardTimeLabel(item);
+        const [tone, icon] = WALL_CATEGORY_ICONS[item.category] || WALL_CATEGORY_ICONS.office;
+        const date = Number.isFinite(item.createdAt) ? new Date(item.createdAt).toISOString() : '';
+        const time = date ? formatWallPostTime(date) : wallCardTimeLabel(item);
         return `
-                    <header class="wall-card-header">
-                        <span class="wall-card-title">${escapeHtml(wallCardTitle(item))}</span>
-                        ${time ? `<time class="wall-card-time" datetime="">${escapeHtml(time)}</time>` : '<span class="wall-card-time" aria-hidden="true"></span>'}
-                    </header>`;
+            <header class="wall-card-header">
+                <span class="wall-category-icon wall-meta-chip wall-tone-${tone}" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>
+                </span>
+                <span class="wall-card-heading">
+                    <span class="wall-card-title">${escapeHtml(wallCardTitle(item))}</span>
+                    ${time ? `<time class="wall-card-time"${date ? ` datetime="${date}"` : ''}>${escapeHtml(time)}</time>` : ''}
+                </span>
+            </header>`;
     }
 
     function renderWallEventCard(item, iconActions, opts = {}) {
@@ -2175,17 +2194,8 @@
 
     function syncWallHintsCollapsedUi() {
         const collapse = $('wallHintsCollapse');
-        const footer = $('wallHintsGrab');
         const expanded = wallTagsExpanded;
         collapse?.classList.toggle('is-collapsed', !expanded);
-        if (footer) {
-            footer.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-            footer.classList.toggle('is-collapsed', !expanded);
-            footer.setAttribute(
-                'aria-label',
-                expanded ? 'Свернуть подсказки' : 'Развернуть подсказки'
-            );
-        }
         const toggle = $('wallTagsToggle');
         if (toggle) toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
     }
@@ -2217,7 +2227,9 @@
         if (wallFilters) wallFilters.hidden = !isWall;
         const wallHints = $('wallTagExtra');
         if (wallHints) wallHints.hidden = !isWall;
-        $('wallHintsGrab')?.toggleAttribute('hidden', !isWall);
+        const wrap = wallPane?.closest('.instructions-app-wrap');
+        if (wrap) wrap.dataset.instrMode = instrMainMode;
+        renderWallTagRow();
         $('wallMetaBar')?.toggleAttribute('hidden', !isWall);
         updateSearchChrome();
         wallBtn?.classList.toggle('active', isWall);
@@ -2337,11 +2349,8 @@
         const toggle = $('wallTagsToggle');
         const extra = $('wallTagExtra');
         if (!toggle || !extra) return;
-        const hasTags = (tags || []).length > 0;
-        extra.hidden = !hasTags;
-        if (!hasTags) return;
-        const active = activeWallTag ? ` · ${activeWallTag}` : '';
-        toggle.textContent = wallTagsExpanded ? `Скрыть теги${active}` : `Доп. фильтры${active}`;
+        extra.hidden = instrMainMode !== 'wall' || !tags.length;
+        toggle.hidden = extra.hidden;
         toggle.setAttribute('aria-expanded', wallTagsExpanded ? 'true' : 'false');
         toggle.classList.toggle('has-active-tag', Boolean(activeWallTag));
     }
@@ -2386,7 +2395,6 @@
 
         const filtered = wallItems.filter((item) => {
             if (item.isArchived) return false;
-            if (activeWallCategory === 'all' && !query && !activeWallTag && item.category === 'contacts') return false;
             if (activeWallCategory !== 'all' && item.category !== activeWallCategory) return false;
             if (!itemMatchesTag(item, activeWallTag)) return false;
             if (!query) return true;
@@ -2399,7 +2407,7 @@
         }
 
         if (!filtered.length) {
-            container.innerHTML = '<p class="wall-empty">По фильтру записей нет. Нажмите +, чтобы добавить сводку.</p>';
+            container.innerHTML = '<p class="wall-empty">Записей пока нет. Измените фильтры или добавьте запись.</p>';
             return;
         }
 
@@ -2430,14 +2438,17 @@
     }
 
     function syncWallModalChrome() {
+        document.querySelectorAll('.wall-form-tab').forEach((tab) => {
+            tab.disabled = Boolean(wallEditingId) && tab.dataset.formType !== currentFormType;
+        });
         const title = $('wallCreateTitle');
         const submit = $('wallSubmitBtn');
         if (wallEditingId) {
             if (title) title.textContent = 'Редактировать запись';
             if (submit) submit.textContent = 'Сохранить';
         } else {
-            if (title) title.textContent = 'Добавить на Стену';
-            if (submit) submit.textContent = 'Опубликовать на Стену';
+            if (title) title.textContent = 'Новая запись';
+            if (submit) submit.textContent = 'Опубликовать';
         }
     }
 
@@ -2467,19 +2478,13 @@
         });
     }
 
-    function syncMachinePartHighlight(subMeta) {
-        const value = String(subMeta || '');
-        let matched = '';
-        (WALL_FORM_CONFIG.machines.parts || []).forEach((part) => {
-            if (value.toLowerCase().startsWith(`${part.toLowerCase()} `)
-                || value.toLowerCase().startsWith(`${part.toLowerCase()}-`)
-                || value.toLowerCase() === part.toLowerCase()) {
-                matched = part;
-            }
-        });
-        if (matched) selectedMachinePart = matched;
+    function syncMachinePartHighlight() {
+        const input = $('f_sub');
+        if (input) input.hidden = selectedMachinePart !== 'manual';
         document.querySelectorAll('[data-wall-part]').forEach((el) => {
-            el.classList.toggle('is-active', el.dataset.wallPart === selectedMachinePart);
+            const active = el.dataset.wallPart === selectedMachinePart;
+            el.classList.toggle('is-active', active);
+            el.setAttribute('aria-pressed', String(active));
         });
     }
 
@@ -2500,7 +2505,9 @@
             if (numEl) numEl.value = parsed.number || '';
             if (subEl) {
                 subEl.value = item.subMeta || '';
-                syncMachinePartHighlight(subEl.value);
+                const parts = WALL_FORM_CONFIG.machines.parts;
+                selectedMachinePart = parts.includes(subEl.value) ? subEl.value : (subEl.value ? 'manual' : parts[0]);
+                syncMachinePartHighlight();
             }
             syncMachineSeriesHighlight(item.objectTitle || selectedMachineSeries);
         } else if (item.category === 'line') {
@@ -2529,9 +2536,13 @@
         syncWallChipActiveState();
     }
 
+    let wallModalTrigger = null;
+
     function openWallModal(editId = null) {
         const modal = $('wallCreateModal');
-        if (!modal) return;
+        if (!modal || $('wallSubmitBtn')?.disabled) return;
+        wallModalTrigger = document.activeElement;
+        setWallMessage('wallFormStatus', '');
         wallEditingId = editId ? Number(editId) : null;
         if (wallEditingId) {
             const item = wallItems.find((x) => x.id === wallEditingId);
@@ -2548,6 +2559,7 @@
                 modal.hidden = false;
                 modal.setAttribute('aria-hidden', 'false');
                 document.body.classList.add('release-overlay-open');
+                modal.querySelector('.wall-modal__close')?.focus();
                 return;
             }
         }
@@ -2557,16 +2569,20 @@
         modal.hidden = false;
         modal.setAttribute('aria-hidden', 'false');
         document.body.classList.add('release-overlay-open');
+        modal.querySelector('.wall-modal__close')?.focus();
     }
 
-    function closeWallModal() {
+    function closeWallModal(force = false) {
         const modal = $('wallCreateModal');
         if (!modal) return;
+        if (!force && $('wallSubmitBtn')?.disabled) return;
         wallEditingId = null;
         modal.hidden = true;
         modal.setAttribute('aria-hidden', 'true');
         document.body.classList.remove('release-overlay-open');
         syncWallModalChrome();
+        wallModalTrigger?.focus();
+        wallModalTrigger = null;
     }
 
     function selectWallFormType(type) {
@@ -2605,22 +2621,11 @@
 
     function applyMachinePart(part) {
         const input = $('f_sub');
-        if (!input || !part) return;
-        const list = WALL_FORM_CONFIG.machines.parts || [];
-        let rest = String(input.value || '').trim();
-        list.forEach((p) => {
-            const esc = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            rest = rest.replace(new RegExp(`^\\+?${esc}-?`, 'i'), '');
-        });
-        rest = rest.replace(/^\s+/, '');
-        input.value = rest ? `${part} ${rest}` : part;
+        if (!input || !part || (part === 'manual' && selectedMachinePart === part)) return;
+        input.value = part === 'manual' ? '' : part;
         selectedMachinePart = part;
-        input.focus();
-        const pos = input.value.length;
-        try { input.setSelectionRange(pos, pos); } catch (_) { /* ignore */ }
-        document.querySelectorAll('[data-wall-part]').forEach((el) => {
-            el.classList.toggle('is-active', el.dataset.wallPart === part);
-        });
+        syncMachinePartHighlight();
+        if (part === 'manual') input.focus();
     }
 
     function renderWallForm() {
@@ -2631,24 +2636,22 @@
         )).join('');
 
         if (currentFormType === 'machines') {
-            const partsHtml = WALL_FORM_CONFIG.machines.parts.map((p) => (
-                `<button type="button" class="wall-series wall-part wall-tone-place${p === selectedMachinePart ? ' is-active' : ''}" data-wall-part="${escapeHtml(p)}">${escapeHtml(p)}</button>`
+            const partsHtml = [...WALL_FORM_CONFIG.machines.parts, 'manual'].map((p) => (
+                `<button type="button" class="wall-series wall-part wall-tone-place${p === selectedMachinePart ? ' is-active' : ''}" data-wall-part="${escapeHtml(p)}" aria-pressed="${p === selectedMachinePart}">${p === 'manual' ? 'Ввести номер' : escapeHtml(p)}</button>`
             )).join('');
             const seriesHtml = WALL_FORM_CONFIG.machines.series.map((s) => (
                 `<button type="button" class="wall-series wall-tone-office${s === selectedMachineSeries ? ' is-active' : ''}" data-wall-series="${escapeHtml(s)}">${escapeHtml(s)}</button>`
             )).join('');
             box.innerHTML = `
                 <div class="wall-field">
-                    <label>Машина</label>
-                    <div class="wall-machine-row">
-                        <div class="wall-chip-row wall-form-chip-scroll">${seriesHtml}</div>
-                        <input id="f_machine_num" type="text" inputmode="numeric" autocomplete="off" placeholder="Номер (045)">
-                    </div>
+                    <label for="f_machine_num">Состав</label>
+                    <div class="wall-chip-row wall-form-chip-scroll">${seriesHtml}</div>
+                    <input id="f_machine_num" type="text" inputmode="numeric" autocomplete="off" placeholder="Номер состава, например 045">
                 </div>
                 <div class="wall-field">
                     <label>Вагон</label>
                     <div class="wall-chip-row wall-form-chip-scroll wall-part-row">${partsHtml}</div>
-                    <input id="f_sub" type="text" autocomplete="off" placeholder="Или укажите номер вагона">
+                    <input id="f_sub" type="text" autocomplete="off" aria-label="Номер вагона" placeholder="Номер вагона" hidden>
                 </div>
                 <div class="wall-field">
                     <label>Неисправность</label>
@@ -2714,7 +2717,7 @@
             category,
             train_series,
             machine_number,
-            car_part: payload.subMeta || null,
+            car_part: (formType === 'contacts' ? payload.phone : payload.subMeta) || null,
             issue_tag: payload.tag || null,
             title,
             description: description || title
@@ -2727,7 +2730,8 @@
             id: Number(row.id) || Date.now(),
             category,
             objectTitle: cleanWallDanglingDashes(row.title || '') || 'Запись',
-            subMeta: cleanWallDanglingDashes(row.car_part || ''),
+            subMeta: category === 'contacts' ? '' : cleanWallDanglingDashes(row.car_part || ''),
+            phone: category === 'contacts' ? row.car_part || '' : '',
             tag: row.issue_tag || '',
             text: row.description || '',
             extraLine: '',
@@ -2748,42 +2752,32 @@
     }
 
     window.daCrewWallApplySync = function daCrewWallApplySync(rows) {
+        if (!wallServerEnabled() || !Array.isArray(rows)) return;
         const prevAll = loadWallItems();
-        const prevById = new Map(prevAll.map((p) => [p.id, p]));
-        const serverItems = (Array.isArray(rows) ? rows : []).map(mapApiWallRowToLocal);
+        const serverItems = rows.map(mapApiWallRowToLocal);
         const hammerMap = loadMyHammerVotes();
         const likeMap = loadMyLikeVotes();
-        const voter = wallHammerVoterId();
         serverItems.forEach((item) => {
-            const prev = prevById.get(item.id);
-            if (prev && Array.isArray(prev.hammers) && prev.hammers.length) {
-                item.hammers = prev.hammers.slice();
-                item.hammerCount = item.hammers.length;
-            } else {
-                ensurePostHammers(item);
-                if (item.myHammer && voter && !item.hammers.includes(voter)) {
-                    item.hammers.push(voter);
-                }
-                item.hammerCount = Math.max(Number(item.hammerCount) || 0, item.hammers.length);
-            }
-            syncPostHammerCount(item);
-            if (item.myHammer) hammerMap[String(item.id)] = true;
-            if (item.myLike) likeMap[String(item.id)] = true;
+            const key = String(item.id);
+            if (item.myHammer) hammerMap[key] = true;
+            else delete hammerMap[key];
+            if (item.myLike) likeMap[key] = true;
+            else delete likeMap[key];
         });
         saveMyHammerVotes(hammerMap);
         saveMyLikeVotes(likeMap);
-        const apiOn = Boolean(window.DaCrewApi?.isEnabled?.());
-        if (apiOn) {
-            wallItems = serverItems.map((item) => normalizeWallItem(item));
-        } else {
-            const localOnly = prevAll.filter((item) => !item._fromServer && !item.isArchived);
-            wallItems = [...serverItems, ...localOnly];
-        }
+        const localOnly = prevAll.filter((item) => !item._fromServer);
+        wallItems = [...serverItems.map(normalizeWallItem), ...localOnly]
+            .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
         saveWallItems();
         renderWall();
     };
 
     function getWallMySyncUserId() {
+        const fromAccount = window.DaAuthSession?.getStoredUser?.();
+        if (fromAccount && fromAccount.sync_user_id) {
+            return String(fromAccount.sync_user_id).trim();
+        }
         if (window.DaCrewApi?.getSyncUserId) {
             return String(window.DaCrewApi.getSyncUserId() || '').trim();
         }
@@ -2816,14 +2810,38 @@
         const map = loadLocalWallCommentsMap();
         const key = String(postId);
         const list = Array.isArray(map[key]) ? map[key].slice() : [];
-        list.push(comment);
+        if (!list.some((item) => item.id === comment.id)) list.push(comment);
         map[key] = list;
         saveLocalWallCommentsMap(map);
         return list;
     }
 
+    function wallServerEnabled() {
+        return !['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)
+            && Boolean(window.DaCrewApi?.isEnabled?.());
+    }
+
     function wallPostUsesServerApi(item) {
-        return Boolean(item && item._fromServer && window.DaCrewApi?.isEnabled?.());
+        return Boolean(item?._fromServer);
+    }
+
+    function setWallMessage(id, message) {
+        const node = $(id);
+        if (node) {
+            node.textContent = message;
+            node.hidden = !message;
+        }
+    }
+
+    async function refreshWallFeed() {
+        if (!wallServerEnabled()) return;
+        try {
+            const data = await window.DaCrewApi.fetchWallFeed();
+            window.daCrewWallApplySync(data.wall);
+            setWallMessage('wallFeedStatus', '');
+        } catch (_) {
+            setWallMessage('wallFeedStatus', 'Не удалось обновить стену. Показаны сохранённые записи.');
+        }
     }
 
     function wallDetailScreenTitle(item) {
@@ -2850,6 +2868,7 @@
             id: Number(row.id),
             postId: Number(row.post_id),
             userSyncId: String(row.user_sync_id || ''),
+            isMine: Boolean(row.is_mine),
             userTab: row.user_tab_number || '',
             authorRole: row.author_role || '',
             messageText: row.message_text || '',
@@ -2896,7 +2915,7 @@
     }
 
     function renderWallDetailComment(c) {
-        const mine = c.userSyncId && c.userSyncId === getWallMySyncUserId();
+        const mine = c.isMine || (c.userSyncId && c.userSyncId === getWallMySyncUserId());
         const time = wallCommentTimeShort(c.createdAt) || '';
         const text = escapeHtml(c.messageText || '');
         const timeHtml = time ? `<time class="wall-detail-msg__time" datetime="">${escapeHtml(time)}</time>` : '';
@@ -2948,17 +2967,28 @@
         if (open) setFabMenuOpen(false);
     }
 
+    let wallCommentLoad = 0;
+
     async function loadWallDetailComments(postId) {
+        const request = ++wallCommentLoad;
         const item = wallItems.find((x) => x.id === postId);
         if (!item) {
             wallDetailComments = [];
             renderWallDetailThread();
             return;
         }
+        wallDetailComments = getLocalWallComments(postId);
+        renderWallDetailThread();
+        setWallMessage('wallCommentStatus', wallPostUsesServerApi(item) ? 'Загрузка комментариев…' : '');
         if (wallPostUsesServerApi(item)) {
             try {
                 const data = await window.DaCrewApi.fetchWallComments(postId);
-                wallDetailComments = (data.comments || []).map(mapApiCommentRow);
+                if (wallDetailPostId !== postId || request !== wallCommentLoad) return;
+                wallDetailComments = data.comments.map(mapApiCommentRow);
+                const cache = loadLocalWallCommentsMap();
+                cache[String(postId)] = wallDetailComments;
+                saveLocalWallCommentsMap(cache);
+                setWallMessage('wallCommentStatus', '');
                 const serverCount = wallDetailComments.length;
                 if ((Number(item.commentsCount) || 0) !== serverCount) {
                     item.commentsCount = serverCount;
@@ -2966,8 +2996,8 @@
                     renderWall();
                 }
             } catch (err) {
-                console.warn('[wall] comments load', err);
-                wallDetailComments = getLocalWallComments(postId);
+                if (wallDetailPostId !== postId || request !== wallCommentLoad) return;
+                setWallMessage('wallCommentStatus', 'Не удалось загрузить комментарии. Откройте обсуждение ещё раз для повтора.');
             }
         } else {
             wallDetailComments = getLocalWallComments(postId);
@@ -2997,7 +3027,7 @@
         loadWallDetailComments(id);
         const input = $('wallCommentInput');
         if (input && !opts.skipHistory) {
-            window.setTimeout(() => input.focus(), 280);
+            window.setTimeout(() => { if (wallDetailPostId === id) $('wallDetailBack')?.focus(); }, 0);
         }
     }
 
@@ -3034,11 +3064,12 @@
         if (!postId) return;
         const input = $('wallCommentInput');
         const text = String(input?.value || '').trim();
-        if (!text) return;
+        if (!text || $('wallCommentSend')?.disabled) return;
         const item = wallItems.find((x) => x.id === postId);
         if (!item) return;
         const sendBtn = $('wallCommentSend');
         if (sendBtn) sendBtn.disabled = true;
+        setWallMessage('wallCommentStatus', '');
 
         const optimistic = {
             id: Date.now(),
@@ -3051,30 +3082,34 @@
         };
 
         try {
+            let row = optimistic;
             if (wallPostUsesServerApi(item)) {
                 const data = await window.DaCrewApi.postWallComment(postId, text);
-                const row = data.comment ? mapApiCommentRow(data.comment) : optimistic;
-                wallDetailComments.push(row);
-            } else {
-                appendLocalWallComment(postId, optimistic);
-                wallDetailComments.push(optimistic);
+                row = mapApiCommentRow(data.comment);
             }
+            const comments = appendLocalWallComment(postId, row);
             bumpWallItemCommentCount(postId, 1);
-            if (input) input.value = '';
-            renderWallDetailThread();
             renderWall();
+            if (wallDetailPostId !== postId) return;
+            wallCommentLoad++;
+            wallDetailComments = comments;
+            if (input?.value.trim() === text) input.value = '';
+            setWallMessage('wallCommentStatus', '');
+            renderWallDetailThread();
             scrollWallDetailToBottom();
         } catch (err) {
             console.warn('[wall] comment send', err);
-            setStatus('Не удалось отправить комментарий');
-            window.setTimeout(() => setStatus(''), 2500);
+            if (wallDetailPostId === postId) setWallMessage('wallCommentStatus', 'Не удалось отправить комментарий. Попробуйте ещё раз.');
         } finally {
             if (sendBtn) sendBtn.disabled = false;
-            input?.focus();
+            if (wallDetailPostId === postId) input?.focus();
         }
     }
 
-    function submitWallItem() {
+    async function submitWallItem() {
+        const submit = $('wallSubmitBtn');
+        if (submit.disabled) return;
+        setWallMessage('wallFormStatus', '');
         const subEl = $('f_sub');
         const pathEl = $('f_path');
         const kmEl = $('f_km');
@@ -3105,44 +3140,48 @@
             extraLine: '',
             phone: phoneEl ? phoneEl.value.trim() : '',
         };
-        const authorTab = String(window.DaCrewApi?.getTabNumber?.() || '').trim();
+        const required = { machines: 'f_machine_num', line: 'f_place', contacts: 'f_contact_name' };
+        const field = $(required[currentFormType] || 'f_desc');
+        if (!field?.value.trim() || (currentFormType === 'contacts' ? payload.phone.replace(/\D/g, '').length !== 11 : !rawText)) {
+            setWallMessage('wallFormStatus', currentFormType === 'contacts'
+                ? 'Укажите имя контакта и полный номер телефона.'
+                : 'Заполните описание и укажите номер машины или место для соответствующей рубрики.');
+            (!field?.value.trim() ? field : currentFormType === 'contacts' ? phoneEl : descEl)?.focus();
+            return;
+        }
+        const original = wallItems.find((item) => item.id === wallEditingId);
+        if (wallEditingId && !wallIsCurrentUserAuthor(original)) return;
+        const type = currentFormType;
+        const authorTab = getWallCurrentTab();
         const authorSyncUserId = getWallMySyncUserId();
-        if (wallEditingId) {
-            const idx = wallItems.findIndex((x) => x.id === wallEditingId);
-            if (idx >= 0 && wallIsCurrentUserAuthor(wallItems[idx])) {
-                wallItems[idx] = {
-                    ...wallItems[idx],
-                    ...payload,
-                    authorTab: wallItems[idx].authorTab || authorTab,
-                    time: wallItems[idx].time || wallCardTimeLabel({ createdAt: Date.now() }) || 'Только что',
-                };
-            }
-        } else {
-            wallItems.unshift({
-                id: Date.now(),
-                ...payload,
-                authorTab,
-                authorSyncUserId,
-                createdAt: Date.now(),
-                time: formatWallPostTime(new Date().toISOString()) || 'Только что',
-                hammerCount: 0,
-                hammers: [],
-                likesCount: 0,
-                resolved: false,
-            });
+        submit.disabled = true;
+        try {
+            const card = buildWallApiCardFromSubmit(payload, type);
+            const server = original ? wallPostUsesServerApi(original) : wallServerEnabled();
+            const data = server && (original
+                ? await window.DaCrewApi.updateWallPost(original.id, card)
+                : await window.DaCrewApi.postToWall(card));
+            const now = Date.now();
+            const item = {
+                id: now,
+                authorTab, authorSyncUserId, createdAt: now,
+                time: formatWallPostTime(new Date(now).toISOString()),
+                hammers: [], hammerCount: 0, likesCount: 0, commentsCount: 0,
+                ...original, ...payload,
+                ...(data ? { id: Number(data.post.id), _fromServer: true } : {})
+            };
+            wallItems = [item, ...wallItems.filter((row) => row.id !== item.id)]
+                .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            saveWallItems();
+            closeWallModal(true);
+            const search = $('instrSearchInput');
+            if (search) search.value = '';
+            setWallCategory(type);
+        } catch (_) {
+            setWallMessage('wallFormStatus', 'Не удалось сохранить запись. Проверьте подключение и повторите.');
+        } finally {
+            submit.disabled = false;
         }
-        const wasEdit = Boolean(wallEditingId);
-        saveWallItems();
-        if (!wasEdit && window.DaCrewApi?.isEnabled?.()) {
-            const apiCard = buildWallApiCardFromSubmit(payload, currentFormType);
-            window.DaCrewApi.postToWall(apiCard).catch((err) => {
-                console.warn('[crew-api] wall post', err);
-            });
-        }
-        closeWallModal();
-        setWallCategory(currentFormType);
-        setStatus(wasEdit ? 'Запись обновлена' : 'Запись добавлена на Стену');
-        window.setTimeout(() => setStatus(''), 2000);
     }
 
     const WALL_RULES_SEEN_KEY = 'wall_rules_seen_v1';
@@ -3188,22 +3227,23 @@
 
     function bindWallUi() {
         wallItems = loadWallItems();
-        $('instrModeWall')?.addEventListener('click', () => switchInstrMode('wall'));
+        $('instrModeWall')?.addEventListener('click', () => {
+            switchInstrMode('wall');
+            void refreshWallFeed();
+        });
         $('instrModePdf')?.addEventListener('click', () => switchInstrMode('pdf'));
         document.querySelectorAll('.wall-cat-pill').forEach((btn) => {
             btn.addEventListener('click', () => setWallCategory(btn.dataset.cat));
         });
         $('wallTagsToggle')?.addEventListener('click', () => toggleWallHintsExpanded());
-        $('wallHintsGrab')?.addEventListener('click', () => toggleWallHintsExpanded());
         $('wallTagRow')?.addEventListener('click', (e) => {
             const tagBtn = e.target.closest('[data-wall-filter-tag]');
             if (tagBtn) setWallTag(tagBtn.dataset.wallFilterTag);
         });
-        $('wallAddLink')?.addEventListener('click', openWallModal);
         $('wallCreateModal')?.addEventListener('click', (e) => {
             if (e.target.closest('[data-wall-close]')) closeWallModal();
             const tab = e.target.closest('.wall-form-tab');
-            if (tab) selectWallFormType(tab.dataset.formType);
+            if (tab && !wallEditingId && !$('wallSubmitBtn')?.disabled) selectWallFormType(tab.dataset.formType);
             const seriesBtn = e.target.closest('[data-wall-series]');
             if (seriesBtn) {
                 applyMachineSeries(seriesBtn.dataset.wallSeries);
@@ -3226,7 +3266,7 @@
             if (e.target.id === 'f_phone') e.target.value = formatPhoneMask(e.target.value);
         });
         $('wallSubmitBtn')?.addEventListener('click', submitWallItem);
-        $('wallFeedContainer')?.addEventListener('click', (e) => {
+        $('wallFeedContainer')?.addEventListener('click', async (e) => {
             const hammerBtn = e.target.closest('[data-wall-hammer]');
             if (hammerBtn) {
                 e.preventDefault();
@@ -3255,7 +3295,15 @@
                 if (!item || !wallIsCurrentUserAuthor(item)) return;
                 const ok = window.confirm(`Удалить запись «${item.objectTitle}»?`);
                 if (!ok) return;
-                removeWallPostFromFeed(id);
+                del.disabled = true;
+                try {
+                    if (wallPostUsesServerApi(item)) await window.DaCrewApi.deleteWallPost(id);
+                    removeWallPostFromFeed(id);
+                } catch (_) {
+                    setWallMessage('wallFeedStatus', 'Не удалось удалить запись. Попробуйте ещё раз.');
+                } finally {
+                    del.disabled = false;
+                }
                 return;
             }
             const commentsOpen = e.target.closest('[data-wall-comments-open]');
@@ -3278,6 +3326,12 @@
         });
         $('wallRulesModal')?.addEventListener('click', (e) => {
             if (e.target.closest('[data-wall-rules-close]')) closeWallRulesModal();
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key !== 'Escape') return;
+            if ($('wallCreateModal')?.hidden === false) closeWallModal();
+            else if ($('wallRulesModal')?.hidden === false) closeWallRulesModal();
+            else if (wallDetailPostId != null) closeWallDetail(false);
         });
         $('wallDetailBack')?.addEventListener('click', () => closeWallDetail(false));
         $('wallCommentSend')?.addEventListener('click', () => { submitWallDetailComment(); });
@@ -3670,6 +3724,7 @@
         bindUi();
         try {
             if (instrMainMode === 'pdf') await refreshUi();
+            else void refreshWallFeed();
         } catch (err) {
             console.warn('[instructions] init', err);
             setStatus('Не удалось открыть локальную базу инструкций');

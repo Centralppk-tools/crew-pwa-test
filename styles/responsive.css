@@ -76,7 +76,7 @@
         overflow: visible;
     }
 
-    .app-header-bar {
+    .app-header-bar:not(.route-header-bar) {
         margin-left: 8px !important;
         margin-right: 8px !important;
         max-width: calc(100% - 16px) !important;
@@ -98,7 +98,7 @@
     }
 
     #screen-calendar .calendar-app-wrap {
-        padding-bottom: var(--bottom-tabbar-clearance);
+        padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px));
     }
 
     #screen-schedule .screen-card--schedule .app-community-footer {
@@ -114,7 +114,8 @@
 
     #screen-calendar .screen-card--calendar,
     #screen-profile .screen-card--profile,
-    #screen-instructions .screen-card--instructions {
+    #screen-instructions .screen-card--instructions,
+    #screen-payroll .screen-card--payroll {
         width: calc(100% - (var(--mobile-edge) * 2));
         max-width: none;
         margin-left: var(--mobile-edge);
@@ -127,9 +128,14 @@
         box-sizing: border-box;
         background: transparent;
         border: none;
-        flex: 0 1 auto;
+        flex: 0 0 auto;
         min-height: 0;
         overflow: visible;
+    }
+
+    #screen-payroll .screen-card--payroll {
+        padding: 16px;
+        margin-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
     }
 
     #screen-schedule .screen-card--schedule {
@@ -143,8 +149,8 @@
     }
 
     #screen-instructions .instructions-app-wrap {
-        min-height: 100dvh;
-        max-height: 100dvh;
+        min-height: calc(100dvh - var(--global-header-h, 64px));
+        max-height: calc(100dvh - var(--global-header-h, 64px));
         overflow: hidden;
     }
 
@@ -159,7 +165,7 @@
     #screen-schedule .route-sticky-header-wrap {
         padding-left: 0 !important;
         padding-right: 0 !important;
-        padding-top: calc(10px + env(safe-area-inset-top, 0px)) !important;
+        padding-top: 4px !important;
     }
 
     #screen-schedule .route-sticky-header-wrap .app-screen-header {
@@ -185,19 +191,14 @@
     }
 
     #screen-schedule .route-header-card .header-top-row {
-        flex-wrap: wrap;
-        align-items: center;
-        row-gap: 6px;
-    }
-
-    #screen-schedule .route-header-card .shift-meta {
-        flex: 1 1 auto;
-        min-width: 0;
-        max-width: 100%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: start;
+        gap: 6px;
     }
 
     #screen-schedule .route-header-card .date-controls {
-        flex: 1 1 100%;
+        flex: 0 0 auto;
         justify-content: flex-start;
     }
 
@@ -340,7 +341,8 @@
     }
 
     #screen-calendar .phone-screen,
-    #screen-profile .phone-screen {
+    #screen-profile .phone-screen,
+    #screen-payroll .phone-screen {
         padding: 0;
     }
 

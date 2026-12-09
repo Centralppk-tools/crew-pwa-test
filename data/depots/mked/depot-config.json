@@ -1,0 +1,239 @@
+{
+  "depotId": "mked",
+  "shortTitle": "МКЭД",
+  "anchorStation": "s2000007",
+  "extraScheduleStations": [
+    "s2000440",
+    "s2000001",
+    "s2001070",
+    "s2000315",
+    "s2000475",
+    "s2000336",
+    "s2000345",
+    "s2000998",
+    "s2000730",
+    "s2001034"
+  ],
+  "branchKmOverrides": {},
+  "aliases": {},
+  "esrToSprStation": {},
+  "warningSections": [],
+  "payrollRules": {
+    "roles": {},
+    "common": {}
+  },
+  "flightMap": {
+    "terminalKeywords": [
+      "москва",
+      "киевск",
+      "апрелев",
+      "железнодорож",
+      "калуг"
+    ],
+    "mainBounds": [
+      0.0,
+      260.0
+    ],
+    "defaultBranch": "msk-apr",
+    "branchesMeta": {
+      "msk-apr": {
+        "tracks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mainKm": null
+      },
+      "apr-kaluga": {
+        "tracks": [
+          1,
+          2
+        ],
+        "mainKm": null
+      },
+      "kaluga-suh": {
+        "tracks": [
+          1,
+          2
+        ],
+        "mainKm": null
+      },
+      "mcd4-zhel": {
+        "tracks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mainKm": null
+      },
+      "zhel-vlad": {
+        "tracks": [
+          1,
+          2
+        ],
+        "mainKm": null
+      },
+      "les-vnukovo": {
+        "tracks": [
+          1
+        ],
+        "mainKm": null
+      },
+      "sol-novoper": {
+        "tracks": [
+          1
+        ],
+        "mainKm": null
+      },
+      "bmo-kresty": {
+        "tracks": [
+          1,
+          2
+        ],
+        "mainKm": null
+      }
+    },
+    "edition": "2026-12-02",
+    "source": "Shedule_Max/data/depots/mked (расписание ЦППК)",
+    "speedLimitsByBranch": {
+      "msk-apr": {
+        "title": "Москва Киевская — Апрелевка",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          },
+          "3": {
+            "intervals": [],
+            "stops": []
+          },
+          "4": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "apr-kaluga": {
+        "title": "Апрелевка — Калуга-1",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "kaluga-suh": {
+        "title": "Калуга-1 — Сухиничи-Главные",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "mcd4-zhel": {
+        "title": "МЦД-4: Апрелевка — Железнодорожная",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          },
+          "3": {
+            "intervals": [],
+            "stops": []
+          },
+          "4": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "zhel-vlad": {
+        "title": "Железнодорожная — Владимир",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "les-vnukovo": {
+        "title": "Лесной Городок — Терминал-Внуково",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "sol-novoper": {
+        "title": "Солнечная — Новопеределкино",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "bmo-kresty": {
+        "title": "БМО: Бекасово-1 — Кресты / Кубинка-2",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      }
+    }
+  }
+}
