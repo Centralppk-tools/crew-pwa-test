@@ -66,8 +66,11 @@
         const bits = [formatKmPiket(rec?.km, rec?.piket) || formatBrakeLocation(rec?.location)];
         const extraText = String(extra || '').trim();
         if (extraText) bits.push(extraText);
-        const value = bits.filter(Boolean).join(' · ');
-        if (!value) return null;
+        const text = bits.filter(Boolean).join(' · ');
+        if (!text) return null;
+        const value = prefix === 'ЭПТ'
+            ? text.replace(/^после\s+(?:пробы\s+)?пт(?=\s|$)\s*/i, '').replace(/(\d+)\s*км$/i, '$1 км')
+            : text;
         return { prefix: String(prefix || '').toUpperCase(), value, variant: 'warn' };
     }
 

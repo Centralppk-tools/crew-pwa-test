@@ -1,0 +1,102 @@
+{
+  "depotId": "mned",
+  "shortTitle": "МНЭД",
+  "anchorStation": "s2000001",
+  "extraScheduleStations": [
+    "s2001070",
+    "s2000440",
+    "s2001280",
+    "s2001076",
+    "s2001925",
+    "s2001940",
+    "s2001121",
+    "s2000011",
+    "s2060336",
+    "s2060340"
+  ],
+  "branchKmOverrides": {},
+  "aliases": {},
+  "esrToSprStation": {},
+  "warningSections": [],
+  "flightMap": {
+    "terminalKeywords": [
+      "курск",
+      "апрелев",
+      "железнодорож",
+      "владимир",
+      "захарово",
+      "электрогорск",
+      "балашиха"
+    ],
+    "mainBounds": [
+      0,
+      192
+    ],
+    "defaultBranch": "mcd4-zhel",
+    "branchesMeta": {
+      "mcd4-zhel": {
+        "tracks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "mainKm": null
+      },
+      "zhel-vlad": {
+        "tracks": [
+          1,
+          2
+        ],
+        "mainKm": null
+      }
+    },
+    "source": "Общая геометрия МЦД-4 и Горьковского направления",
+    "speedLimitsByBranch": {
+      "mcd4-zhel": {
+        "title": "МЦД-4: Апрелевка — Железнодорожная",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          },
+          "3": {
+            "intervals": [],
+            "stops": []
+          },
+          "4": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      },
+      "zhel-vlad": {
+        "title": "Железнодорожная — Владимир",
+        "chainageAxis": "main",
+        "kmMin": null,
+        "kmMax": null,
+        "tracks": {
+          "1": {
+            "intervals": [],
+            "stops": []
+          },
+          "2": {
+            "intervals": [],
+            "stops": []
+          }
+        }
+      }
+    }
+  },
+  "payrollRules": {
+    "roles": {},
+    "common": {}
+  }
+}

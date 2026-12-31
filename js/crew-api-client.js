@@ -711,7 +711,7 @@
             : (Array.isArray(data?.shifts) ? data.shifts : []);
         if (saved.length && typeof hooks.applyServerSavedShifts === 'function') {
             try {
-                hooks.applyServerSavedShifts(saved);
+                hooks.applyServerSavedShifts(saved, clean);
             } catch (err) {
                 console.warn('[crew-api] applyServerSavedShifts', err);
             }

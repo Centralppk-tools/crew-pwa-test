@@ -58,6 +58,16 @@
         return Number.isNaN(d.getTime()) ? null : d;
     }
 
+    function addYearsIso(iso, years) {
+        const d = parseIsoDate(iso);
+        if (!d) return '';
+        const y = d.getFullYear() + Number(years);
+        const m = d.getMonth();
+        const day = Math.min(d.getDate(),
+            new Date(y, m + 1, 0).getDate());
+        return `${y}-${String(m + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    }
+
     function startOfDay(d) {
         return new Date(d.getFullYear(), d.getMonth(), d.getDate());
     }
@@ -89,7 +99,7 @@
         let word = 'дней';
         if (mod10 === 1 && mod100 !== 11) word = 'день';
         else if (mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)) word = 'дня';
-        return `Осталось ${n} ${word}`;
+        return `${n} ${word}`;
     }
 
     function pillClassForDays(days) {
@@ -211,7 +221,7 @@
         const q = getQuarterInfo(date);
         const closeMonth = q.quarter * 3 - 1;
         const mon = ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'][closeMonth];
-        return `20–30 ${mon}`;
+        return `1–${q.windowEndIso.slice(-2)} ${mon}`;
     }
 
     function ebGroupDisplay(groupText) {
@@ -298,7 +308,7 @@
         const quarter = Math.floor(m / 3) + 1;
         const closeMonth = quarter * 3 - 1;
         const roman = ['I', 'II', 'III', 'IV'][quarter - 1];
-        const windowEnd = new Date(y, closeMonth, 30);
+        const windowEnd = new Date(y, closeMonth + 1, 0);
         const monthName = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'][closeMonth];
         const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
         return {
@@ -308,8 +318,8 @@
             key: `${y}-Q${quarter}`,
             periodLabel: `${roman} квартал ${y}`,
             periodShort: `${roman} кв. ${y}`,
-            windowLabel: `Окно: 20–30 ${['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'][closeMonth]}`,
-            windowText: `с 20 по 30 ${monthName}`,
+            windowLabel: `Окно: 1–${windowEnd.getDate()} ${['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'][closeMonth]}`,
+            windowText: `с 1 по ${windowEnd.getDate()} ${monthName}`,
             windowEndIso: iso(windowEnd)
         };
     }
@@ -332,22 +342,23 @@
             cardVisible: { ...DEFAULT_VISIBLE },
             customCards: [],
             otEb: {
-                passed: true,
-                ebGroup: 'IV группа до и выше 1000 В',
-                passedDate: '2025-11-08',
+                passed: false,
+                ebGroup: '',
+                passedDate: '',
                 protocol: 'П-214/25',
-                nextCheck: iso(nextOt),
+                nextCheck: '',
                 note: 'Проверка знаний по охране труда и электробезопасности. Протокол комиссии.'
             },
             pmo: {
-                lastDate: '2025-10-02',
-                nextDeadline: iso(nextPmo),
-                fit: true,
+                lastDate: '',
+                nextDeadline: '',
+                periodYears: 1,
+                fit: null,
                 note: 'Периодический медосмотр и предрейсовый контроль. Направление и флюорография.'
             },
             quarter: {
                 passedKey: '',
-                theme: 'ОТ: Действия ЧС',
+                theme: '',
                 note: 'Квартальный зачёт по теме действий локомотивной бригады в нестандартных ситуациях.'
             },
             exam: {
@@ -377,6 +388,12 @@
                 data._needsPersist = true;
             }
         });
+        if (!data.pmo.periodYears) {
+            data.pmo.periodYears =
+                addYearsIso(data.pmo.lastDate, 2) === data.pmo.nextDeadline
+                && data.pmo.lastDate ? 2 : 1;
+            data._needsPersist = true;
+        }
         if (!data.cardVisible) data.cardVisible = { ...DEFAULT_VISIBLE };
         BUILTIN_IDS.forEach((id) => {
             if (data.cardVisible[id] === undefined) data.cardVisible[id] = DEFAULT_VISIBLE[id];
@@ -574,21 +591,22 @@
     }
 
     function eventItemIconSvg(item) {
-        const sw = '2.2';
-        if (item.kind === 'ot_eb' || item.badgeClass === 'badge-ot' || item.badgeClass === 'badge-exam') {
-            return `<svg class="event-item-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`;
-        }
-        if (item.kind === 'prmo' || item.badgeClass === 'badge-prmo') {
-            return `<svg class="event-item-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`;
-        }
-        if (item.kind === 'quarter' || item.badgeClass === 'badge-quarter' || item.badgeClass === 'badge-trans') {
-            return `<svg class="event-item-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>`;
-        }
-        return `<svg class="event-item-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>`;
+        const paths = {
+            ot_eb: '<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/>',
+            prmo: '<path d="M6 3H4v6a5 5 0 0 0 10 0V3h-2M9 14v2a5 5 0 0 0 10 0v-3"/><circle cx="19" cy="10" r="3"/>',
+            quarter: '<rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/>',
+            custom: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>'
+        };
+
+        return `<svg class="event-item-icon-svg"
+            width="22" height="22" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round"
+            aria-hidden="true">${paths[item.kind] || paths.custom}</svg>`;
     }
 
     function displayTitleForUnifiedItem(item) {
-        if (item.kind === 'ot_eb') return 'Электробезопасность';
+        if (item.kind === 'ot_eb') return 'ЭБ/ОТ';
         if (item.kind === 'prmo') return 'ПРМО';
         if (item.kind === 'quarter') return 'Квартальный зачёт';
         return item.title;
@@ -596,27 +614,35 @@
 
     function eventItemStatusForList(item, data) {
         const q = getQuarterInfo();
-        if (item.kind === 'ot_eb') {
-            const groupRaw = String(data.otEb?.ebGroup || '').trim();
-            if (!groupRaw) {
-                return { text: 'Группа не указана', success: false };
-            }
-            return { text: ebGroupDisplay(groupRaw), success: true };
-        }
-        if (item.kind === 'prmo') {
-            if (data.pmo?.fit === false) {
-                return { text: 'Не годен', success: false };
-            }
-            return { text: 'Допущен', success: true };
-        }
+
         if (item.kind === 'quarter') {
             const passed = data.quarter?.passedKey === q.key;
-            return passed
-                ? { text: 'Допущен', success: true }
-                : { text: `${q.roman} квартал ${q.year}`, success: false };
+            return {
+                text: passed ? `${q.periodShort} · сдан` : q.periodLabel,
+                success: passed
+            };
         }
-        const sub = item.subBadge || '—';
-        return { text: sub, success: false };
+
+        if (item.kind === 'ot_eb' || item.kind === 'prmo') {
+            const iso = item.kind === 'ot_eb'
+                ? data.otEb?.nextCheck : data.pmo?.nextDeadline;
+
+            const days = daysUntil(iso);
+
+            return {
+                text: days === null ? 'Не заполнено' : `До ${formatDateDots(iso)}`,
+                success: days !== null && days >= 0
+            };
+        }
+
+        if (item.kind === 'custom') {
+            const iso = getDateIsoFromData(data, item);
+            return {
+                text: iso ? formatDateDots(iso) : 'Не заполнено',
+                success: false
+            };
+        }
+        return { text: item.subBadge || '—', success: false };
     }
 
     function planEventItemHtml(item, data) {
@@ -715,14 +741,14 @@
     function getSheetDateIso(item, data) {
         if (item.kind === 'prmo') return data.pmo?.lastDate || '';
         if (item.kind === 'quarter') return data.quarter?.passedDate || '';
-        if (item.kind === 'ot_eb') return data.otEb?.nextCheck || '';
+        if (item.kind === 'ot_eb') return data.otEb?.passedDate || '';
         if (item.dateField === 'quarter.windowEnd') return '';
         return getDateIsoFromData(data, item) || '';
     }
 
     function getSheetDateLabel(item) {
-        if (item.kind === 'prmo') return 'Дата последнего прохождения';
-        if (item.kind === 'ot_eb') return 'Срок действия';
+        if (item.kind === 'prmo') return 'Дата медосмотра';
+        if (item.kind === 'ot_eb') return 'Дата сдачи';
         if (item.kind === 'quarter') return 'Дата сдачи';
         return 'Дата';
     }
@@ -790,29 +816,15 @@
     }
 
     function buildSheetExtraFieldHtml(item, data) {
-        if (item.kind === 'ot_eb') {
-            return `<div class="plan-sheet-field">
-                <label class="plan-sheet-field__label" for="planDetailEbGroup">Группа допуска</label>
-                <select id="planDetailEbGroup" name="planDetailEbGroup" class="plan-sheet-field__control">${ebGroupSelectOptionsHtml(data.otEb?.ebGroup)}</select>
-            </div>`;
-        }
-        if (item.kind === 'prmo') {
-            const fit = data.pmo?.fit !== false;
-            return `<div class="plan-sheet-field">
-                <span class="plan-sheet-field__label">Заключение</span>
-                <div class="plan-sheet-segment" id="planDetailPrmoFit" role="group" aria-label="Заключение медкомиссии">
-                    <button type="button" class="plan-sheet-segment__btn${fit ? ' is-active' : ''}" data-prmo-fit="1">Годен</button>
-                    <button type="button" class="plan-sheet-segment__btn${!fit ? ' is-active' : ''}" data-prmo-fit="0">Не годен</button>
-                </div>
-            </div>`;
-        }
-        if (item.kind === 'quarter') {
-            return `<div class="plan-sheet-field">
-                <label class="plan-sheet-field__label" for="planDetailQuarterTheme">Тема зачёта</label>
-                <input type="text" id="planDetailQuarterTheme" name="planDetailQuarterTheme" class="plan-sheet-field__control" value="${escapeHtml(data.quarter?.themeFull || data.quarter?.theme || '')}" placeholder="Тема или номер билета" autocomplete="off">
-            </div>`;
-        }
-        return '';
+        if (item.kind !== 'prmo') return '';
+        const period = Number(data.pmo?.periodYears) === 2 ? 2 : 1;
+        return `<div class="plan-sheet-field">
+            <span class="plan-sheet-field__label">Периодичность</span>
+            <div class="plan-sheet-segment" id="planDetailPeriod">
+                <button type="button" class="plan-sheet-segment__btn${period === 1 ? ' is-active' : ''}" data-period="1">1 год</button>
+                <button type="button" class="plan-sheet-segment__btn${period === 2 ? ' is-active' : ''}" data-period="2">2 года</button>
+            </div>
+        </div>`;
     }
 
     function buildDetailSheetContent(tab, cardId) {
@@ -821,7 +833,7 @@
         if (!item) return '';
 
         const reminderDays = getReminderDays(data, cardId);
-        const reminderOptions = SHEET_REMINDER_DAY_OPTIONS.map((d) => {
+        const reminderOptions = REMINDER_DAY_OPTIONS.map((d) => {
             const sel = d === reminderDays ? ' selected' : '';
             return `<option value="${d}"${sel}>${escapeHtml(reminderOptionLabel(d))}</option>`;
         }).join('');
@@ -831,12 +843,10 @@
                 <label class="plan-sheet-field__label" for="planDetailDateInput">${escapeHtml(getSheetDateLabel(item))}</label>
                 <input type="date" id="planDetailDateInput" name="planDetailDate" class="plan-sheet-field__control plan-sheet-field__control--date" value="${escapeHtml(dateIso)}">
             </div>`;
-        if (item.kind === 'quarter') {
-            dateBlock += `<p class="plan-sheet-field__hint">Окно сдачи: ${escapeHtml(quarterWindowShort())}</p>`;
-        }
+        
 
         const title = escapeHtml(sheetShortTitle(item));
-        const statusHtml = buildCompactStatusBanner(item, data);
+        const statusHtml = `<div id="planLiveSummary" class="plan-live-summary"></div>`;
         const extraHtml = buildSheetExtraFieldHtml(item, data);
 
         return `
@@ -914,7 +924,74 @@
             });
         });
 
-        content.querySelector('[data-plan-save-edit]')?.addEventListener('click', () => {
+        const saveBtn = content.querySelector('[data-plan-save-edit]');
+        const editingId = saveBtn?.getAttribute('data-plan-save-edit');
+        const dateField = content.querySelector('#planDetailDateInput');
+        const q = getQuarterInfo();
+        const now = new Date();
+        const today = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+        const quarterStart = `${q.year}-${String(q.quarter * 3).padStart(2,'0')}-01`;
+
+        if (dateField && BUILTIN_IDS.includes(editingId)) {
+            dateField.max = today;
+            if (editingId === 'quarter') {
+                dateField.min = quarterStart;
+                if (dateField.value < quarterStart) dateField.value = '';
+            }
+        }
+
+        function refreshSummary() {
+            const date = dateField?.value || '';
+            const period = Number(content.querySelector('[data-period].is-active')?.dataset.period || 1);
+            const valid = !date || dateField.checkValidity();
+
+            const target = editingId === 'quarter'
+                ? q.windowEndIso
+                : editingId === 'ot_eb' || editingId === 'prmo'
+                    ? addYearsIso(date, editingId === 'prmo' ? period : 1)
+                    : date;
+
+            const days = daysUntil(target);
+            const done = editingId === 'quarter' && date && valid;
+            const tone = done ? 'ok' : days === null ? 'empty' :
+                days < 0 ? 'danger' : days <= 30 ? 'warn' : 'ok';
+
+            const label = editingId === 'quarter'
+                ? q.periodLabel : 'Следующая проверка';
+
+            const value = editingId === 'quarter'
+                ? quarterWindowShort() : formatDateDots(target);
+
+            const summary = content.querySelector('#planLiveSummary');
+
+            if (summary) {
+                summary.innerHTML = `
+                    <div class="plan-live-summary__date">
+                        <span>${escapeHtml(label)}</span>
+                        <strong>${escapeHtml(value)}</strong>
+                    </div>
+                    <div class="plan-live-summary__count ${tone}">
+                        <strong>${done ? 'Сдан' : days === null ? '—' : Math.abs(days)}</strong>
+                        <span>${done || days === null ? '' : days < 0 ? 'дн. просрочки' : 'дней осталось'}</span>
+                    </div>`;
+            }
+
+            if (saveBtn) saveBtn.disabled = !valid;
+        }
+
+        content.querySelectorAll('[data-period]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                content.querySelectorAll('[data-period]').forEach(b =>
+                    b.classList.toggle('is-active', b === btn));
+                refreshSummary();
+            });
+        });
+
+        dateField?.addEventListener('input', refreshSummary);
+        dateField?.addEventListener('change', refreshSummary);
+        refreshSummary();
+
+        saveBtn?.addEventListener('click', () => {
             const cardId = content.querySelector('[data-plan-save-edit]')?.getAttribute('data-plan-save-edit');
             if (!cardId) return;
             const data = loadCompliance(tab);
@@ -922,47 +999,24 @@
             if (!item) return;
 
             const dateInput = document.getElementById('planDetailDateInput');
-            if (dateInput?.value) {
-                if (item.kind === 'prmo') {
-                    if (!data.pmo) data.pmo = {};
-                    data.pmo.lastDate = dateInput.value;
-                } else if (item.kind === 'quarter') {
-                    if (!data.quarter) data.quarter = {};
-                    data.quarter.passedDate = dateInput.value;
-                    data.quarter.passedKey = getQuarterInfo().key;
-                } else if (item.dateField && item.dateField !== 'quarter.windowEnd') {
-                    setDateOnData(data, item.dateField, dateInput.value);
-                }
-                if (item.kind === 'ot_eb') {
-                    if (!data.otEb) data.otEb = {};
-                    data.otEb.passed = true;
-                }
-                if (item.kind === 'trans_sec') {
-                    if (!data.other) data.other = defaultComplianceData().other;
-                    data.other.done = false;
-                }
-            }
+            const date = dateInput?.value || '';
+
+            if (dateInput && !dateInput.checkValidity()) return;
 
             if (item.kind === 'ot_eb') {
-                const groupInput = document.getElementById('planDetailEbGroup');
-                if (!data.otEb) data.otEb = {};
-                if (groupInput) data.otEb.ebGroup = groupInput.value.trim();
-            }
-
-            if (item.kind === 'prmo') {
-                if (!data.pmo) data.pmo = {};
-                const fitBtn = content.querySelector('.plan-sheet-segment__btn[data-prmo-fit].is-active');
-                data.pmo.fit = fitBtn?.getAttribute('data-prmo-fit') !== '0';
-            }
-
-            if (item.kind === 'quarter') {
-                if (!data.quarter) data.quarter = {};
-                const themeInput = document.getElementById('planDetailQuarterTheme');
-                if (themeInput) {
-                    const themeVal = themeInput.value.trim();
-                    data.quarter.theme = themeVal;
-                    data.quarter.themeFull = themeVal;
-                }
+                data.otEb.passedDate = date;
+                data.otEb.nextCheck = addYearsIso(date, 1);
+                data.otEb.passed = Boolean(date);
+            } else if (item.kind === 'prmo') {
+                const period = Number(content.querySelector('[data-period].is-active')?.dataset.period || 1);
+                data.pmo.lastDate = date;
+                data.pmo.periodYears = period;
+                data.pmo.nextDeadline = addYearsIso(date, period);
+            } else if (item.kind === 'quarter') {
+                data.quarter.passedDate = date;
+                data.quarter.passedKey = date ? getQuarterInfo().key : '';
+            } else if (item.dateField && date) {
+                setDateOnData(data, item.dateField, date);
             }
 
             const reminderSelect = document.getElementById('planDetailReminder');
@@ -972,7 +1026,7 @@
 
             saveCompliance(tab, data);
             renderProfileCompliance(tab);
-            openCardDetail(tab, cardId);
+            closeDetailSheet();
         });
 
         content.querySelector('[data-plan-hide-card]')?.addEventListener('click', () => {
@@ -1019,6 +1073,7 @@
     function ensureSettingsSheet() {
         if (settingsSheetReady) return;
         settingsSheetReady = true;
+
         const overlay = document.createElement('div');
         overlay.id = 'profilePlanSettingsSheet';
         overlay.className = 'plan-sheet-overlay';
@@ -1026,104 +1081,185 @@
         overlay.setAttribute('role', 'dialog');
         overlay.setAttribute('aria-modal', 'false');
         overlay.inert = true;
-        const colorOpts = BADGE_COLOR_OPTIONS.map((o) => `<option value="${escapeHtml(o.value)}">${escapeHtml(o.label)}</option>`).join('');
+
         overlay.innerHTML = `
             <div class="plan-sheet-backdrop" data-plan-settings-close></div>
             <div class="plan-sheet-body profile-plan-settings-sheet">
                 <div class="plan-sheet-scroll">
                     <div class="plan-detail-grab" aria-hidden="true"></div>
+
                     <div class="plan-settings-head">
-                        <div>
-                            <h2 class="plan-settings-title">Выбор карточек под себя</h2>
-                            <p class="plan-settings-sub">Скройте ненужные проверки или настройте даты</p>
-                        </div>
-                        <button type="button" class="plan-detail-close" data-plan-settings-close aria-label="Закрыть">✕</button>
+                        <button type="button" id="planSettingsBack"
+                            class="plan-settings-back" hidden
+                            aria-label="Назад">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7">
+                                <path d="m15 6-6 6 6 6"/>
+                            </svg>
+                        </button>
+
+                        <h2 class="plan-settings-title"
+                            id="planSettingsTitle">Мои события</h2>
+
+                        <button type="button" class="plan-detail-close"
+                            data-plan-settings-close
+                            aria-label="Закрыть">✕</button>
                     </div>
-                    <div id="profilePlanSettingsList" class="profile-plan-settings-list"></div>
-                    <div class="plan-settings-add">
-                        <p class="plan-settings-add__title">+ Добавить новый допуск</p>
-                        <input type="text" id="planCustomName" name="planCustomName" class="plan-settings-input" placeholder="Заголовок (например: ПТМ)" autocomplete="off">
-                        <input type="text" id="planCustomTag" name="planCustomTag" class="plan-settings-input" placeholder="Подзаголовок (напр. Пожарный минимум)" autocomplete="off">
-                        <div class="plan-settings-add__grid">
-                            <label class="plan-settings-field">
-                                <span>Дата след. сдачи</span>
-                                <input type="date" id="planCustomDate" name="planCustomDate" class="plan-settings-input">
-                            </label>
-                            <label class="plan-settings-field">
-                                <span>Цвет плашки</span>
-                                <select id="planCustomColor" class="plan-settings-input">${colorOpts}</select>
-                            </label>
-                        </div>
-                        <button type="button" id="planCustomAddBtn" class="plan-settings-add__btn" disabled>Добавить в сетку</button>
-                        <p id="planCustomError" class="plan-settings-error" aria-live="polite"></p>
+
+                    <div id="planSettingsOverview">
+                        <div id="profilePlanSettingsList"
+                            class="profile-plan-settings-list"></div>
+
+                        <button type="button" id="planShowCreate"
+                            class="plan-new-event-btn">
+                            + Новое событие
+                        </button>
+                    </div>
+
+                    <div id="planSettingsCreate" hidden>
+                        <input type="text" id="planCustomName"
+                            class="plan-settings-input"
+                            placeholder="Название события"
+                            aria-label="Название события"
+                            maxlength="60" autocomplete="off">
+
+                        <label class="plan-create-row">
+                            <span>Дата события</span>
+                            <input type="date" id="planCustomDate"
+                                class="plan-settings-input">
+                        </label>
+
+                        <label class="plan-create-row">
+                            <span>Напомнить</span>
+                            <select id="planCustomReminder"
+                                class="plan-settings-input">
+                                ${[3,7,14,21,30].map(n =>
+                                    `<option value="${n}" ${n === 7 ? 'selected' : ''}>
+                                        За ${n} дн.
+                                    </option>`).join('')}
+                            </select>
+                        </label>
+
+                        <button type="button" id="planCustomAddBtn"
+                            class="plan-settings-add__btn" disabled>
+                            Добавить событие
+                        </button>
+
+                        <p id="planCustomError"
+                            class="plan-settings-error"
+                            aria-live="polite"></p>
                     </div>
                 </div>
-            </div>
-        `;
+            </div>`;
+
         document.body.appendChild(overlay);
-        overlay.querySelectorAll('[data-plan-settings-close]').forEach((el) => {
-            el.addEventListener('click', closeSettingsSheet);
+
+        overlay.querySelectorAll('[data-plan-settings-close]')
+            .forEach(el => el.addEventListener('click', closeSettingsSheet));
+
+        overlay.querySelector('#planShowCreate')
+            .addEventListener('click', () => showSettingsPage(true));
+
+        overlay.querySelector('#planSettingsBack')
+            .addEventListener('click', () => showSettingsPage(false));
+
+        const name = overlay.querySelector('#planCustomName');
+        const date = overlay.querySelector('#planCustomDate');
+        const add = overlay.querySelector('#planCustomAddBtn');
+
+        const validate = () => {
+            add.disabled = !name.value.trim()
+                || !date.value || !date.checkValidity();
+        };
+
+        name.addEventListener('input', validate);
+        date.addEventListener('input', validate);
+        date.addEventListener('change', validate);
+
+        add.addEventListener('click', () => {
+            createCustomCard(overlay.dataset.tab);
         });
+
+        name.addEventListener('keydown', e => {
+            if (e.key === 'Enter' && !add.disabled) {
+                createCustomCard(overlay.dataset.tab);
+            }
+        });
+    }
+
+    function showSettingsPage(creating) {
+        document.getElementById('planSettingsOverview').hidden = creating;
+        document.getElementById('planSettingsCreate').hidden = !creating;
+        document.getElementById('planSettingsBack').hidden = !creating;
+
+        document.getElementById('planSettingsTitle').textContent =
+            creating ? 'Новое событие' : 'Мои события';
     }
 
     function renderSettingsList(tab) {
         const data = loadCompliance(tab);
         const list = document.getElementById('profilePlanSettingsList');
         if (!list) return;
+
         const visible = data.cardVisible || DEFAULT_VISIBLE;
-        list.innerHTML = getAllCatalogItems(data).map((item) => `
+
+        list.innerHTML = getAllCatalogItems(data).map(item => `
             <label class="profile-plan-settings-row">
+                <span class="settings-event-icon ${eventItemIconClass(item)}">
+                    ${eventItemIconSvg(item)}
+                </span>
+
                 <span class="profile-plan-settings-row__main">
-                    <span class="profile-plan-settings-row__text">${escapeHtml(settingsListTitle(item))}</span>
-                    <span class="profile-plan-settings-row__sub">${escapeHtml(item.nextLabel)}</span>
+                    <span class="profile-plan-settings-row__text">
+                        ${escapeHtml(displayTitleForUnifiedItem(item))}
+                    </span>
                 </span>
+
                 <span class="plan-switch">
-                    <input type="checkbox" class="profile-plan-settings-toggle" id="planCardVisible-${escapeHtml(item.id)}" name="planCardVisible-${escapeHtml(item.id)}" data-card-visible="${escapeHtml(item.id)}" ${visible[item.id] ? 'checked' : ''} aria-label="Показывать ${escapeHtml(settingsListTitle(item))}">
-                    <span class="plan-switch__track"><span class="plan-switch__dot"></span></span>
+                    <input type="checkbox"
+                        class="profile-plan-settings-toggle"
+                        data-card-visible="${escapeHtml(item.id)}"
+                        ${visible[item.id] ? 'checked' : ''}
+                        aria-label="Показывать ${escapeHtml(item.title)}">
+                    <span class="plan-switch__track">
+                        <span class="plan-switch__dot"></span>
+                    </span>
                 </span>
-            </label>
-        `).join('');
-        list.querySelectorAll('.profile-plan-settings-toggle').forEach((input) => {
-            input.addEventListener('change', () => {
-                const id = input.getAttribute('data-card-visible');
-                const d = loadCompliance(tab);
-                if (!d.cardVisible) d.cardVisible = { ...DEFAULT_VISIBLE };
-                d.cardVisible[id] = input.checked;
-                saveCompliance(tab, d);
-                renderProfileCompliance(tab);
-                renderSettingsList(tab);
+            </label>`).join('');
+
+        list.querySelectorAll('.profile-plan-settings-toggle')
+            .forEach(input => {
+                input.addEventListener('change', () => {
+                    const d = loadCompliance(tab);
+                    if (!d.cardVisible) d.cardVisible = {...DEFAULT_VISIBLE};
+
+                    d.cardVisible[input.dataset.cardVisible] = input.checked;
+
+                    saveCompliance(tab, d);
+                    renderProfileCompliance(tab);
+                });
             });
-        });
     }
 
     function openSettingsSheet(tab) {
         ensureSettingsSheet();
-        renderSettingsList(tab);
-        const data = loadCompliance(tab);
-        const dateInput = document.getElementById('planCustomDate');
-        if (dateInput && !dateInput.value) {
-            const q = getQuarterInfo();
-            dateInput.value = data.exam?.scheduled || q.windowEndIso || '';
-        }
-        const addBtn = document.getElementById('planCustomAddBtn');
-        const nameInput = document.getElementById('planCustomName');
-        if (addBtn && !addBtn.dataset.bound) {
-            addBtn.dataset.bound = '1';
-            addBtn.addEventListener('click', () => createCustomCard(tab));
-            nameInput?.addEventListener('input', () => {
-                addBtn.disabled = !nameInput.value.trim();
-                const err = document.getElementById('planCustomError');
-                if (err) err.textContent = '';
-            });
-            nameInput?.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' && nameInput.value.trim()) createCustomCard(tab);
-            });
-        }
-        if (addBtn && nameInput) addBtn.disabled = !nameInput.value.trim();
+
         const overlay = document.getElementById('profilePlanSettingsSheet');
-        profilePlanSettingsReturnFocus = document.activeElement instanceof HTMLElement
-            ? document.activeElement
-            : null;
+        overlay.dataset.tab = tab;
+
+        document.getElementById('planCustomName').value = '';
+        document.getElementById('planCustomDate').value = '';
+        document.getElementById('planCustomReminder').value = '7';
+        document.getElementById('planCustomError').textContent = '';
+        document.getElementById('planCustomAddBtn').disabled = true;
+
+        showSettingsPage(false);
+        renderSettingsList(tab);
+
+        profilePlanSettingsReturnFocus =
+            document.activeElement instanceof HTMLElement
+                ? document.activeElement : null;
+
         overlay.inert = false;
         overlay.classList.add('is-open');
         overlay.setAttribute('aria-hidden', 'false');
@@ -1132,42 +1268,46 @@
     }
 
     function createCustomCard(tab) {
-        const name = document.getElementById('planCustomName')?.value?.trim();
-        const tag = document.getElementById('planCustomTag')?.value?.trim() || 'Зачёт';
-        const iso = document.getElementById('planCustomDate')?.value;
-        const badgeClass = document.getElementById('planCustomColor')?.value || 'badge-exam';
-        const err = document.getElementById('planCustomError');
-        if (!name) {
-            if (err) err.textContent = 'Введите заголовок карточки';
-            return;
-        }
-        if (name.length > 14) {
-            if (err) err.textContent = 'Заголовок до 14 символов — иначе не влезет в плашку';
-            return;
-        }
-        if (err) err.textContent = '';
+        if (!tab) return;
+
+        const nameInput = document.getElementById('planCustomName');
+        const dateInput = document.getElementById('planCustomDate');
+        const name = nameInput.value.trim();
+        const iso = dateInput.value;
+        const reminder = document.getElementById('planCustomReminder').value;
+
+        if (!name || name.length > 60 || !iso
+            || !dateInput.checkValidity()) return;
+
         const data = loadCompliance(tab);
         if (!data.customCards) data.customCards = [];
+
         const id = `custom_${Date.now()}`;
+
         data.customCards.push({
             id,
             title: name,
-            subBadge: tag,
-            badgeClass,
+            subBadge: '',
+            badgeClass: 'badge-exam',
             passedLabel: 'Назначено',
-            nextIso: iso || '',
-            nextLabel: `Дата сл: ${formatDateDots(iso)}`,
-            note: 'Добавлено сотрудником вручную.'
+            nextIso: iso,
+            nextLabel: `До ${formatDateDots(iso)}`,
+            note: ''
         });
-        if (!data.cardVisible) data.cardVisible = { ...DEFAULT_VISIBLE };
+
+        if (!data.cardVisible) data.cardVisible = {...DEFAULT_VISIBLE};
         data.cardVisible[id] = true;
+
+        setReminderDays(data, id, reminder);
         saveCompliance(tab, data);
-        document.getElementById('planCustomName').value = '';
-        document.getElementById('planCustomTag').value = '';
-        const addBtn = document.getElementById('planCustomAddBtn');
-        if (addBtn) addBtn.disabled = true;
+
+        nameInput.value = '';
+        dateInput.value = '';
+        document.getElementById('planCustomAddBtn').disabled = true;
+
         renderProfileCompliance(tab);
         renderSettingsList(tab);
+        showSettingsPage(false);
     }
 
     function closeSettingsSheet() {
@@ -1209,14 +1349,11 @@
     }
 
     function syncEventsBlockCollapseUi() {
-        const wrap = document.getElementById('profileEventsCollapsible');
-        const handle = document.getElementById('profileCardDragHandle');
-        const card = document.querySelector('#screen-profile .profile-unified-card');
-        if (!wrap) return;
-        const collapsed = isEventsBlockCollapsed();
-        wrap.classList.toggle('collapsed', collapsed);
-        card?.classList.toggle('profile-unified-card--events-collapsed', collapsed);
-        handle?.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+        document.getElementById('profileEventsCollapsible')
+            ?.classList.remove('collapsed');
+
+        document.querySelector('#screen-profile .profile-unified-card')
+            ?.classList.remove('profile-unified-card--events-collapsed');
     }
 
     function toggleEventsBlockCollapse() {
@@ -1236,33 +1373,48 @@
             openSettingsSheet(tab);
         });
 
-        const handle = document.getElementById('profileCardDragHandle');
-        handle?.addEventListener('click', () => {
-            toggleEventsBlockCollapse();
-        });
-        handle?.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                toggleEventsBlockCollapse();
-            }
-        });
-
-        let handleTouchY = 0;
-        handle?.addEventListener('touchstart', (e) => {
-            handleTouchY = e.changedTouches[0]?.clientY ?? 0;
-        }, { passive: true });
-        handle?.addEventListener('touchend', (e) => {
-            const y = e.changedTouches[0]?.clientY ?? 0;
-            if (Math.abs(y - handleTouchY) > 28) toggleEventsBlockCollapse();
-        }, { passive: true });
-
         syncEventsBlockCollapseUi();
+    }
+
+    function updateEventsScrollIndicator() {
+        const root = document.getElementById('profileComplianceRoot');
+        const track = document.getElementById('profileEventsScrollIndicator');
+        const thumb = track?.firstElementChild;
+
+        if (!root || !track || !thumb) return;
+
+        const maxScroll = root.scrollWidth - root.clientWidth;
+        track.hidden = maxScroll <= 1 || root.clientWidth === 0;
+
+        if (track.hidden) return;
+
+        const width = Math.min(100, Math.max(
+            20, root.clientWidth / root.scrollWidth * 100
+        ));
+
+        const progress = Math.max(0, Math.min(
+            1, root.scrollLeft / maxScroll
+        ));
+
+        thumb.style.width = width + '%';
+        thumb.style.left = progress * (100 - width) + '%';
     }
 
     function bindComplianceRootOnce() {
         const root = document.getElementById('profileComplianceRoot');
         if (!root || root.dataset.bound === '1') return;
         root.dataset.bound = '1';
+
+        root.addEventListener('scroll', updateEventsScrollIndicator, {
+            passive: true
+        });
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const observer = new ResizeObserver(updateEventsScrollIndicator);
+            observer.observe(root);
+        }
+
+        window.addEventListener('resize', updateEventsScrollIndicator);
         root.addEventListener('click', (e) => {
             const tab = root.dataset.complianceTab || 'default';
             const card = e.target.closest('[data-compliance-action]');
@@ -1300,6 +1452,7 @@
         root.dataset.complianceTab = String(tab || 'default');
         root.className = 'profile-events-list';
         root.innerHTML = buildHtml(data);
+        requestAnimationFrame(updateEventsScrollIndicator);
         bindComplianceRootOnce();
     };
 

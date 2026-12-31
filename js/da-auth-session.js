@@ -362,7 +362,7 @@
                     else persistSession(token, data.user);
                     const nextDepot = String(data.user.depot_id || '').trim().toLowerCase();
                     if (nextDepot && nextDepot !== prevDepot && typeof global.onDepotChanged === 'function') {
-                        void global.onDepotChanged(nextDepot);
+                        void global.onDepotChanged(nextDepot, { force: true });
                     }
                 }
                 fetchMeLastAt = Date.now();

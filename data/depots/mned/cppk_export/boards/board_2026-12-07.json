@@ -1,0 +1,4176 @@
+{
+  "date": "2026-12-07",
+  "depotId": "mned",
+  "trains": [
+    {
+      "scheduleId": 3268579,
+      "trainNumber": "6857",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-06T21:50:00",
+      "finishTime": "2026-12-07T00:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275085,
+      "trainNumber": "6880",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-06T22:02:00",
+      "finishTime": "2026-12-07T01:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275083,
+      "trainNumber": "7510",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-06T22:07:00",
+      "finishTime": "2026-12-07T00:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275081,
+      "trainNumber": "6882",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-06T22:12:00",
+      "finishTime": "2026-12-07T00:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268470,
+      "trainNumber": "6858",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-06T22:13:30",
+      "finishTime": "2026-12-07T00:23:00",
+      "motionMode": "По выходным"
+    },
+    {
+      "scheduleId": 3268581,
+      "trainNumber": "6855",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-06T22:23:00",
+      "finishTime": "2026-12-07T01:23:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275077,
+      "trainNumber": "7512",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-06T22:27:00",
+      "finishTime": "2026-12-07T00:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275073,
+      "trainNumber": "7514",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-06T22:47:00",
+      "finishTime": "2026-12-07T00:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273318,
+      "trainNumber": "7516",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-06T23:07:00",
+      "finishTime": "2026-12-07T01:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273323,
+      "trainNumber": "6886",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-06T23:12:00",
+      "finishTime": "2026-12-07T01:59:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3453893,
+      "trainNumber": "6863",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-06T23:16:00",
+      "finishTime": "2026-12-07T00:49:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3453887,
+      "trainNumber": "6876",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-06T23:18:00",
+      "finishTime": "2026-12-07T01:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3453889,
+      "trainNumber": "6888",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-06T23:23:00",
+      "finishTime": "2026-12-07T02:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268571,
+      "trainNumber": "6879",
+      "category": "Пригородный",
+      "startStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-06T23:34:00",
+      "finishTime": "2026-12-07T01:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268577,
+      "trainNumber": "7417",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-06T23:36:00",
+      "finishTime": "2026-12-07T01:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3454055,
+      "trainNumber": "6884",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-06T23:38:30",
+      "finishTime": "2026-12-07T00:58:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268573,
+      "trainNumber": "7419",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-06T23:56:00",
+      "finishTime": "2026-12-07T01:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268569,
+      "trainNumber": "7421",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T00:16:00",
+      "finishTime": "2026-12-07T02:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3180419,
+      "trainNumber": "6873",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T00:18:00",
+      "finishTime": "2026-12-07T01:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268597,
+      "trainNumber": "6621",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:12:00",
+      "finishTime": "2026-12-07T08:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268609,
+      "trainNumber": "6615",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:14:00",
+      "finishTime": "2026-12-07T07:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268611,
+      "trainNumber": "6609",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:17:00",
+      "finishTime": "2026-12-07T07:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3454057,
+      "trainNumber": "6605",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:20:00",
+      "finishTime": "2026-12-07T07:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282743,
+      "trainNumber": "6992",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T04:24:30",
+      "finishTime": "2026-12-07T07:34:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268626,
+      "trainNumber": "7501",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:36:00",
+      "finishTime": "2026-12-07T06:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268601,
+      "trainNumber": "6619",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T04:36:00",
+      "finishTime": "2026-12-07T07:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189563,
+      "trainNumber": "6002",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T04:38:00",
+      "finishTime": "2026-12-07T05:09:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268603,
+      "trainNumber": "6617",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T04:39:00",
+      "finishTime": "2026-12-07T07:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273301,
+      "trainNumber": "7402",
+      "category": "Пригородный",
+      "startStation": "Солнечная",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T04:40:00",
+      "finishTime": "2026-12-07T06:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3453891,
+      "trainNumber": "6201",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T04:41:00",
+      "finishTime": "2026-12-07T05:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3280729,
+      "trainNumber": "6616",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T04:42:00",
+      "finishTime": "2026-12-07T06:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268624,
+      "trainNumber": "6603",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T04:44:00",
+      "finishTime": "2026-12-07T05:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3316993,
+      "trainNumber": "6612",
+      "category": "Пригородный",
+      "startStation": "Очаково 1",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T04:52:00",
+      "finishTime": "2026-12-07T07:24:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275565,
+      "trainNumber": "6605",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T04:53:30",
+      "finishTime": "2026-12-07T07:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273295,
+      "trainNumber": "7404",
+      "category": "Пригородный",
+      "startStation": "Солнечная",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T05:01:00",
+      "finishTime": "2026-12-07T06:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268618,
+      "trainNumber": "6607",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:04:00",
+      "finishTime": "2026-12-07T07:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268589,
+      "trainNumber": "6627",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:05:00",
+      "finishTime": "2026-12-07T08:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273283,
+      "trainNumber": "7408",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T05:07:00",
+      "finishTime": "2026-12-07T07:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268595,
+      "trainNumber": "6623",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:08:00",
+      "finishTime": "2026-12-07T08:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268614,
+      "trainNumber": "6611",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T05:11:00",
+      "finishTime": "2026-12-07T05:52:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393925,
+      "trainNumber": "6639",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T05:11:00",
+      "finishTime": "2026-12-07T08:24:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3184590,
+      "trainNumber": "6607",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T05:11:30",
+      "finishTime": "2026-12-07T07:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268587,
+      "trainNumber": "6629",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:15:00",
+      "finishTime": "2026-12-07T08:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393923,
+      "trainNumber": "6630",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T05:17:00",
+      "finishTime": "2026-12-07T07:25:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273289,
+      "trainNumber": "7406",
+      "category": "Пригородный",
+      "startStation": "Солнечная",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T05:21:00",
+      "finishTime": "2026-12-07T06:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3453905,
+      "trainNumber": "6609",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T05:21:00",
+      "finishTime": "2026-12-07T05:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273275,
+      "trainNumber": "7410",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T05:27:00",
+      "finishTime": "2026-12-07T07:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269449,
+      "trainNumber": "6631",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:28:00",
+      "finishTime": "2026-12-07T08:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273291,
+      "trainNumber": "6620",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T05:28:00",
+      "finishTime": "2026-12-07T06:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393891,
+      "trainNumber": "6633",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T05:30:00",
+      "finishTime": "2026-12-07T08:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268607,
+      "trainNumber": "6613",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T05:30:00",
+      "finishTime": "2026-12-07T07:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268605,
+      "trainNumber": "7507",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:36:00",
+      "finishTime": "2026-12-07T07:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275644,
+      "trainNumber": "6604",
+      "category": "Пригородный",
+      "startStation": "Павловский Посад",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T05:40:00",
+      "finishTime": "2026-12-07T06:03:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282741,
+      "trainNumber": "6624",
+      "category": "Пригородный",
+      "startStation": "Очаково 1",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T05:41:00",
+      "finishTime": "2026-12-07T09:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273271,
+      "trainNumber": "7412",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T05:47:00",
+      "finishTime": "2026-12-07T07:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275649,
+      "trainNumber": "6617",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T05:48:30",
+      "finishTime": "2026-12-07T07:02:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269434,
+      "trainNumber": "7071",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T05:51:00",
+      "finishTime": "2026-12-07T07:52:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273273,
+      "trainNumber": "6634",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T05:52:00",
+      "finishTime": "2026-12-07T07:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268599,
+      "trainNumber": "7509",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T05:56:00",
+      "finishTime": "2026-12-07T07:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3177338,
+      "trainNumber": "7103",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T05:59:00",
+      "finishTime": "2026-12-07T06:27:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3269447,
+      "trainNumber": "6635",
+      "category": "Пригородный",
+      "startStation": "Павловский Посад",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T06:01:00",
+      "finishTime": "2026-12-07T08:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269510,
+      "trainNumber": "6649",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T06:02:00",
+      "finishTime": "2026-12-07T08:48:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273267,
+      "trainNumber": "7414",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T06:07:00",
+      "finishTime": "2026-12-07T08:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268593,
+      "trainNumber": "6625",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T06:10:00",
+      "finishTime": "2026-12-07T07:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275642,
+      "trainNumber": "6621",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T06:10:30",
+      "finishTime": "2026-12-07T06:54:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393949,
+      "trainNumber": "7195",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T06:11:00",
+      "finishTime": "2026-12-07T08:52:30",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273265,
+      "trainNumber": "6644",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T06:12:00",
+      "finishTime": "2026-12-07T08:13:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268591,
+      "trainNumber": "7511",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T06:16:00",
+      "finishTime": "2026-12-07T08:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393917,
+      "trainNumber": "6640",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T06:17:00",
+      "finishTime": "2026-12-07T09:09:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273263,
+      "trainNumber": "6642",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Павловский Посад",
+      "startTime": "2026-12-07T06:17:00",
+      "finishTime": "2026-12-07T09:01:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3269428,
+      "trainNumber": "6641",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T06:17:00",
+      "finishTime": "2026-12-07T09:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393911,
+      "trainNumber": "6005",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T06:24:00",
+      "finishTime": "2026-12-07T07:19:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273259,
+      "trainNumber": "7416",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T06:27:00",
+      "finishTime": "2026-12-07T08:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275640,
+      "trainNumber": "6627",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T06:28:00",
+      "finishTime": "2026-12-07T08:08:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393919,
+      "trainNumber": "6647",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T06:29:00",
+      "finishTime": "2026-12-07T09:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393893,
+      "trainNumber": "6663",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T06:32:00",
+      "finishTime": "2026-12-07T10:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269451,
+      "trainNumber": "7513",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T06:36:00",
+      "finishTime": "2026-12-07T08:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273255,
+      "trainNumber": "6648",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T06:37:00",
+      "finishTime": "2026-12-07T11:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189584,
+      "trainNumber": "6003",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T06:45:00",
+      "finishTime": "2026-12-07T07:15:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273401,
+      "trainNumber": "7418",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T06:47:00",
+      "finishTime": "2026-12-07T08:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3184754,
+      "trainNumber": "6614",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T06:51:00",
+      "finishTime": "2026-12-07T07:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273257,
+      "trainNumber": "6646",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T06:52:00",
+      "finishTime": "2026-12-07T09:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269442,
+      "trainNumber": "7515",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T06:56:00",
+      "finishTime": "2026-12-07T08:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3177365,
+      "trainNumber": "7105",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T06:56:00",
+      "finishTime": "2026-12-07T07:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273397,
+      "trainNumber": "6660",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T06:57:00",
+      "finishTime": "2026-12-07T10:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269500,
+      "trainNumber": "6657",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Крекшино",
+      "startTime": "2026-12-07T06:57:00",
+      "finishTime": "2026-12-07T09:59:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275636,
+      "trainNumber": "6635",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T06:58:30",
+      "finishTime": "2026-12-07T09:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269440,
+      "trainNumber": "6637",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:00:00",
+      "finishTime": "2026-12-07T09:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269445,
+      "trainNumber": "6007",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T07:01:00",
+      "finishTime": "2026-12-07T07:40:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273403,
+      "trainNumber": "6650",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T07:02:00",
+      "finishTime": "2026-12-07T08:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273393,
+      "trainNumber": "7420",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T07:07:00",
+      "finishTime": "2026-12-07T09:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275634,
+      "trainNumber": "6637",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T07:08:00",
+      "finishTime": "2026-12-07T09:02:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269508,
+      "trainNumber": "7159",
+      "category": "Пригородный",
+      "startStation": "Ногинск",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T07:11:00",
+      "finishTime": "2026-12-07T08:27:30",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3282735,
+      "trainNumber": "6656",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T07:12:00",
+      "finishTime": "2026-12-07T10:23:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269506,
+      "trainNumber": "6907",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T07:14:00",
+      "finishTime": "2026-12-07T09:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269430,
+      "trainNumber": "7517",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:16:00",
+      "finishTime": "2026-12-07T09:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273389,
+      "trainNumber": "6662",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T07:17:00",
+      "finishTime": "2026-12-07T09:17:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269466,
+      "trainNumber": "7073",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T07:25:00",
+      "finishTime": "2026-12-07T10:02:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269426,
+      "trainNumber": "6645",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:26:00",
+      "finishTime": "2026-12-07T09:26:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273461,
+      "trainNumber": "7422",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T07:27:00",
+      "finishTime": "2026-12-07T09:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189854,
+      "trainNumber": "6008",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T07:30:00",
+      "finishTime": "2026-12-07T08:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269486,
+      "trainNumber": "6665",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T07:31:00",
+      "finishTime": "2026-12-07T10:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189890,
+      "trainNumber": "6010",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T07:31:00",
+      "finishTime": "2026-12-07T07:58:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273459,
+      "trainNumber": "6666",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T07:32:00",
+      "finishTime": "2026-12-07T09:39:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269514,
+      "trainNumber": "7519",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:36:00",
+      "finishTime": "2026-12-07T09:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273457,
+      "trainNumber": "6668",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T07:37:00",
+      "finishTime": "2026-12-07T09:35:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273710,
+      "trainNumber": "7081",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T07:38:00",
+      "finishTime": "2026-12-07T10:14:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269432,
+      "trainNumber": "6643",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T07:39:00",
+      "finishTime": "2026-12-07T08:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273463,
+      "trainNumber": "6664",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T07:42:00",
+      "finishTime": "2026-12-07T10:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282737,
+      "trainNumber": "6652",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T07:43:00",
+      "finishTime": "2026-12-07T09:26:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273453,
+      "trainNumber": "7424",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T07:47:00",
+      "finishTime": "2026-12-07T09:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393909,
+      "trainNumber": "6677",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:47:00",
+      "finishTime": "2026-12-07T11:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269478,
+      "trainNumber": "6891",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T07:51:00",
+      "finishTime": "2026-12-07T09:42:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3306891,
+      "trainNumber": "6991",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T07:51:00",
+      "finishTime": "2026-12-07T11:32:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189872,
+      "trainNumber": "6009",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T07:55:00",
+      "finishTime": "2026-12-07T08:37:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3269504,
+      "trainNumber": "7521",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T07:56:00",
+      "finishTime": "2026-12-07T09:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273449,
+      "trainNumber": "6676",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T07:57:00",
+      "finishTime": "2026-12-07T09:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273251,
+      "trainNumber": "6994",
+      "category": "Пригородный",
+      "startStation": "Москва (Курский вокзал)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T07:57:30",
+      "finishTime": "2026-12-07T11:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269472,
+      "trainNumber": "6673",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T08:00:00",
+      "finishTime": "2026-12-07T10:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269512,
+      "trainNumber": "6011",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T08:00:00",
+      "finishTime": "2026-12-07T08:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269502,
+      "trainNumber": "6653",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T08:01:00",
+      "finishTime": "2026-12-07T09:19:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273455,
+      "trainNumber": "6670",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T08:02:00",
+      "finishTime": "2026-12-07T09:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273445,
+      "trainNumber": "7426",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T08:07:00",
+      "finishTime": "2026-12-07T10:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269494,
+      "trainNumber": "7523",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:16:00",
+      "finishTime": "2026-12-07T10:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273443,
+      "trainNumber": "6678",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T08:17:00",
+      "finishTime": "2026-12-07T11:17:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3178282,
+      "trainNumber": "7171",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T08:18:00",
+      "finishTime": "2026-12-07T09:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269482,
+      "trainNumber": "6669",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:19:00",
+      "finishTime": "2026-12-07T10:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269468,
+      "trainNumber": "6679",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T08:20:00",
+      "finishTime": "2026-12-07T10:44:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273447,
+      "trainNumber": "6674",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T08:22:00",
+      "finishTime": "2026-12-07T11:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269490,
+      "trainNumber": "6659",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Крекшино",
+      "startTime": "2026-12-07T08:24:00",
+      "finishTime": "2026-12-07T10:19:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273439,
+      "trainNumber": "7428",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T08:27:00",
+      "finishTime": "2026-12-07T10:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269488,
+      "trainNumber": "6661",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T08:31:00",
+      "finishTime": "2026-12-07T09:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273437,
+      "trainNumber": "6688",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T08:32:00",
+      "finishTime": "2026-12-07T11:43:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269455,
+      "trainNumber": "7525",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:36:00",
+      "finishTime": "2026-12-07T10:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273435,
+      "trainNumber": "6690",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "startTime": "2026-12-07T08:42:00",
+      "finishTime": "2026-12-07T11:08:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273441,
+      "trainNumber": "6684",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T08:42:00",
+      "finishTime": "2026-12-07T10:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269484,
+      "trainNumber": "6667",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:44:00",
+      "finishTime": "2026-12-07T10:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273433,
+      "trainNumber": "7430",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T08:47:00",
+      "finishTime": "2026-12-07T10:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273431,
+      "trainNumber": "6692",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T08:52:00",
+      "finishTime": "2026-12-07T10:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269480,
+      "trainNumber": "7527",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:56:00",
+      "finishTime": "2026-12-07T10:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269474,
+      "trainNumber": "6671",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T08:56:00",
+      "finishTime": "2026-12-07T11:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3189960,
+      "trainNumber": "6013",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T09:00:00",
+      "finishTime": "2026-12-07T09:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273427,
+      "trainNumber": "7432",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:07:00",
+      "finishTime": "2026-12-07T11:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273425,
+      "trainNumber": "6698",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T09:12:00",
+      "finishTime": "2026-12-07T12:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269470,
+      "trainNumber": "7529",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:16:00",
+      "finishTime": "2026-12-07T11:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269457,
+      "trainNumber": "6031",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T09:16:00",
+      "finishTime": "2026-12-07T10:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273429,
+      "trainNumber": "6694",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:17:00",
+      "finishTime": "2026-12-07T10:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269601,
+      "trainNumber": "6693",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:21:00",
+      "finishTime": "2026-12-07T12:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269605,
+      "trainNumber": "6689",
+      "category": "Пригородный",
+      "startStation": "Павловский Посад",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:25:00",
+      "finishTime": "2026-12-07T12:21:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273421,
+      "trainNumber": "7434",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:27:00",
+      "finishTime": "2026-12-07T11:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275624,
+      "trainNumber": "7173",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T09:28:00",
+      "finishTime": "2026-12-07T10:48:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3268462,
+      "trainNumber": "6685",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:28:00",
+      "finishTime": "2026-12-07T10:35:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269593,
+      "trainNumber": "6695",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:29:00",
+      "finishTime": "2026-12-07T12:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273419,
+      "trainNumber": "6706",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:32:00",
+      "finishTime": "2026-12-07T11:30:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3269462,
+      "trainNumber": "7531",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:36:00",
+      "finishTime": "2026-12-07T11:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270476,
+      "trainNumber": "6681",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T09:40:00",
+      "finishTime": "2026-12-07T10:59:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268464,
+      "trainNumber": "6709",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:41:00",
+      "finishTime": "2026-12-07T11:39:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273423,
+      "trainNumber": "6704",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T09:42:00",
+      "finishTime": "2026-12-07T13:07:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269597,
+      "trainNumber": "6691",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:45:00",
+      "finishTime": "2026-12-07T12:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273417,
+      "trainNumber": "7436",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T09:47:00",
+      "finishTime": "2026-12-07T11:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275621,
+      "trainNumber": "6012",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T09:49:00",
+      "finishTime": "2026-12-07T10:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269613,
+      "trainNumber": "7533",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T09:56:00",
+      "finishTime": "2026-12-07T11:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269611,
+      "trainNumber": "6687",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T10:00:00",
+      "finishTime": "2026-12-07T12:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3297183,
+      "trainNumber": "6015",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T10:03:00",
+      "finishTime": "2026-12-07T10:39:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269609,
+      "trainNumber": "6685",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T10:06:00",
+      "finishTime": "2026-12-07T11:24:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273411,
+      "trainNumber": "7438",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T10:07:00",
+      "finishTime": "2026-12-07T12:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269607,
+      "trainNumber": "7535",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T10:16:00",
+      "finishTime": "2026-12-07T12:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273654,
+      "trainNumber": "7440",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T10:27:00",
+      "finishTime": "2026-12-07T12:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269599,
+      "trainNumber": "7537",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T10:36:00",
+      "finishTime": "2026-12-07T12:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273407,
+      "trainNumber": "6714",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T10:37:00",
+      "finishTime": "2026-12-07T12:15:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273652,
+      "trainNumber": "6904",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T10:37:00",
+      "finishTime": "2026-12-07T12:35:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275615,
+      "trainNumber": "6034",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T10:45:00",
+      "finishTime": "2026-12-07T11:48:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273650,
+      "trainNumber": "7442",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T10:47:00",
+      "finishTime": "2026-12-07T12:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270149,
+      "trainNumber": "6699",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T10:54:00",
+      "finishTime": "2026-12-07T13:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269595,
+      "trainNumber": "7539",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T10:56:00",
+      "finishTime": "2026-12-07T12:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273646,
+      "trainNumber": "7444",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T11:07:00",
+      "finishTime": "2026-12-07T13:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269591,
+      "trainNumber": "6697",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T11:09:00",
+      "finishTime": "2026-12-07T13:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3269589,
+      "trainNumber": "7541",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T11:16:00",
+      "finishTime": "2026-12-07T13:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273648,
+      "trainNumber": "6892",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T11:17:00",
+      "finishTime": "2026-12-07T12:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282733,
+      "trainNumber": "6722",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T11:17:00",
+      "finishTime": "2026-12-07T14:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273642,
+      "trainNumber": "6724",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T11:22:00",
+      "finishTime": "2026-12-07T14:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273640,
+      "trainNumber": "7446",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T11:27:00",
+      "finishTime": "2026-12-07T13:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270147,
+      "trainNumber": "7543",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T11:36:00",
+      "finishTime": "2026-12-07T13:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273634,
+      "trainNumber": "6728",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T11:37:00",
+      "finishTime": "2026-12-07T14:47:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273632,
+      "trainNumber": "6730",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T11:42:00",
+      "finishTime": "2026-12-07T13:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273628,
+      "trainNumber": "7448",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T11:47:00",
+      "finishTime": "2026-12-07T13:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270145,
+      "trainNumber": "6893",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T11:51:00",
+      "finishTime": "2026-12-07T13:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273636,
+      "trainNumber": "6726",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T11:52:00",
+      "finishTime": "2026-12-07T14:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273626,
+      "trainNumber": "6732",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T11:52:00",
+      "finishTime": "2026-12-07T14:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270143,
+      "trainNumber": "7545",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T11:56:00",
+      "finishTime": "2026-12-07T13:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273622,
+      "trainNumber": "7450",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T12:07:00",
+      "finishTime": "2026-12-07T14:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270139,
+      "trainNumber": "6703",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:08:00",
+      "finishTime": "2026-12-07T14:08:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270137,
+      "trainNumber": "7547",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:16:00",
+      "finishTime": "2026-12-07T14:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273624,
+      "trainNumber": "6736",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T12:17:00",
+      "finishTime": "2026-12-07T14:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273682,
+      "trainNumber": "6738",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T12:22:00",
+      "finishTime": "2026-12-07T14:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270133,
+      "trainNumber": "6707",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:26:00",
+      "finishTime": "2026-12-07T14:26:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270092,
+      "trainNumber": "6735",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:26:00",
+      "finishTime": "2026-12-07T16:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273680,
+      "trainNumber": "7452",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T12:27:00",
+      "finishTime": "2026-12-07T14:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270129,
+      "trainNumber": "7549",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:36:00",
+      "finishTime": "2026-12-07T14:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270115,
+      "trainNumber": "7175",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T12:39:00",
+      "finishTime": "2026-12-07T14:02:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270104,
+      "trainNumber": "6725",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T12:45:00",
+      "finishTime": "2026-12-07T15:25:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270127,
+      "trainNumber": "6711",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T12:46:00",
+      "finishTime": "2026-12-07T14:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282729,
+      "trainNumber": "6723",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:46:00",
+      "finishTime": "2026-12-07T15:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273676,
+      "trainNumber": "7454",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T12:47:00",
+      "finishTime": "2026-12-07T14:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273678,
+      "trainNumber": "6740",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T12:52:00",
+      "finishTime": "2026-12-07T15:32:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270098,
+      "trainNumber": "6729",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:53:00",
+      "finishTime": "2026-12-07T16:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270123,
+      "trainNumber": "7551",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T12:56:00",
+      "finishTime": "2026-12-07T14:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273674,
+      "trainNumber": "6744",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T12:57:00",
+      "finishTime": "2026-12-07T16:12:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270088,
+      "trainNumber": "6715",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:01:00",
+      "finishTime": "2026-12-07T15:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273672,
+      "trainNumber": "7456",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T13:07:00",
+      "finishTime": "2026-12-07T15:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270111,
+      "trainNumber": "6721",
+      "category": "Пригородный",
+      "startStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:09:00",
+      "finishTime": "2026-12-07T15:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270117,
+      "trainNumber": "7553",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:16:00",
+      "finishTime": "2026-12-07T15:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273668,
+      "trainNumber": "6748",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T13:22:00",
+      "finishTime": "2026-12-07T16:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270113,
+      "trainNumber": "6719",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:25:00",
+      "finishTime": "2026-12-07T15:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273666,
+      "trainNumber": "7458",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T13:27:00",
+      "finishTime": "2026-12-07T15:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270857,
+      "trainNumber": "6993",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:30:00",
+      "finishTime": "2026-12-07T18:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270109,
+      "trainNumber": "7555",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:36:00",
+      "finishTime": "2026-12-07T15:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3297192,
+      "trainNumber": "6069",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T13:41:00",
+      "finishTime": "2026-12-07T14:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273662,
+      "trainNumber": "6752",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T13:42:00",
+      "finishTime": "2026-12-07T16:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273660,
+      "trainNumber": "7460",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T13:47:00",
+      "finishTime": "2026-12-07T15:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270814,
+      "trainNumber": "6737",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T13:47:00",
+      "finishTime": "2026-12-07T15:58:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273658,
+      "trainNumber": "6754",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T13:52:00",
+      "finishTime": "2026-12-07T15:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273002,
+      "trainNumber": "6741",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:54:00",
+      "finishTime": "2026-12-07T17:06:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270861,
+      "trainNumber": "6751",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T13:54:00",
+      "finishTime": "2026-12-07T17:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270100,
+      "trainNumber": "7557",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T13:56:00",
+      "finishTime": "2026-12-07T15:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273664,
+      "trainNumber": "6742",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T13:57:00",
+      "finishTime": "2026-12-07T16:32:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270807,
+      "trainNumber": "6743",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T13:59:00",
+      "finishTime": "2026-12-07T16:40:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270096,
+      "trainNumber": "6727",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T13:59:00",
+      "finishTime": "2026-12-07T15:24:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273670,
+      "trainNumber": "6750",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T14:03:00",
+      "finishTime": "2026-12-07T15:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273940,
+      "trainNumber": "7462",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T14:07:00",
+      "finishTime": "2026-12-07T16:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270090,
+      "trainNumber": "7559",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T14:16:00",
+      "finishTime": "2026-12-07T16:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275601,
+      "trainNumber": "6995",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T14:18:00",
+      "finishTime": "2026-12-07T17:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275599,
+      "trainNumber": "6022",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T14:19:00",
+      "finishTime": "2026-12-07T14:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270829,
+      "trainNumber": "6071",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T14:21:00",
+      "finishTime": "2026-12-07T15:02:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273936,
+      "trainNumber": "7464",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T14:27:00",
+      "finishTime": "2026-12-07T16:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270824,
+      "trainNumber": "6731",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T14:29:00",
+      "finishTime": "2026-12-07T16:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270822,
+      "trainNumber": "7561",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T14:36:00",
+      "finishTime": "2026-12-07T16:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273938,
+      "trainNumber": "6758",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T14:37:00",
+      "finishTime": "2026-12-07T17:23:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273932,
+      "trainNumber": "6762",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T14:37:00",
+      "finishTime": "2026-12-07T16:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270820,
+      "trainNumber": "6733",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T14:40:00",
+      "finishTime": "2026-12-07T16:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273926,
+      "trainNumber": "7466",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T14:47:00",
+      "finishTime": "2026-12-07T16:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282725,
+      "trainNumber": "6746",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T14:48:30",
+      "finishTime": "2026-12-07T16:42:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393913,
+      "trainNumber": "6019",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T14:50:00",
+      "finishTime": "2026-12-07T15:44:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273934,
+      "trainNumber": "6760",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T14:52:00",
+      "finishTime": "2026-12-07T17:53:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3178309,
+      "trainNumber": "7179",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T14:52:00",
+      "finishTime": "2026-12-07T16:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273924,
+      "trainNumber": "6764",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T14:53:00",
+      "finishTime": "2026-12-07T16:52:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270849,
+      "trainNumber": "6759",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T14:54:00",
+      "finishTime": "2026-12-07T18:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270812,
+      "trainNumber": "7563",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T14:56:00",
+      "finishTime": "2026-12-07T16:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273922,
+      "trainNumber": "7468",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T15:07:00",
+      "finishTime": "2026-12-07T17:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270803,
+      "trainNumber": "6905",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T15:11:00",
+      "finishTime": "2026-12-07T16:18:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270841,
+      "trainNumber": "6765",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:13:00",
+      "finishTime": "2026-12-07T18:28:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3182475,
+      "trainNumber": "6755",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T15:14:00",
+      "finishTime": "2026-12-07T16:20:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270801,
+      "trainNumber": "7565",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:16:00",
+      "finishTime": "2026-12-07T17:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273918,
+      "trainNumber": "6768",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T15:17:00",
+      "finishTime": "2026-12-07T18:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271323,
+      "trainNumber": "6783",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T15:18:00",
+      "finishTime": "2026-12-07T18:29:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270799,
+      "trainNumber": "6745",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:22:00",
+      "finishTime": "2026-12-07T17:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273914,
+      "trainNumber": "7470",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T15:27:00",
+      "finishTime": "2026-12-07T17:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268468,
+      "trainNumber": "6756",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T15:28:30",
+      "finishTime": "2026-12-07T17:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270865,
+      "trainNumber": "6749",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T15:31:00",
+      "finishTime": "2026-12-07T17:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273912,
+      "trainNumber": "6772",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T15:32:00",
+      "finishTime": "2026-12-07T18:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270863,
+      "trainNumber": "7567",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:36:00",
+      "finishTime": "2026-12-07T17:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273910,
+      "trainNumber": "6774",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T15:37:00",
+      "finishTime": "2026-12-07T17:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273916,
+      "trainNumber": "6770",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T15:42:00",
+      "finishTime": "2026-12-07T18:28:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3270833,
+      "trainNumber": "6769",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:44:00",
+      "finishTime": "2026-12-07T18:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273970,
+      "trainNumber": "7472",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T15:47:00",
+      "finishTime": "2026-12-07T17:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273920,
+      "trainNumber": "6766",
+      "category": "Пригородный",
+      "startStation": "Очаково 1",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T15:52:00",
+      "finishTime": "2026-12-07T18:40:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270851,
+      "trainNumber": "7569",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T15:56:00",
+      "finishTime": "2026-12-07T17:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273966,
+      "trainNumber": "6780",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T15:57:00",
+      "finishTime": "2026-12-07T17:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3276416,
+      "trainNumber": "7114",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T15:58:00",
+      "finishTime": "2026-12-07T16:27:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273964,
+      "trainNumber": "6782",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T16:02:00",
+      "finishTime": "2026-12-07T18:09:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271309,
+      "trainNumber": "7075",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T16:03:00",
+      "finishTime": "2026-12-07T18:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273960,
+      "trainNumber": "7474",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T16:07:00",
+      "finishTime": "2026-12-07T18:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270847,
+      "trainNumber": "6757",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T16:09:00",
+      "finishTime": "2026-12-07T17:50:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3275586,
+      "trainNumber": "6024",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T16:11:00",
+      "finishTime": "2026-12-07T16:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273968,
+      "trainNumber": "6778",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "startTime": "2026-12-07T16:12:00",
+      "finishTime": "2026-12-07T18:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270845,
+      "trainNumber": "7571",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:16:00",
+      "finishTime": "2026-12-07T18:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273956,
+      "trainNumber": "6786",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T16:17:00",
+      "finishTime": "2026-12-07T19:27:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270843,
+      "trainNumber": "6761",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:21:00",
+      "finishTime": "2026-12-07T18:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273954,
+      "trainNumber": "7476",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T16:27:00",
+      "finishTime": "2026-12-07T18:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273958,
+      "trainNumber": "6784",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T16:32:00",
+      "finishTime": "2026-12-07T19:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273952,
+      "trainNumber": "6788",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T16:32:00",
+      "finishTime": "2026-12-07T19:32:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273972,
+      "trainNumber": "6776",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T16:33:00",
+      "finishTime": "2026-12-07T19:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3190442,
+      "trainNumber": "6023",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T16:35:00",
+      "finishTime": "2026-12-07T17:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270839,
+      "trainNumber": "7573",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:36:00",
+      "finishTime": "2026-12-07T18:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393895,
+      "trainNumber": "6785",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:38:00",
+      "finishTime": "2026-12-07T19:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393897,
+      "trainNumber": "6791",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:40:00",
+      "finishTime": "2026-12-07T19:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270835,
+      "trainNumber": "6781",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T16:41:00",
+      "finishTime": "2026-12-07T18:20:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273946,
+      "trainNumber": "7478",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T16:47:00",
+      "finishTime": "2026-12-07T18:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273944,
+      "trainNumber": "6794",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T16:52:00",
+      "finishTime": "2026-12-07T18:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271329,
+      "trainNumber": "7575",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:56:00",
+      "finishTime": "2026-12-07T18:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271349,
+      "trainNumber": "6799",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T16:56:00",
+      "finishTime": "2026-12-07T20:31:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271327,
+      "trainNumber": "6771",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:01:00",
+      "finishTime": "2026-12-07T19:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393899,
+      "trainNumber": "6775",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:01:00",
+      "finishTime": "2026-12-07T19:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273948,
+      "trainNumber": "6792",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T17:02:00",
+      "finishTime": "2026-12-07T18:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271325,
+      "trainNumber": "6773",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T17:05:00",
+      "finishTime": "2026-12-07T18:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3270831,
+      "trainNumber": "7117",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T17:06:00",
+      "finishTime": "2026-12-07T17:32:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273998,
+      "trainNumber": "7480",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T17:07:00",
+      "finishTime": "2026-12-07T19:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271353,
+      "trainNumber": "6795",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T17:07:00",
+      "finishTime": "2026-12-07T20:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271321,
+      "trainNumber": "7577",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:16:00",
+      "finishTime": "2026-12-07T19:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273950,
+      "trainNumber": "6790",
+      "category": "Пригородный",
+      "startStation": "Очаково 1",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T17:17:00",
+      "finishTime": "2026-12-07T18:35:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3393933,
+      "trainNumber": "6804",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T17:17:00",
+      "finishTime": "2026-12-07T20:53:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271313,
+      "trainNumber": "6777",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T17:18:00",
+      "finishTime": "2026-12-07T18:38:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271317,
+      "trainNumber": "6779",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:21:00",
+      "finishTime": "2026-12-07T19:21:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3273990,
+      "trainNumber": "7482",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T17:27:00",
+      "finishTime": "2026-12-07T19:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393931,
+      "trainNumber": "6802",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T17:32:00",
+      "finishTime": "2026-12-07T20:29:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273988,
+      "trainNumber": "6808",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T17:32:00",
+      "finishTime": "2026-12-07T20:39:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3190673,
+      "trainNumber": "6028",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T17:34:00",
+      "finishTime": "2026-12-07T18:07:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271311,
+      "trainNumber": "7579",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:36:00",
+      "finishTime": "2026-12-07T19:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273986,
+      "trainNumber": "6812",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T17:37:00",
+      "finishTime": "2026-12-07T19:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271319,
+      "trainNumber": "6025",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T17:37:00",
+      "finishTime": "2026-12-07T18:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273704,
+      "trainNumber": "7063",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T17:38:00",
+      "finishTime": "2026-12-07T18:59:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3271357,
+      "trainNumber": "6793",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:38:00",
+      "finishTime": "2026-12-07T20:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271337,
+      "trainNumber": "6807",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T17:38:00",
+      "finishTime": "2026-12-07T20:40:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393935,
+      "trainNumber": "6806",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T17:42:00",
+      "finishTime": "2026-12-07T20:28:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271343,
+      "trainNumber": "6803",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:43:00",
+      "finishTime": "2026-12-07T20:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273982,
+      "trainNumber": "7484",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T17:47:00",
+      "finishTime": "2026-12-07T19:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3405193,
+      "trainNumber": "6798",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T17:53:00",
+      "finishTime": "2026-12-07T19:38:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3271303,
+      "trainNumber": "7581",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T17:56:00",
+      "finishTime": "2026-12-07T19:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3395269,
+      "trainNumber": "6813",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:00:00",
+      "finishTime": "2026-12-07T21:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273984,
+      "trainNumber": "6814",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T18:02:00",
+      "finishTime": "2026-12-07T19:40:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271359,
+      "trainNumber": "6789",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T18:02:00",
+      "finishTime": "2026-12-07T19:13:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273976,
+      "trainNumber": "7486",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T18:07:00",
+      "finishTime": "2026-12-07T20:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273702,
+      "trainNumber": "7087",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T18:13:00",
+      "finishTime": "2026-12-07T20:53:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272207,
+      "trainNumber": "6823",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T18:15:00",
+      "finishTime": "2026-12-07T21:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271355,
+      "trainNumber": "7583",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:16:00",
+      "finishTime": "2026-12-07T20:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273978,
+      "trainNumber": "6818",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T18:17:00",
+      "finishTime": "2026-12-07T21:01:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3190691,
+      "trainNumber": "6030",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T18:21:00",
+      "finishTime": "2026-12-07T18:51:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271351,
+      "trainNumber": "6797",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:23:00",
+      "finishTime": "2026-12-07T20:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275033,
+      "trainNumber": "7488",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T18:27:00",
+      "finishTime": "2026-12-07T20:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272209,
+      "trainNumber": "6815",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:28:00",
+      "finishTime": "2026-12-07T21:43:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271345,
+      "trainNumber": "6801",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T18:31:00",
+      "finishTime": "2026-12-07T20:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3405191,
+      "trainNumber": "6626",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T18:32:00",
+      "finishTime": "2026-12-07T22:08:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3275031,
+      "trainNumber": "6826",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T18:32:00",
+      "finishTime": "2026-12-07T20:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271347,
+      "trainNumber": "7585",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:36:00",
+      "finishTime": "2026-12-07T20:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272240,
+      "trainNumber": "6995",
+      "category": "Пригородный",
+      "startStation": "Владимир",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T18:44:00",
+      "finishTime": "2026-12-07T22:02:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3454059,
+      "trainNumber": "6821",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T18:51:00",
+      "finishTime": "2026-12-07T20:29:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275023,
+      "trainNumber": "6830",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T18:52:00",
+      "finishTime": "2026-12-07T22:28:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393943,
+      "trainNumber": "6851",
+      "category": "Пригородный",
+      "startStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T18:54:00",
+      "finishTime": "2026-12-07T19:52:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271339,
+      "trainNumber": "7587",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T18:56:00",
+      "finishTime": "2026-12-07T20:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275021,
+      "trainNumber": "6832",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T18:57:00",
+      "finishTime": "2026-12-07T22:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272201,
+      "trainNumber": "6819",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T18:57:00",
+      "finishTime": "2026-12-07T21:50:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275038,
+      "trainNumber": "6850",
+      "category": "Пригородный",
+      "startStation": "Очаково 1",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T18:57:00",
+      "finishTime": "2026-12-07T20:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3271335,
+      "trainNumber": "6809",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:06:00",
+      "finishTime": "2026-12-07T21:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275014,
+      "trainNumber": "7492",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T19:07:00",
+      "finishTime": "2026-12-07T21:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3178151,
+      "trainNumber": "7161",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T19:08:00",
+      "finishTime": "2026-12-07T20:36:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3297187,
+      "trainNumber": "6833",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T19:09:00",
+      "finishTime": "2026-12-07T21:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275012,
+      "trainNumber": "6836",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T19:12:00",
+      "finishTime": "2026-12-07T21:44:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275036,
+      "trainNumber": "6860",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T19:13:00",
+      "finishTime": "2026-12-07T20:29:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272221,
+      "trainNumber": "7589",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:16:00",
+      "finishTime": "2026-12-07T21:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275010,
+      "trainNumber": "6838",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T19:17:00",
+      "finishTime": "2026-12-07T21:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3273700,
+      "trainNumber": "7077",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T19:18:00",
+      "finishTime": "2026-12-07T21:08:00",
+      "motionMode": "Кроме пт. и выходных"
+    },
+    {
+      "scheduleId": 3272219,
+      "trainNumber": "6811",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T19:20:00",
+      "finishTime": "2026-12-07T21:00:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275016,
+      "trainNumber": "6834",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T19:22:00",
+      "finishTime": "2026-12-07T22:15:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3275006,
+      "trainNumber": "7494",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T19:27:00",
+      "finishTime": "2026-12-07T21:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272254,
+      "trainNumber": "6831",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "startTime": "2026-12-07T19:32:00",
+      "finishTime": "2026-12-07T21:58:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275027,
+      "trainNumber": "6828",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T19:33:00",
+      "finishTime": "2026-12-07T21:44:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272213,
+      "trainNumber": "7591",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:36:00",
+      "finishTime": "2026-12-07T21:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393921,
+      "trainNumber": "6027",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T19:38:00",
+      "finishTime": "2026-12-07T20:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275698,
+      "trainNumber": "6822",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T19:41:00",
+      "finishTime": "2026-12-07T20:42:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275069,
+      "trainNumber": "6596",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T19:42:00",
+      "finishTime": "2026-12-07T21:40:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393947,
+      "trainNumber": "7121",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T19:43:00",
+      "finishTime": "2026-12-07T20:12:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272250,
+      "trainNumber": "6835",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T19:45:00",
+      "finishTime": "2026-12-07T22:19:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275067,
+      "trainNumber": "7496",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T19:47:00",
+      "finishTime": "2026-12-07T21:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393941,
+      "trainNumber": "6827",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:50:00",
+      "finishTime": "2026-12-07T22:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272248,
+      "trainNumber": "6837",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:50:00",
+      "finishTime": "2026-12-07T23:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275071,
+      "trainNumber": "6840",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Купавна",
+      "startTime": "2026-12-07T19:52:00",
+      "finishTime": "2026-12-07T21:39:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275691,
+      "trainNumber": "7123",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T19:53:00",
+      "finishTime": "2026-12-07T20:23:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272205,
+      "trainNumber": "7593",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T19:56:00",
+      "finishTime": "2026-12-07T21:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272211,
+      "trainNumber": "6029",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T19:57:00",
+      "finishTime": "2026-12-07T20:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275063,
+      "trainNumber": "6844",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T20:02:00",
+      "finishTime": "2026-12-07T23:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275061,
+      "trainNumber": "7498",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T20:07:00",
+      "finishTime": "2026-12-07T22:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275065,
+      "trainNumber": "6842",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T20:12:00",
+      "finishTime": "2026-12-07T23:23:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393939,
+      "trainNumber": "6825",
+      "category": "Пригородный",
+      "startStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T20:13:00",
+      "finishTime": "2026-12-07T22:46:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272199,
+      "trainNumber": "7595",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T20:16:00",
+      "finishTime": "2026-12-07T22:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275057,
+      "trainNumber": "6848",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Храпуново (пос. Имени Воровского, мкр. Храпуново)",
+      "startTime": "2026-12-07T20:17:00",
+      "finishTime": "2026-12-07T22:43:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275055,
+      "trainNumber": "7500",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T20:27:00",
+      "finishTime": "2026-12-07T22:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272195,
+      "trainNumber": "6829",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T20:30:00",
+      "finishTime": "2026-12-07T22:10:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275059,
+      "trainNumber": "6846",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T20:32:00",
+      "finishTime": "2026-12-07T23:22:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272244,
+      "trainNumber": "7187",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T20:32:00",
+      "finishTime": "2026-12-07T21:52:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3272193,
+      "trainNumber": "7597",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T20:36:00",
+      "finishTime": "2026-12-07T22:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272748,
+      "trainNumber": "6849",
+      "category": "Пригородный",
+      "startStation": "Петушки",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T20:45:00",
+      "finishTime": "2026-12-07T23:07:30",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275046,
+      "trainNumber": "7502",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T20:47:00",
+      "finishTime": "2026-12-07T22:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3454061,
+      "trainNumber": "6897",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T20:51:00",
+      "finishTime": "2026-12-07T22:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393907,
+      "trainNumber": "6862",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "startTime": "2026-12-07T20:52:00",
+      "finishTime": "2026-12-07T23:57:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275053,
+      "trainNumber": "6864",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T20:52:00",
+      "finishTime": "2026-12-07T22:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272758,
+      "trainNumber": "6843",
+      "category": "Пригородный",
+      "startStation": "Захарово (г. Ногинск, ул. Климова, д. 60)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T20:55:00",
+      "finishTime": "2026-12-08T00:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272233,
+      "trainNumber": "6037",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T20:55:00",
+      "finishTime": "2026-12-07T22:26:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275042,
+      "trainNumber": "6856",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Петушки",
+      "startTime": "2026-12-07T20:57:00",
+      "finishTime": "2026-12-08T00:23:00",
+      "motionMode": "По рабочим дням"
+    },
+    {
+      "scheduleId": 3275101,
+      "trainNumber": "7504",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T21:07:00",
+      "finishTime": "2026-12-07T23:05:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275099,
+      "trainNumber": "6868",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T21:12:00",
+      "finishTime": "2026-12-07T23:11:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393903,
+      "trainNumber": "7193",
+      "category": "Пригородный",
+      "startStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "finishStation": "Владимир",
+      "startTime": "2026-12-07T21:13:00",
+      "finishTime": "2026-12-07T23:55:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275684,
+      "trainNumber": "6032",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "startTime": "2026-12-07T21:15:00",
+      "finishTime": "2026-12-07T21:42:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272242,
+      "trainNumber": "7403",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T21:16:00",
+      "finishTime": "2026-12-07T23:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3393901,
+      "trainNumber": "6872",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T21:17:00",
+      "finishTime": "2026-12-07T23:38:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275040,
+      "trainNumber": "6866",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Электрогорск",
+      "startTime": "2026-12-07T21:22:00",
+      "finishTime": "2026-12-08T00:09:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275683,
+      "trainNumber": "6082",
+      "category": "Пригородный",
+      "startStation": "Нижегородская",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T21:25:00",
+      "finishTime": "2026-12-07T23:06:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275095,
+      "trainNumber": "7506",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T21:27:00",
+      "finishTime": "2026-12-07T23:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272235,
+      "trainNumber": "7405",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T21:36:00",
+      "finishTime": "2026-12-07T23:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272229,
+      "trainNumber": "6871",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T21:36:00",
+      "finishTime": "2026-12-07T23:04:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272754,
+      "trainNumber": "6841",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T21:37:00",
+      "finishTime": "2026-12-07T23:29:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272231,
+      "trainNumber": "6839",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T21:40:00",
+      "finishTime": "2026-12-07T23:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275089,
+      "trainNumber": "7508",
+      "category": "Пригородный",
+      "startStation": "Апрелевка",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T21:47:00",
+      "finishTime": "2026-12-07T23:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272226,
+      "trainNumber": "6595",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T21:51:00",
+      "finishTime": "2026-12-07T23:30:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272223,
+      "trainNumber": "7407",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Солнечная",
+      "startTime": "2026-12-07T21:56:00",
+      "finishTime": "2026-12-07T23:21:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275091,
+      "trainNumber": "6894",
+      "category": "Пригородный",
+      "startStation": "Лесной Городок",
+      "finishStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "startTime": "2026-12-07T22:02:00",
+      "finishTime": "2026-12-07T23:40:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272736,
+      "trainNumber": "6853",
+      "category": "Пригородный",
+      "startStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T22:05:00",
+      "finishTime": "2026-12-07T23:49:30",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272752,
+      "trainNumber": "7409",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T22:16:00",
+      "finishTime": "2026-12-08T00:16:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3275093,
+      "trainNumber": "6870",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Крутое (г. Орехово-Зуево, мкр. Крутое)",
+      "startTime": "2026-12-07T22:23:00",
+      "finishTime": "2026-12-08T00:45:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3282727,
+      "trainNumber": "6845",
+      "category": "Пригородный",
+      "startStation": "Фрязево",
+      "finishStation": "Площадь Трех Вокзалов (Каланчёвская)",
+      "startTime": "2026-12-07T22:25:00",
+      "finishTime": "2026-12-07T23:42:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272750,
+      "trainNumber": "6059",
+      "category": "Пригородный",
+      "startStation": "Электрогорск",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T22:33:00",
+      "finishTime": "2026-12-07T23:12:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272744,
+      "trainNumber": "7411",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T22:36:00",
+      "finishTime": "2026-12-08T00:36:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272746,
+      "trainNumber": "6035",
+      "category": "Пригородный",
+      "startStation": "Купавна",
+      "finishStation": "Нижегородская",
+      "startTime": "2026-12-07T22:39:00",
+      "finishTime": "2026-12-07T23:20:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272742,
+      "trainNumber": "6847",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Очаково 1",
+      "startTime": "2026-12-07T22:42:00",
+      "finishTime": "2026-12-07T23:59:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3276405,
+      "trainNumber": "6877",
+      "category": "Пригородный",
+      "startStation": "Поклонная (г. Москва, Поклонная Гора)",
+      "finishStation": "Фрязево",
+      "startTime": "2026-12-07T22:43:00",
+      "finishTime": "2026-12-08T00:25:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3272740,
+      "trainNumber": "7413",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Апрелевка",
+      "startTime": "2026-12-07T22:56:00",
+      "finishTime": "2026-12-08T00:56:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268583,
+      "trainNumber": "7415",
+      "category": "Пригородный",
+      "startStation": "Железнодорожная (г. Балашиха, мкр. Железнодорожный)",
+      "finishStation": "Солнечная",
+      "startTime": "2026-12-07T23:16:00",
+      "finishTime": "2026-12-08T00:41:00",
+      "motionMode": "Ежедневно"
+    },
+    {
+      "scheduleId": 3268575,
+      "trainNumber": "6861",
+      "category": "Пригородный",
+      "startStation": "Балашиха (г. Балашиха, мкр. 15, 13, Балашиха 1)",
+      "finishStation": "Лесной Городок",
+      "startTime": "2026-12-07T23:41:00",
+      "finishTime": "2026-12-08T01:22:00",
+      "motionMode": "Ежедневно"
+    }
+  ]
+}

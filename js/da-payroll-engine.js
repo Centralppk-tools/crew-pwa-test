@@ -462,7 +462,7 @@
                 });
 
                 if (accr.components?.normDelta) normReduction += accr.components.normDelta;
-                if (kind === 'work' && workH > 0) shiftCount += 1;
+                if (kind === 'work' && workH > 0 && !h.isLinkedMorning?.(enriched, day.dateKey)) shiftCount += 1;
                 if (kind === 'work') {
                     workHours += workH;
                     nightHours += nightH;

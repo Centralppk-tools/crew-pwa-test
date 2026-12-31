@@ -10,7 +10,6 @@
     const BANNER_HIDE_KEY = 'da_sub_banner_hide_until';
     const BANNER_HIDE_MS = 12 * 60 * 60 * 1000;
     const PLAN_AMOUNTS = { trial_bind: 1, month: 150, quarter: 300 };
-    const REF_REWARDS_MAX = 3;
     const ACTIVATE_LEAD =
         'Для запуска пробного периода привяжите карту за 1 ₽. '
         + 'По окончании пробного периода подписка продлится автоматически — 300 ₽ раз в 3 месяца; '
@@ -104,7 +103,7 @@
             modalStatusText = 'Загрузка статуса подписки…';
             profileBadgeText = 'Загрузка…';
         } else if (kind === 'bind') {
-            modalStatusText = 'Привяжите карту за 1 ₽ — старт пробного периода 14 дн.';
+            modalStatusText = `Привяжите карту за 1 ₽ — старт пробного периода ${user?.subscription_ui?.daysLeft || 14} дн.`;
             profileBadgeText = 'Пробный период';
         } else if (kind === 'trial') {
             modalStatusText = `Пробный период · осталось ${trialDays} дн.`;
@@ -161,15 +160,12 @@
         if (ui?.kind === 'paid') return 'paid';
         if (ui?.kind === 'grace') return 'grace';
         if (ui?.kind === 'expired') return 'expired';
-        if (!user?.trial_card_bound_at && !user?.subscription_ends_at) return 'bind';
-        if (user?.subscription_status === 'lifetime') return 'paid';
-        const end = user?.subscription_ends_at || user?.subscription_expires_at;
-        if (end && new Date(end).getTime() > Date.now()) return 'paid';
-        const trial = user?.trial_ends_at;
-        if (trial) {
-            return new Date(trial).getTime() > Date.now() ? 'trial' : 'expired';
-        }
         if (!user || !global.DaAuthSession?.getJwt?.()) return 'unknown';
+        const end = user.subscription_ends_at || user.subscription_expires_at;
+        if (user.subscription_status === 'lifetime' || (end && new Date(end).getTime() > Date.now())) return 'paid';
+        if (trialDaysLeft(user) > 0) return 'trial';
+        if (user.trial_started_at || user.trial_ends_at || user.trial_card_bound_at) return 'expired';
+        if (!end) return 'bind';
         if (meFetchState === 'loading' || meFetchState === 'idle') return 'loading';
         if (meFetchState === 'error') return 'loading';
         return 'unknown';
@@ -303,6 +299,28 @@
         return apiFetch('/api/v1/payments/create', opts);
     }
 
+    async function showMkedTrialWelcome(user) {
+        if (!user?.mked_trial_welcome_pending) return;
+        const jwt = global.DaAuthSession?.getJwt?.();
+        if (!jwt) return;
+        const title = document.getElementById('mkedTrialWelcomeTitle');
+        const text = document.getElementById('mkedTrialWelcomeText');
+        const button = document.getElementById('mkedTrialWelcomeOk');
+        if (!title || !text || !button) return;
+        try {
+            const result = await apiFetch('/api/v1/me/mked-trial-welcome', { method: 'POST' });
+            if (result.show && global.DaAuthSession?.getJwt?.() === jwt) {
+                title.textContent = result.ambassador ? 'Амбассадор МКЭД 🏆' : 'Добро пожаловать в DigiPom!';
+                text.textContent = result.ambassador
+                    ? 'Спасибо, что рассказал ребятам о DigiPom и помог привлечь столько новых пользователей! В благодарность дарю тебе ещё 60 дней бесплатного доступа в дополнение к общему акционному месяцу. Итого 90 дней бесплатно!'
+                    : `В честь подключения ${user.depot_id === 'mned' ? 'МНЭД' : 'МКЭД'} бесплатный период составляет 30 дней.`;
+                button.textContent = result.ambassador ? 'Забрать бонус' : 'Отлично!';
+                openModal('mkedTrialWelcome');
+                button.focus();
+            }
+        } catch (_) { /* Retry on the next profile refresh. */ }
+    }
+
     async function refreshMe(options) {
         const force = options && options.force === true;
         if (!global.DaAuthSession?.getJwt?.()) {
@@ -333,6 +351,7 @@
                 meLastFetchAt = Date.now();
                 meFetchState = 'ok';
                 global.confirmNetworkOnline?.();
+                void showMkedTrialWelcome(data.user);
                 return data;
             } catch (_) {
                 meFetchState = 'error';
@@ -459,9 +478,12 @@
             const titleEl = document.getElementById('subActivateTitle');
             const leadEl = document.getElementById('subActivateLead');
             if (titleEl) {
-                titleEl.textContent = ref
-                    ? 'Активируйте 21 день бесплатно'
-                    : 'Активируйте 14 дней бесплатно';
+                const offeredDays = user?.subscription_ui?.daysLeft;
+                titleEl.textContent = offeredDays === 30
+                    ? 'Активируйте 30 дней бесплатно'
+                    : offeredDays === 21 || (ref && user?.depot_id !== 'mked')
+                        ? 'Активируйте 21 день бесплатно'
+                        : 'Активируйте 14 дней бесплатно';
             }
             if (leadEl) leadEl.textContent = ACTIVATE_LEAD;
             const trustGate = document.getElementById('subActivateTrustText');
@@ -1249,6 +1271,8 @@
 
     function syncProfileSubscriptionBlock() {
         const user = getUser();
+        const ambassador = document.getElementById('profileMkedAmbassador');
+        if (ambassador) ambassador.hidden = !user?.mked_ambassador;
         const refStat = document.getElementById('profileSubRefStat');
         const shareBtn = document.getElementById('profileSubShareRefBtn');
         const copyBtn = document.getElementById('profileSubCopyRefBtn');
@@ -1261,8 +1285,7 @@
         const invited = referralsCache.rewards_count != null
             ? referralsCache.rewards_count
             : (referralsCache.paid || referralsCache.invited || 0);
-        const max = referralsCache.rewards_max || REF_REWARDS_MAX;
-        if (refStat) refStat.textContent = `Приглашено ${invited} из ${max} · бонус после первой оплаты`;
+        if (refStat) refStat.textContent = `Бонусы: ${invited} · +7 дней за первую привязку карты приглашённым`;
         const link = referralLink(user) || '';
         if (shareBtn) shareBtn.dataset.refUrl = link;
         if (copyBtn) copyBtn.dataset.refUrl = link;
@@ -1495,6 +1518,7 @@
             closeModal('subResultModal');
             openPaywall();
         });
+        document.getElementById('mkedTrialWelcomeOk')?.addEventListener('click', () => closeModal('mkedTrialWelcome'));
         document.getElementById('subResultOkBtn')?.addEventListener('click', () => closeModal('subResultModal'));
     }
 

@@ -1,0 +1,3290 @@
+{
+  "yaroslavl": {
+    "brakes": {
+      "from_moscow": [
+        {
+          "station": "Москва (Ярославский вокзал)",
+          "km": 2,
+          "piket": 7,
+          "type": "PT_1",
+          "segment": "Москва — Лосиноостровская",
+          "parity": "чётное",
+          "endPiket": 9,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 1
+        },
+        {
+          "station": "Москва (Ярославский вокзал)",
+          "km": 3,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Москва — Лосиноостровская",
+          "parity": "чётное",
+          "endPiket": 10,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 1
+        },
+        {
+          "station": "Лосиноостровская",
+          "km": 14,
+          "piket": 2,
+          "type": "PT_1",
+          "segment": "Лосиноостровская — Мытищи",
+          "parity": "чётное",
+          "endPiket": 4,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 2
+        },
+        {
+          "station": "Лосиноостровская",
+          "km": 14,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Лосиноостровская — Мытищи",
+          "parity": "чётное",
+          "endPiket": 10,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 2
+        },
+        {
+          "station": "Мытищи",
+          "km": 20,
+          "piket": 5,
+          "type": "PT_1",
+          "segment": "Мытищи — Пушкино",
+          "parity": "чётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 3
+        },
+        {
+          "station": "Мытищи",
+          "km": 21,
+          "piket": 1,
+          "type": "EPT_2",
+          "segment": "Мытищи — Пушкино",
+          "parity": "чётное",
+          "endPiket": 3,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 3
+        },
+        {
+          "station": "Пушкино",
+          "km": 34,
+          "piket": 2,
+          "type": "PT_1",
+          "segment": "Пушкино — Софрино",
+          "parity": "чётное",
+          "endPiket": 4,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 4
+        },
+        {
+          "station": "Пушкино",
+          "km": 34,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Пушкино — Софрино",
+          "parity": "чётное",
+          "endPiket": 10,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 4
+        },
+        {
+          "station": "Хотьково",
+          "km": 61,
+          "piket": 6,
+          "type": "PT_1",
+          "segment": "Хотьково — Сергиев Посад",
+          "parity": "чётное",
+          "endPiket": 8,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 5
+        },
+        {
+          "station": "Хотьково",
+          "km": 62,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Хотьково — Сергиев Посад",
+          "parity": "чётное",
+          "endPiket": 5,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 5
+        },
+        {
+          "station": "Соколовская",
+          "km": 31,
+          "piket": 6,
+          "type": "PT_1",
+          "segment": "Соколовская — Щёлково",
+          "parity": "чётное",
+          "endPiket": 8,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 6
+        },
+        {
+          "station": "Соколовская",
+          "km": 32,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Соколовская — Щёлково",
+          "parity": "чётное",
+          "endPiket": 5,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 6
+        },
+        {
+          "station": "Щёлково",
+          "km": 36,
+          "piket": 2,
+          "type": "PT_1",
+          "segment": "Щёлково — Чкаловская",
+          "parity": "чётное",
+          "endPiket": 4,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 7
+        },
+        {
+          "station": "Щёлково",
+          "km": 36,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Щёлково — Чкаловская",
+          "parity": "чётное",
+          "endPiket": 10,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 7
+        },
+        {
+          "station": "Детская",
+          "km": 38,
+          "piket": 2,
+          "type": "PT_1",
+          "segment": "Детская — Фрязино",
+          "parity": "чётное",
+          "endPiket": 4,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 8
+        },
+        {
+          "station": "Детская",
+          "km": 38,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Детская — Фрязино",
+          "parity": "чётное",
+          "endPiket": 10,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 8
+        },
+        {
+          "station": "Монино",
+          "km": 51,
+          "piket": 4,
+          "type": "PT_1",
+          "segment": "Монино — Фрязево",
+          "parity": "чётное",
+          "endPiket": 6,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 9
+        },
+        {
+          "station": "Монино",
+          "km": 52,
+          "piket": 1,
+          "type": "EPT_2",
+          "segment": "Монино — Фрязево",
+          "parity": "чётное",
+          "endPiket": 3,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 9
+        }
+      ],
+      "to_moscow": [
+        {
+          "station": "Лосиноостровская",
+          "km": 8,
+          "piket": 9,
+          "type": "PT_1",
+          "segment": "Лосиноостровская — Москва",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 10
+        },
+        {
+          "station": "Лосиноостровская",
+          "km": 8,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Лосиноостровская — Москва",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 10
+        },
+        {
+          "station": "Мытищи",
+          "km": 17,
+          "piket": 9,
+          "type": "PT_1",
+          "segment": "Мытищи — Лосиноостровская",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 11
+        },
+        {
+          "station": "Мытищи",
+          "km": 17,
+          "piket": 4,
+          "type": "EPT_2",
+          "segment": "Мытищи — Лосиноостровская",
+          "parity": "нечётное",
+          "endPiket": 2,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 11
+        },
+        {
+          "station": "Пушкино",
+          "km": 29,
+          "piket": 9,
+          "type": "PT_1",
+          "segment": "Пушкино — Мытищи",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 12
+        },
+        {
+          "station": "Пушкино",
+          "km": 29,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Пушкино — Мытищи",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 12
+        },
+        {
+          "station": "Софрино",
+          "km": 44,
+          "piket": 10,
+          "type": "PT_1",
+          "segment": "Софрино — Пушкино",
+          "parity": "нечётное",
+          "endPiket": 8,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 13
+        },
+        {
+          "station": "Софрино",
+          "km": 44,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Софрино — Пушкино",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 13
+        },
+        {
+          "station": "Сергиев Посад",
+          "km": 70,
+          "piket": 4,
+          "type": "PT_1",
+          "segment": "Сергиев Посад — Хотьково",
+          "parity": "нечётное",
+          "endPiket": 2,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 14
+        },
+        {
+          "station": "Сергиев Посад",
+          "km": 69,
+          "piket": 7,
+          "type": "EPT_2",
+          "segment": "Сергиев Посад — Хотьково",
+          "parity": "нечётное",
+          "endPiket": 5,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 14
+        },
+        {
+          "station": "Болшево",
+          "km": 24,
+          "piket": 5,
+          "type": "PT_1",
+          "segment": "Болшево — Подлипки Дачные",
+          "parity": "нечётное",
+          "endPiket": 3,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 15
+        },
+        {
+          "station": "Болшево",
+          "km": 23,
+          "piket": 10,
+          "type": "EPT_2",
+          "segment": "Болшево — Подлипки Дачные",
+          "parity": "нечётное",
+          "endPiket": 8,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 15
+        },
+        {
+          "station": "Щёлково",
+          "km": 33,
+          "piket": 9,
+          "type": "PT_1",
+          "segment": "Щёлково — Соколовская",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 16
+        },
+        {
+          "station": "Щёлково",
+          "km": 33,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Щёлково — Соколовская",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 16
+        },
+        {
+          "station": "Чкаловская",
+          "km": 38,
+          "piket": 9,
+          "type": "PT_1",
+          "segment": "Чкаловская — Щёлково",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 16,
+          "orderRow": 17
+        },
+        {
+          "station": "Чкаловская",
+          "km": 38,
+          "piket": 3,
+          "type": "EPT_2",
+          "segment": "Чкаловская — Щёлково",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 16,
+          "orderRow": 17
+        },
+        {
+          "station": "Монино",
+          "km": 48,
+          "piket": 7,
+          "type": "PT_1",
+          "segment": "Монино — Чкаловская",
+          "parity": "нечётное",
+          "endPiket": 5,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 17,
+          "orderRow": 18
+        },
+        {
+          "station": "Монино",
+          "km": 47,
+          "piket": 10,
+          "type": "EPT_2",
+          "segment": "Монино — Чкаловская",
+          "parity": "нечётное",
+          "endPiket": 8,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 17,
+          "orderRow": 18
+        },
+        {
+          "station": "Фрязино-Пасс.",
+          "km": 40,
+          "piket": 3,
+          "type": "PT_1",
+          "segment": "Фрязино — Детская",
+          "parity": "нечётное",
+          "endPiket": 1,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 17,
+          "orderRow": 19
+        },
+        {
+          "station": "Фрязино-Пасс.",
+          "km": 39,
+          "piket": 7,
+          "type": "EPT_2",
+          "segment": "Фрязино — Детская",
+          "parity": "нечётное",
+          "endPiket": 5,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 17,
+          "orderRow": 19
+        },
+        {
+          "station": "Фрязево",
+          "km": 72,
+          "piket": 5,
+          "type": "PT_1",
+          "segment": "Фрязево — Монино",
+          "parity": "нечётное",
+          "endPiket": 3,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 17,
+          "orderRow": 20
+        },
+        {
+          "station": "Фрязево",
+          "km": 71,
+          "piket": 9,
+          "type": "EPT_2",
+          "segment": "Фрязево — Монино",
+          "parity": "нечётное",
+          "endPiket": 7,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 17,
+          "orderRow": 20
+        },
+        {
+          "station": "Красноармейск",
+          "km": 10,
+          "piket": 4,
+          "type": "PT_1",
+          "segment": "Красноармейск — Москва",
+          "parity": "нечётное",
+          "endPiket": 2,
+          "speedKmh": [
+            40,
+            60
+          ],
+          "orderPage": 17,
+          "orderRow": 21
+        },
+        {
+          "station": "Красноармейск",
+          "km": 9,
+          "piket": 8,
+          "type": "EPT_2",
+          "segment": "Красноармейск — Москва",
+          "parity": "нечётное",
+          "endPiket": 6,
+          "speedKmh": [
+            40,
+            80
+          ],
+          "orderPage": 17,
+          "orderRow": 21
+        }
+      ],
+      "dead_ends": [
+        {
+          "station": "Москва (Ярославский вокзал)",
+          "km": 4,
+          "piket": 7,
+          "track": "",
+          "endPiket": 5,
+          "tracks": [],
+          "speedText": "Уст.",
+          "orderPage": 17,
+          "orderRow": 22
+        },
+        {
+          "station": "Сергиев Посад",
+          "km": 68,
+          "piket": 2,
+          "track": "9 путь",
+          "endPiket": 4,
+          "tracks": [
+            9
+          ],
+          "speedText": "Уст.",
+          "orderPage": 17,
+          "orderRow": 26
+        },
+        {
+          "station": "Болшево",
+          "km": 22,
+          "piket": 1,
+          "track": "10-11 путь",
+          "endPiket": 3,
+          "tracks": [
+            10,
+            11
+          ],
+          "speedText": "Уст.",
+          "orderPage": 17,
+          "orderRow": 25
+        },
+        {
+          "station": "Щёлково",
+          "km": 32,
+          "piket": 5,
+          "track": "8 путь",
+          "endPiket": 7,
+          "tracks": [
+            8
+          ],
+          "speedText": "Уст.",
+          "orderPage": 17,
+          "orderRow": 23
+        },
+        {
+          "station": "Фрязино-Пасс.",
+          "km": 40,
+          "piket": 1,
+          "track": "",
+          "endPiket": 3,
+          "tracks": [],
+          "speedText": "Уст.",
+          "orderPage": 17,
+          "orderRow": 24
+        }
+      ]
+    }
+  },
+  "mked": {
+    "brakes": {},
+    "mked_brakes": {
+      "depot": "mked",
+      "departures": [
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-01",
+          "pt": {
+            "location": "2 км 4-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "ept": {
+            "location": "4 км 2-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "from": "Москва Киевская",
+          "to": "Москва-Сортировочная"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-02",
+          "pt": {
+            "location": "19 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "ept": {
+            "location": "21 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "from": "Солнечная",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-03",
+          "pt": {
+            "location": "5 км 4-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 3
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Терминал-Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-04",
+          "pt": {
+            "location": "29 км 4-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "ept": {
+            "location": "31 км 5-9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "from": "Лесной Городок",
+          "to": "Толстопальцево"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-05",
+          "pt": {
+            "location": "43 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "ept": {
+            "location": "44 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "from": "Апрелевка",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-06",
+          "pt": {
+            "location": "63 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "ept": {
+            "location": "64 км 2-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "from": "Бекасово-1",
+          "to": "Нара"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-01",
+          "pt": {
+            "location": "175 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 7
+          },
+          "from": "Горенская",
+          "to": "Калуга-2"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-02",
+          "pt": {
+            "location": "258 км 3-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "ept": {
+            "location": "259 км 5-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "from": "Сухиничи-Узловые",
+          "to": "Сухиничи-Гл."
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-01",
+          "pt": {
+            "location": "259 км 7-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "ept": {
+            "location": "258 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "from": "Сухиничи-Гл.",
+          "to": "Сухиничи-Узловые"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-01",
+          "pt": {
+            "location": "163 км 9-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "ept": {
+            "location": "162 км 7-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "from": "Калуга-1",
+          "to": "Азарово"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-02",
+          "pt": {
+            "location": "120 км 7-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "ept": {
+            "location": "119 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "from": "Малоярославец",
+          "to": "Шемякино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-03",
+          "pt": {
+            "location": "103 км 6-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "ept": {
+            "location": "102 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "from": "Обнинское",
+          "to": "Балабаново"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-04",
+          "pt": {
+            "location": "68 км 10-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "ept": {
+            "location": "67 км 7-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "from": "Нара",
+          "to": "Бекасово-1"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-05",
+          "pt": {
+            "location": "60 км 2 пк — 59 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "ept": {
+            "location": "59 км 3 пк — 58 км 9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "from": "Бекасово-1",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-06",
+          "pt": {
+            "location": "40 км 7-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "ept": {
+            "location": "40 км 4-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "from": "Апрелевка",
+          "to": "Крёкшино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-07",
+          "pt": {
+            "location": "4 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "ept": {
+            "location": "3 км 8-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Лесной Городок"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-08",
+          "pt": {
+            "location": "6 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "ept": {
+            "location": "5 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "from": "Терминал-Внуково",
+          "to": "Аэропорт Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-09",
+          "pt": {
+            "location": "27 км 2 пк — 26 км 10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "ept": {
+            "location": "25 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "from": "Лесной Городок",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-10",
+          "pt": {
+            "location": "2 км 7-5 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "ept": {
+            "location": "1 км 10-7 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "from": "Новопеределкино",
+          "to": "Солнечная"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-11",
+          "pt": {
+            "location": "15 км 5-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "ept": {
+            "location": "14 км 4-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "from": "Солнечная",
+          "to": "Очаково-1"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-01",
+          "pt": {
+            "location": "1 км 6-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Серп и Молот",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "from": "Москва-Курская",
+          "to": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-02",
+          "pt": {
+            "location": "7 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "ept": {
+            "location": "7 км 9-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "from": "Нижегородская",
+          "to": "Кусково"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-03",
+          "pt": {
+            "location": "26 км 4-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Черное",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "from": "Железнодорожная",
+          "to": "Купавна"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-05",
+          "pt": {
+            "location": "11 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "ept": {
+            "location": "11 км 8-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "from": "Кусково",
+          "to": "Балашиха"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-06",
+          "pt": {
+            "location": "16 км 2-5 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "ept": {
+            "location": "После ПТ",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "from": "Ногинск",
+          "to": "Захарово"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-01",
+          "pt": {
+            "location": "190 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. ст. Юрьевец",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "from": "Владимир",
+          "to": "Юрьевец"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-02",
+          "pt": {
+            "location": "124 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Леоново",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "from": "Петушки",
+          "to": "Покров"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-03",
+          "pt": {
+            "location": "91 км 10-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "ept": {
+            "location": "91 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "from": "Крутое",
+          "to": "Орехово-Зуево"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-04",
+          "pt": {
+            "location": "15 км 6-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. 14 км",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "from": "Электрогорск",
+          "to": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Захарово",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Ногинск",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-06",
+          "pt": {
+            "location": "53 км 4-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Есино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "from": "Фрязево",
+          "to": "Храпуново"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-07",
+          "pt": {
+            "location": "23 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Ольгино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "from": "Железнодорожная",
+          "to": "Реутов"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-08",
+          "pt": {
+            "location": "11 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Горенки",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "from": "Балашиха",
+          "to": "Стройка"
+        },
+        {
+          "direction": "Курское · чётное",
+          "orderId": "t13-07",
+          "pt": {
+            "location": "2 км 4-6 пк",
+            "speedKmh": "35-60",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "2 км 8 пк — 3 км 1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "from": "Москва-Курская",
+          "to": "Пл. Трёх Вокзалов"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-01",
+          "pt": {
+            "location": "291 км 5-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 17,
+            "sourceId": 1
+          },
+          "ept": {
+            "location": "290 км 6-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 17,
+            "sourceId": 1
+          },
+          "from": "Детково",
+          "to": "Столбовая"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-02",
+          "pt": {
+            "location": "288 км 7-3 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 17,
+            "sourceId": 2
+          },
+          "ept": {
+            "location": "287 км 7-3 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 17,
+            "sourceId": 2
+          },
+          "from": "Столбовая",
+          "to": "Сандарово"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-03",
+          "pt": {
+            "location": "280 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 17,
+            "sourceId": 3
+          },
+          "ept": {
+            "location": "279 км 6-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 17,
+            "sourceId": 3
+          },
+          "from": "Сандарово",
+          "to": "Кресты"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-04",
+          "pt": {
+            "location": "257 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 17,
+            "sourceId": 4
+          },
+          "ept": {
+            "location": "256 км 8-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 17,
+            "sourceId": 4
+          },
+          "from": "Кресты",
+          "to": "Мачихино"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-05",
+          "pt": {
+            "location": "244 км 9-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 17,
+            "sourceId": 5
+          },
+          "ept": {
+            "location": "243 км 9-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 17,
+            "sourceId": 5
+          },
+          "from": "Мачихино",
+          "to": "Бекасово-Центральное"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-06",
+          "pt": {
+            "location": "236 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 6
+          },
+          "ept": {
+            "location": "235 км 2 пк — 234 км 8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 18,
+            "sourceId": 6
+          },
+          "from": "Бекасово Сортировочная",
+          "to": "Бекасово-1"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-09",
+          "pt": {
+            "location": "206 км 3 пк — 205 км 9 пк",
+            "speedKmh": "40-50",
+            "sourcePage": 18,
+            "sourceId": 9
+          },
+          "ept": {
+            "location": "205 км 6-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 9
+          },
+          "from": "Кубинка-1",
+          "to": "Кубинка-2"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-10",
+          "pt": {
+            "location": "205 км 6-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 10
+          },
+          "ept": {
+            "location": "205 км 1-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 10
+          },
+          "from": "Кубинка-1",
+          "to": "Кубинка-2"
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-11",
+          "pt": {
+            "location": "164 км 7-3 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 18,
+            "sourceId": 11
+          },
+          "ept": {
+            "location": "164 км 3 пк — 163 км 9 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 18,
+            "sourceId": 11
+          },
+          "from": "Манихино-1",
+          "to": "ст. Манихино-2"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-01",
+          "pt": {
+            "location": "140 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 12
+          },
+          "ept": {
+            "location": "141 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 12
+          },
+          "from": "Поварово-2",
+          "to": "Поварово-3"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-02",
+          "pt": {
+            "location": "163 км 5-9 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 18,
+            "sourceId": 13
+          },
+          "ept": {
+            "location": "164 км 1-4 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 18,
+            "sourceId": 13
+          },
+          "from": "Манихино-2",
+          "to": "Манихино-1"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-03",
+          "pt": {
+            "location": "164 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 14
+          },
+          "ept": {
+            "location": "165 км 1-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 18,
+            "sourceId": 14
+          },
+          "from": "Манихино-2",
+          "to": "Лукино"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-04",
+          "pt": {
+            "location": "205 км 3-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 15
+          },
+          "ept": {
+            "location": "205 км 10 пк — 206 км 2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 18,
+            "sourceId": 15
+          },
+          "from": "Кубинка-2",
+          "to": "Кубинка-1"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-05",
+          "pt": {
+            "location": "205 км 1-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 16
+          },
+          "ept": {
+            "location": "205 км 7-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 16
+          },
+          "from": "Кубинка-2",
+          "to": "Кубинка-1"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-06",
+          "pt": {
+            "location": "219 км 3-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 19,
+            "sourceId": 17
+          },
+          "ept": {
+            "location": "220 км 3-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 19,
+            "sourceId": 17
+          },
+          "from": "Акулово",
+          "to": "Пожитково"
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-08",
+          "pt": {
+            "location": "260 км 1-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 19,
+            "sourceId": 19
+          },
+          "ept": {
+            "location": "261 км 1-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 19,
+            "sourceId": 19
+          },
+          "from": "Кресты",
+          "to": "Сандарово"
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-02",
+          "from": "Калуга-2",
+          "to": "Горенская",
+          "pt": {
+            "location": "179 км 2 пк — 178 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 10
+          }
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-07",
+          "from": "Фрязево",
+          "to": "Павловский Посад",
+          "pt": {
+            "location": "55 км 5-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "56 км 1-2 пк; 56 км 5-6 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          }
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-07",
+          "from": "Бекасово Сортировочная",
+          "to": "Селятино",
+          "pt": {
+            "location": "59 км 6-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 18,
+            "sourceId": 7
+          },
+          "ept": {
+            "location": "236 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 18,
+            "sourceId": 7
+          }
+        },
+        {
+          "direction": "БМО · Детково — Поварово-2 · чётное",
+          "orderId": "t33-08",
+          "from": "Бекасово-1",
+          "to": "Пожитково",
+          "ept": {
+            "location": "231 км 10-6 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 18,
+            "sourceId": 8
+          }
+        },
+        {
+          "direction": "БМО · Поварово-2 — Детково · нечётное",
+          "orderId": "t35-07",
+          "from": "Бекасово-1",
+          "to": "Бекасово Сортировочная",
+          "ept": {
+            "location": "235 км 1-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 19,
+            "sourceId": 18
+          }
+        }
+      ],
+      "terminalArrivals": [
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-01",
+          "pt": {
+            "location": "5 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 22
+          },
+          "station": "Москва Киевская",
+          "via": "Поклонная"
+        },
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-02",
+          "pt": {
+            "location": "159 км 6-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 23
+          },
+          "station": "Калуга-1",
+          "via": "Азарово"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-01",
+          "pt": {
+            "location": "9 км 1-9 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 38
+          },
+          "station": "Балашиха",
+          "via": "Горенки"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-02",
+          "pt": {
+            "location": "5 км 4 пк — 4 км 4 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 39
+          },
+          "station": "Москва-Курская",
+          "via": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-03",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 40
+          },
+          "station": "Электрогорск",
+          "via": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-04",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 41
+          },
+          "station": "Ногинск",
+          "via": "Фрязево"
+        }
+      ],
+      "directionalDepartures": [
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-04",
+          "pt": {
+            "location": "6 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Стройка",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "label": "На Балашиху",
+          "parity": "чёт",
+          "via": "Стройка",
+          "to": "Балашиха"
+        }
+      ]
+    }
+  },
+  "mned": {
+    "brakes": {},
+    "depot_brakes": {
+      "depot": "mned",
+      "departures": [
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-01",
+          "pt": {
+            "location": "2 км 4-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "ept": {
+            "location": "4 км 2-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "from": "Москва Киевская",
+          "to": "Москва-Сортировочная"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-02",
+          "pt": {
+            "location": "19 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "ept": {
+            "location": "21 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "from": "Солнечная",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-03",
+          "pt": {
+            "location": "5 км 4-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 3
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Терминал-Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-04",
+          "pt": {
+            "location": "29 км 4-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "ept": {
+            "location": "31 км 5-9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "from": "Лесной Городок",
+          "to": "Толстопальцево"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-05",
+          "pt": {
+            "location": "43 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "ept": {
+            "location": "44 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "from": "Апрелевка",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-06",
+          "pt": {
+            "location": "63 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "ept": {
+            "location": "64 км 2-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "from": "Бекасово-1",
+          "to": "Нара"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-01",
+          "pt": {
+            "location": "175 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 7
+          },
+          "from": "Горенская",
+          "to": "Калуга-2"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-02",
+          "pt": {
+            "location": "258 км 3-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "ept": {
+            "location": "259 км 5-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "from": "Сухиничи-Узловые",
+          "to": "Сухиничи-Гл."
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-01",
+          "pt": {
+            "location": "259 км 7-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "ept": {
+            "location": "258 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "from": "Сухиничи-Гл.",
+          "to": "Сухиничи-Узловые"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-01",
+          "pt": {
+            "location": "163 км 9-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "ept": {
+            "location": "162 км 7-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "from": "Калуга-1",
+          "to": "Азарово"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-02",
+          "pt": {
+            "location": "120 км 7-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "ept": {
+            "location": "119 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "from": "Малоярославец",
+          "to": "Шемякино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-03",
+          "pt": {
+            "location": "103 км 6-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "ept": {
+            "location": "102 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "from": "Обнинское",
+          "to": "Балабаново"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-04",
+          "pt": {
+            "location": "68 км 10-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "ept": {
+            "location": "67 км 7-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "from": "Нара",
+          "to": "Бекасово-1"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-05",
+          "pt": {
+            "location": "60 км 2 пк — 59 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "ept": {
+            "location": "59 км 3 пк — 58 км 9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "from": "Бекасово-1",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-06",
+          "pt": {
+            "location": "40 км 7-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "ept": {
+            "location": "40 км 4-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "from": "Апрелевка",
+          "to": "Крёкшино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-07",
+          "pt": {
+            "location": "4 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "ept": {
+            "location": "3 км 8-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Лесной Городок"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-08",
+          "pt": {
+            "location": "6 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "ept": {
+            "location": "5 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "from": "Терминал-Внуково",
+          "to": "Аэропорт Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-09",
+          "pt": {
+            "location": "27 км 2 пк — 26 км 10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "ept": {
+            "location": "25 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "from": "Лесной Городок",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-10",
+          "pt": {
+            "location": "2 км 7-5 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "ept": {
+            "location": "1 км 10-7 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "from": "Новопеределкино",
+          "to": "Солнечная"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-11",
+          "pt": {
+            "location": "15 км 5-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "ept": {
+            "location": "14 км 4-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "from": "Солнечная",
+          "to": "Очаково-1"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-01",
+          "pt": {
+            "location": "1 км 6-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Серп и Молот",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "from": "Москва-Курская",
+          "to": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-02",
+          "pt": {
+            "location": "7 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "ept": {
+            "location": "7 км 9-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "from": "Нижегородская",
+          "to": "Кусково"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-03",
+          "pt": {
+            "location": "26 км 4-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Черное",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "from": "Железнодорожная",
+          "to": "Купавна"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-05",
+          "pt": {
+            "location": "11 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "ept": {
+            "location": "11 км 8-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "from": "Кусково",
+          "to": "Балашиха"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-06",
+          "pt": {
+            "location": "16 км 2-5 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "ept": {
+            "location": "После ПТ",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "from": "Ногинск",
+          "to": "Захарово"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-01",
+          "pt": {
+            "location": "190 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. ст. Юрьевец",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "from": "Владимир",
+          "to": "Юрьевец"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-02",
+          "pt": {
+            "location": "124 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Леоново",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "from": "Петушки",
+          "to": "Покров"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-03",
+          "pt": {
+            "location": "91 км 10-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "ept": {
+            "location": "91 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "from": "Крутое",
+          "to": "Орехово-Зуево"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-04",
+          "pt": {
+            "location": "15 км 6-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. 14 км",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "from": "Электрогорск",
+          "to": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Захарово",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Ногинск",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-06",
+          "pt": {
+            "location": "53 км 4-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Есино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "from": "Фрязево",
+          "to": "Храпуново"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-07",
+          "pt": {
+            "location": "23 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Ольгино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "from": "Железнодорожная",
+          "to": "Реутов"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-08",
+          "pt": {
+            "location": "11 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Горенки",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "from": "Балашиха",
+          "to": "Стройка"
+        },
+        {
+          "direction": "Курское · чётное",
+          "orderId": "t13-07",
+          "pt": {
+            "location": "2 км 4-6 пк",
+            "speedKmh": "35-60",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "2 км 8 пк — 3 км 1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "from": "Москва-Курская",
+          "to": "Пл. Трёх Вокзалов"
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-02",
+          "from": "Калуга-2",
+          "to": "Горенская",
+          "pt": {
+            "location": "179 км 2 пк — 178 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 10
+          }
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-07",
+          "from": "Фрязево",
+          "to": "Павловский Посад",
+          "pt": {
+            "location": "55 км 5-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "56 км 1-2 пк; 56 км 5-6 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          }
+        }
+      ],
+      "terminalArrivals": [
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-01",
+          "pt": {
+            "location": "5 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 22
+          },
+          "station": "Москва Киевская",
+          "via": "Поклонная"
+        },
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-02",
+          "pt": {
+            "location": "159 км 6-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 23
+          },
+          "station": "Калуга-1",
+          "via": "Азарово"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-01",
+          "pt": {
+            "location": "9 км 1-9 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 38
+          },
+          "station": "Балашиха",
+          "via": "Горенки"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-02",
+          "pt": {
+            "location": "5 км 4 пк — 4 км 4 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 39
+          },
+          "station": "Москва-Курская",
+          "via": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-03",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 40
+          },
+          "station": "Электрогорск",
+          "via": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-04",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 41
+          },
+          "station": "Ногинск",
+          "via": "Фрязево"
+        }
+      ],
+      "directionalDepartures": [
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-04",
+          "pt": {
+            "location": "6 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Стройка",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "label": "На Балашиху",
+          "parity": "чёт",
+          "via": "Стройка",
+          "to": "Балашиха"
+        }
+      ]
+    }
+  },
+  "mcd4": {
+    "brakes": {},
+    "depot_brakes": {
+      "depot": "mcd4",
+      "departures": [
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-01",
+          "pt": {
+            "location": "2 км 4-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "ept": {
+            "location": "4 км 2-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 12,
+            "sourceId": 1
+          },
+          "from": "Москва Киевская",
+          "to": "Москва-Сортировочная"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-02",
+          "pt": {
+            "location": "19 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "ept": {
+            "location": "21 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 2
+          },
+          "from": "Солнечная",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-03",
+          "pt": {
+            "location": "5 км 4-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 3
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Терминал-Внуково"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-04",
+          "pt": {
+            "location": "29 км 4-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "ept": {
+            "location": "31 км 5-9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 4
+          },
+          "from": "Лесной Городок",
+          "to": "Толстопальцево"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-05",
+          "pt": {
+            "location": "43 км 2-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "ept": {
+            "location": "44 км 1-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 5
+          },
+          "from": "Апрелевка",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Москва-Пассажирская-Киевская — Калуга-1 · нечётное",
+          "orderId": "t21-06",
+          "pt": {
+            "location": "63 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "ept": {
+            "location": "64 км 2-5 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 6
+          },
+          "from": "Бекасово-1",
+          "to": "Нара"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-01",
+          "pt": {
+            "location": "175 км 1-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 7
+          },
+          "from": "Горенская",
+          "to": "Калуга-2"
+        },
+        {
+          "direction": "Киевское · Горенская — Сухиничи Главные · нечётное",
+          "orderId": "t24-02",
+          "pt": {
+            "location": "258 км 3-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "ept": {
+            "location": "259 км 5-7 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 8
+          },
+          "from": "Сухиничи-Узловые",
+          "to": "Сухиничи-Гл."
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-01",
+          "pt": {
+            "location": "259 км 7-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "ept": {
+            "location": "258 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 9
+          },
+          "from": "Сухиничи-Гл.",
+          "to": "Сухиничи-Узловые"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-01",
+          "pt": {
+            "location": "163 км 9-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "ept": {
+            "location": "162 км 7-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 11
+          },
+          "from": "Калуга-1",
+          "to": "Азарово"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-02",
+          "pt": {
+            "location": "120 км 7-2 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "ept": {
+            "location": "119 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 12
+          },
+          "from": "Малоярославец",
+          "to": "Шемякино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-03",
+          "pt": {
+            "location": "103 км 6-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "ept": {
+            "location": "102 км 6-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 13
+          },
+          "from": "Обнинское",
+          "to": "Балабаново"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-04",
+          "pt": {
+            "location": "68 км 10-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "ept": {
+            "location": "67 км 7-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 14
+          },
+          "from": "Нара",
+          "to": "Бекасово-1"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-05",
+          "pt": {
+            "location": "60 км 2 пк — 59 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "ept": {
+            "location": "59 км 3 пк — 58 км 9 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 15
+          },
+          "from": "Бекасово-1",
+          "to": "Селятино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-06",
+          "pt": {
+            "location": "40 км 7-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "ept": {
+            "location": "40 км 4-1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 16
+          },
+          "from": "Апрелевка",
+          "to": "Крёкшино"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-07",
+          "pt": {
+            "location": "4 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "ept": {
+            "location": "3 км 8-4 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 17
+          },
+          "from": "Аэропорт Внуково",
+          "to": "Лесной Городок"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-08",
+          "pt": {
+            "location": "6 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "ept": {
+            "location": "5 км 8-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 18
+          },
+          "from": "Терминал-Внуково",
+          "to": "Аэропорт Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-09",
+          "pt": {
+            "location": "27 км 2 пк — 26 км 10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "ept": {
+            "location": "25 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 13,
+            "sourceId": 19
+          },
+          "from": "Лесной Городок",
+          "to": "Внуково"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-10",
+          "pt": {
+            "location": "2 км 7-5 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "ept": {
+            "location": "1 км 10-7 пк",
+            "speedKmh": "30-40",
+            "sourcePage": 14,
+            "sourceId": 20
+          },
+          "from": "Новопеределкино",
+          "to": "Солнечная"
+        },
+        {
+          "direction": "Киевское · Калуга-1 — Москва-Пассажирская-Киевская · чётное",
+          "orderId": "t26-11",
+          "pt": {
+            "location": "15 км 5-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "ept": {
+            "location": "14 км 4-2 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 21
+          },
+          "from": "Солнечная",
+          "to": "Очаково-1"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-01",
+          "pt": {
+            "location": "1 км 6-9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Серп и Молот",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 24
+          },
+          "from": "Москва-Курская",
+          "to": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-02",
+          "pt": {
+            "location": "7 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "ept": {
+            "location": "7 км 9-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 25
+          },
+          "from": "Нижегородская",
+          "to": "Кусково"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-03",
+          "pt": {
+            "location": "26 км 4-7 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Черное",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 26
+          },
+          "from": "Железнодорожная",
+          "to": "Купавна"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-05",
+          "pt": {
+            "location": "11 км 2-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "ept": {
+            "location": "11 км 8-10 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 28
+          },
+          "from": "Кусково",
+          "to": "Балашиха"
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-06",
+          "pt": {
+            "location": "16 км 2-5 пк",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "ept": {
+            "location": "После ПТ",
+            "speedKmh": "35-40",
+            "sourcePage": 14,
+            "sourceId": 29
+          },
+          "from": "Ногинск",
+          "to": "Захарово"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-01",
+          "pt": {
+            "location": "190 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. ст. Юрьевец",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "from": "Владимир",
+          "to": "Юрьевец"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-02",
+          "pt": {
+            "location": "124 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Леоново",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 31
+          },
+          "from": "Петушки",
+          "to": "Покров"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-03",
+          "pt": {
+            "location": "91 км 10-8 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "ept": {
+            "location": "91 км 5-3 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 32
+          },
+          "from": "Крутое",
+          "to": "Орехово-Зуево"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-04",
+          "pt": {
+            "location": "15 км 6-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. 14 км",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 33
+          },
+          "from": "Электрогорск",
+          "to": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Захарово",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-05",
+          "pt": {
+            "location": "13 км 5-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "ept": {
+            "location": "12 км 10-8 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 34
+          },
+          "from": "Ногинск",
+          "to": "Электросталь"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-06",
+          "pt": {
+            "location": "53 км 4-3 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Есино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 35
+          },
+          "from": "Фрязево",
+          "to": "Храпуново"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-07",
+          "pt": {
+            "location": "23 км 8-4 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Ольгино",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 36
+          },
+          "from": "Железнодорожная",
+          "to": "Реутов"
+        },
+        {
+          "direction": "Горьковский ход · нечётное",
+          "orderId": "t29-08",
+          "pt": {
+            "location": "11 км 3-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Горенки",
+            "speedKmh": "40-80",
+            "sourcePage": 15,
+            "sourceId": 37
+          },
+          "from": "Балашиха",
+          "to": "Стройка"
+        },
+        {
+          "direction": "Курское · чётное",
+          "orderId": "t13-07",
+          "pt": {
+            "location": "2 км 4-6 пк",
+            "speedKmh": "35-60",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "ept": {
+            "location": "2 км 8 пк — 3 км 1 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 9,
+            "sourceId": 26
+          },
+          "from": "Москва-Курская",
+          "to": "Пл. Трёх Вокзалов"
+        },
+        {
+          "direction": "Киевское · Сухиничи Главные — Горенская · чётное",
+          "orderId": "t25-02",
+          "from": "Калуга-2",
+          "to": "Горенская",
+          "pt": {
+            "location": "179 км 2 пк — 178 км 9 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 13,
+            "sourceId": 10
+          }
+        },
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-07",
+          "from": "Фрязево",
+          "to": "Павловский Посад",
+          "pt": {
+            "location": "55 км 5-6 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 30
+          },
+          "ept": {
+            "location": "56 км 1-2 пк; 56 км 5-6 пк",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 30
+          }
+        }
+      ],
+      "terminalArrivals": [
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-01",
+          "pt": {
+            "location": "5 км 4-1 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 22
+          },
+          "station": "Москва Киевская",
+          "via": "Поклонная"
+        },
+        {
+          "direction": "Киевское · перед тупиковыми станциями",
+          "orderId": "t27-02",
+          "pt": {
+            "location": "159 км 6-10 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 23
+          },
+          "station": "Калуга-1",
+          "via": "Азарово"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-01",
+          "pt": {
+            "location": "9 км 1-9 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 38
+          },
+          "station": "Балашиха",
+          "via": "Горенки"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-02",
+          "pt": {
+            "location": "5 км 4 пк — 4 км 4 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 39
+          },
+          "station": "Москва-Курская",
+          "via": "Нижегородская"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-03",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 40
+          },
+          "station": "Электрогорск",
+          "via": "Павловский Посад"
+        },
+        {
+          "direction": "Горьковский ход · перед тупиковыми станциями",
+          "orderId": "t30-04",
+          "pt": {
+            "location": "13 км 5-10 пк",
+            "speedKmh": "Уст.",
+            "sourcePage": 15,
+            "sourceId": 41
+          },
+          "station": "Ногинск",
+          "via": "Фрязево"
+        }
+      ],
+      "directionalDepartures": [
+        {
+          "direction": "Горьковский ход · чётное",
+          "orderId": "t28-04",
+          "pt": {
+            "location": "6 км 4-5 пк",
+            "speedKmh": "40-60",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "ept": {
+            "location": "После пробы ПТ до пл. Стройка",
+            "speedKmh": "40-80",
+            "sourcePage": 14,
+            "sourceId": 27
+          },
+          "label": "На Балашиху",
+          "parity": "чёт",
+          "via": "Стройка",
+          "to": "Балашиха"
+        }
+      ]
+    }
+  }
+}

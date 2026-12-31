@@ -18,6 +18,11 @@
         'поселок воровского': '43 км',
         'п воровского': '43 км',
         'воровского': '43 км',
+        'малиновские луга': '87 км',
+        'новое перепечино': '113 км',
+        'угор': '170 км',
+        'войново': 'воиново',
+        'москва сортировочная': 'минская',
     };
 
     const D4_LINK_BREAK_KM = 1.8;
@@ -45,7 +50,7 @@
 
     function stripEdgePrefixes(text) {
         return String(text || '')
-            .replace(/^(?:о\.?\s*п\.?|пл\.?|платформа|ст\.?|станция|б\/п|блок-?пост|парк)\s+/gi, '')
+            .replace(/^(?:ост[.]?\\s*пункт|о\.?\s*п\.?|пл\.?|платформа|ст\.?|станция|б\/п|блок-?пост|парк)\s+/gi, '')
             .trim();
     }
 
@@ -83,17 +88,17 @@
         if (raw.includes('киевск') && (raw.includes('москва') || raw.includes('вокзал')) && !raw.includes('сорт')) {
             return 'москва киевская';
         }
-        if (raw.includes('белорус') || raw.includes('смоленск')) {
+        if (raw.includes('белорус') || (raw.includes('москва') && raw.includes('смоленск'))) {
             if (raw.includes('тов')) return 'москва тов смоленская';
             return 'белорусская';
         }
         if (raw.includes('каланчев') || raw.includes('трех вокзал') || raw.includes('3 х вокзал') || raw.includes('3-х вокзал')) {
             return 'каланчевская';
         }
-        if (raw.includes('рижск') || raw.includes('марьина роща')) {
+        if (raw.includes('москва-рижская') || raw.includes('марьина роща')) {
             return 'марьина роща';
         }
-        if (raw.includes('сорт') && raw.includes('киев') || raw.includes('минская')) {
+        if ((raw.includes('сорт') && raw.includes('киев')) || raw === 'минская') {
             return 'минская';
         }
         if (raw.includes('карачарово') || raw.includes('нижегородск')) {
@@ -114,11 +119,15 @@
         if (raw.includes('захарово')) {
             return 'захарово';
         }
-        if (raw.includes('97 км')) {
+        if (/(?:^|\s|\()97 км(?:$|\s|\))/.test(raw)) {
             return '97 км';
         }
 
         const key = cleanBaseKey(raw);
+        if (key === 'бекасово сортировочное') return 'бекасово сорт';
+        if (key === 'сухиничи главные') return 'сухиничи гл';
+        if (key === 'терминал внуково') return 'аэропорт внуково';
+        if (key === 'савеловская d4') return 'савеловская';
         if (STATION_ALIASES[key]) return STATION_ALIASES[key];
         if (key === 'москва пасс киевская') return 'москва киевская';
         if (key === 'москва пасс курская') return 'москва курская';
@@ -151,10 +160,11 @@
             const objects = Array.isArray(branchDef?.objects) ? branchDef.objects : [];
             const keyToIndex = new Map();
             objects.forEach((obj, idx) => {
-                if (!obj || !STATION_TYPES.has(obj.type)) return;
+                if (!obj || (!STATION_TYPES.has(obj.type) && obj.type !== 'junction')) return;
                 const keys = extractTitleKeys(obj.name);
                 keys.forEach((k) => {
                     if (!keyToIndex.has(k)) keyToIndex.set(k, idx);
+                    if (obj.type === 'junction') return;
                     if (!stationToBranches.has(k)) stationToBranches.set(k, []);
                     const list = stationToBranches.get(k);
                     if (!list.some((item) => item.branchKey === branchKey)) {
@@ -171,7 +181,11 @@
             };
         });
 
-        return { branches, stationToBranches };
+        const powerSections = Object.values(data.powerSections || {}).map(rows => ({
+            rows,
+            indices: new Map(rows.map((row, i) => [row.station, i])),
+        }));
+        return { branches, stationToBranches, powerSections };
     }
 
     function setData(data) {
@@ -222,6 +236,7 @@
     }
 
     function trackKeyForDirection(branchKey, isForward) {
+        if (branchKey === 'd4_link') return isForward ? 'track_1' : 'track_2';
         if (branchKey === 'kievsky') {
             return isForward ? 'track_1_from_moscow' : 'track_2_to_moscow';
         }
@@ -297,7 +312,15 @@
             return list.map(() => null);
         }
 
-        const titles = list.map(extractStopTitle);
+        const titles = list.map(stop => {
+            const station = stop?.threadStop?.station || stop?.station;
+            const code = String(station?.code || '').replace(/^s/, '');
+            const aliases = rawData.stationAliases;
+            const esr = 'esr:' + station?.esr;
+            const record = rawData.stations?.[aliases?.[code] || code]
+                || rawData.stations?.[aliases?.[esr] || esr];
+            return record?.kmName || record?.name || extractStopTitle(stop);
+        });
         const cacheKey = `${options.depotId || ''}|${titles.join('>')}`;
         if (cacheKey === lastChainCacheKey && lastChainResult) {
             return lastChainResult;
@@ -385,7 +408,7 @@
 
             const isForward = isForwardPerStop[i];
             const trackKey = trackKeyForDirection(bKey, isForward);
-            const pos = obj[trackKey] || obj.track_2 || obj.track_1 || obj.track_1_from_moscow || obj.track_2_to_moscow;
+            const pos = obj[trackKey] || obj.estimate;
             if (!pos) return null;
 
             // Ищем КТСМ и переезды на перегоне к следующей остановке (i -> i+1)
@@ -425,11 +448,30 @@
                 km: pos.km,
                 pk: pos.pk,
                 raw: pos.raw,
-                label: formatOrdinateLabel(pos.km, pos.pk),
+                approximate: Boolean(pos.approximate),
+                label: (pos.approximate ? '≈' : '') + formatOrdinateLabel(pos.km, pos.pk),
                 chainage: computeChainage(pos.km, pos.pk),
                 legHazards,
             };
         });
+
+        // Границы перегонов и порядок токоразделов заданы отдельно для каждого пути.
+        for (const { rows, indices } of compiled.powerSections) {
+            let prev = null;
+            for (const node of results) {
+                if (node?.name === 'Беговая' || node?.name === 'Рижская') continue;
+                const end = indices.get(node?.name);
+                const start = indices.get(prev?.name);
+                if (start !== undefined && end > start) {
+                    for (let j = start; j < end; j++) {
+                        for (const label of rows[j].marks) {
+                            prev.legHazards.push({ type: 'power_section', label });
+                        }
+                    }
+                }
+                prev = end === undefined ? null : node;
+            }
+        }
 
         lastChainCacheKey = cacheKey;
         lastChainResult = results;
@@ -460,7 +502,7 @@
         const obj = compiled.branches[first.branchKey]?.objects?.[first.index];
         if (!obj) return null;
         const trackKey = trackKeyForDirection(first.branchKey, true);
-        const pos = obj[trackKey] || obj.track_2 || obj.track_1 || obj.track_1_from_moscow || obj.track_2_to_moscow;
+        const pos = obj[trackKey] || obj.estimate;
         if (!pos) return null;
         return {
             branchKey: first.branchKey,
@@ -471,7 +513,8 @@
             km: pos.km,
             pk: pos.pk,
             raw: pos.raw,
-            label: formatOrdinateLabel(pos.km, pos.pk),
+            approximate: Boolean(pos.approximate),
+            label: (pos.approximate ? '≈' : '') + formatOrdinateLabel(pos.km, pos.pk),
             chainage: computeChainage(pos.km, pos.pk),
             legHazards: [],
         };
@@ -491,7 +534,7 @@
             || obj.track_2
             || obj.track_1
             || obj.track_1_from_moscow
-            || obj.track_2_to_moscow;
+            || obj.track_2_to_moscow || obj.estimate;
         if (!pos) return null;
         return computeChainage(pos.km, pos.pk);
     }
@@ -545,6 +588,23 @@
         }
 
         const pair = [prevNode.branchKey, currNode.branchKey];
+        // На узловой станции отсчёт километров меняется вместе с линией.
+        for (const [main, branch, title] of [
+            ['kievsky', 'bmo', 'Бекасово-1'],
+            ['kievsky', 'vyazma', 'Муратовка'],
+            ['kievsky', 'kozelsk', 'Сухиничи Узловые'],
+            ['kievsky', 'airport', 'Лесной Городок'],
+            ['kievsky', 'novo', 'Солнечная'],
+        ]) {
+            if (!pair.includes(main) || !pair.includes(branch)) continue;
+            const key = canonicalStationKey(title);
+            const left = getStationChainageOnBranch(prevNode.branchKey,
+                findStationIndexOnBranch(prevNode.branchKey, key), prevNode.trackKey);
+            const right = getStationChainageOnBranch(currNode.branchKey,
+                findStationIndexOnBranch(currNode.branchKey, key), currNode.trackKey);
+            if (left === null || right === null) return null;
+            return Math.abs(prevNode.chainage - left) + Math.abs(currNode.chainage - right);
+        }
 
         // Стык kievsky <-> d4_link (Поклонная <-> Кутузовская: 1.5 км)
         if (pair.includes('kievsky') && pair.includes('d4_link')) {
@@ -621,6 +681,8 @@
     function calcRouteDistance(stops, options = {}) {
         const chain = resolveRouteChain(stops, options);
         if (!Array.isArray(chain) || chain.length < 2) return null;
+        // Не выдаём длину известной части за пробег до станции за пределами справочника.
+        if (!Number.isFinite(chain[0]?.chainage) || !Number.isFinite(chain[chain.length - 1]?.chainage)) return null;
         let prev = null;
         let total = 0;
         let segments = 0;
@@ -636,6 +698,7 @@
             prev = curr;
         }
         if (segments === 0) return null;
+        if (options.mileageInfo) options.mileageInfo.approximate = chain.some(node => node?.approximate);
         return Math.round(total * 10) / 10;
     }
 

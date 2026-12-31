@@ -5729,3 +5729,506 @@ body.plan-sheet-open {
         box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.36), 0 0 12px rgba(52, 211, 153, 0.75);
     }
 }
+
+/* Compact compliance forms */
+
+#profilePlanDetailContent .plan-sheet-form {
+    gap: 0;
+}
+
+#profilePlanDetailContent .plan-sheet-field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 46%;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    margin: 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+#profilePlanDetailContent .plan-sheet-field__label {
+    font-size: 13px;
+    margin: 0;
+}
+
+#profilePlanDetailContent .plan-sheet-field__control {
+    width: 100%;
+    min-width: 0;
+    min-height: 36px;
+    font-size: 13px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#profilePlanDetailContent .plan-sheet-segment__btn {
+    font-size: 12px;
+    padding: 8px 4px;
+    white-space: nowrap;
+}
+
+#profilePlanDetailContent .plan-sheet-save {
+    margin-top: 16px;
+}
+
+.plan-live-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    margin: 8px 0;
+    background: #16191f;
+    border-radius: 14px;
+}
+
+.plan-live-summary__date,
+.plan-live-summary__count {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.plan-live-summary span {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.plan-live-summary strong {
+    font-size: 20px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.plan-live-summary__count {
+    text-align: right;
+}
+
+.plan-live-summary__count.ok strong { color: #34d399; }
+.plan-live-summary__count.warn strong { color: #fbbf24; }
+.plan-live-summary__count.danger strong { color: #f87171; }
+.plan-live-summary__count.empty strong { color: #94a3b8; }
+
+/* Minimal compliance events */
+
+#screen-profile .events-card {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+#profileComplianceRoot .profile-event-item {
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+    border-radius: 0;
+    box-shadow: none;
+    padding: 12px 0;
+    margin: 0;
+    gap: 12px;
+}
+
+#profileComplianceRoot .event-item-icon {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #8b94a3;
+}
+
+#profileComplianceRoot .event-item-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    stroke-width: 1.6;
+}
+
+#profileComplianceRoot .event-item-title {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#profileComplianceRoot .event-item-status {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+#profileComplianceRoot .event-item-days-chip {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    text-shadow: none;
+    padding: 0;
+    font-size: 12px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+#screen-profile #profileAddEventBtn {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #94a3b8;
+    height: 38px;
+    min-height: 38px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#screen-profile #profileCardDragHandle {
+    width: 32px;
+    height: 3px;
+    background: #50535b;
+}
+
+/* Clean event rows */
+#screen-profile #profileComplianceRoot .event-item-icon {
+    display: none !important;
+}
+
+#screen-profile #profileComplianceRoot .event-item-status {
+    color: #94a3b8 !important;
+}
+
+#screen-profile #profileComplianceRoot .event-item-days-chip {
+    color: #65cba6 !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+#screen-profile #profileComplianceRoot .event-item-days-chip.pill-counter-warn {
+    color: #efad65 !important;
+}
+
+#screen-profile #profileComplianceRoot .event-item-days-chip.pill-counter-danger {
+    color: #f87171 !important;
+}
+
+/* Monochrome compliance icons */
+#screen-profile #profileComplianceRoot .event-item-icon {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 26px !important;
+    height: 26px !important;
+    flex: 0 0 26px !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    color: #8b94a3 !important;
+}
+
+
+
+
+/* Compact event management */
+
+#profilePlanSettingsSheet [hidden] {
+    display: none !important;
+}
+
+#profilePlanSettingsSheet .plan-settings-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+#profilePlanSettingsSheet .plan-settings-title {
+    flex: 1;
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+#profilePlanSettingsSheet .profile-plan-settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+#profilePlanSettingsSheet .profile-plan-settings-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    margin: 0;
+    border: 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+#profilePlanSettingsSheet .profile-plan-settings-row__main {
+    flex: 1;
+    min-width: 0;
+}
+
+#profilePlanSettingsSheet .profile-plan-settings-row__text {
+    font-size: 13px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+#profilePlanSettingsSheet .settings-event-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    flex: 0 0 26px;
+    color: #8b94a3;
+    background: transparent;
+    border: 0;
+}
+
+#profilePlanSettingsSheet .plan-new-event-btn {
+    width: 100%;
+    padding: 15px 0 5px;
+    border: 0;
+    background: transparent;
+    color: #34d399;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#profilePlanSettingsSheet .plan-settings-back {
+    width: 26px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #94a3b8;
+}
+
+#profilePlanSettingsSheet .plan-settings-back svg {
+    width: 24px;
+    height: 24px;
+}
+
+#profilePlanSettingsSheet .plan-create-row {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 46%;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+    font-size: 13px;
+    color: #c4c9d2;
+}
+
+#profilePlanSettingsSheet .plan-settings-input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+#profilePlanSettingsSheet #planCustomAddBtn {
+    margin-top: 16px;
+    width: 100%;
+}
+
+#profilePlanSettingsSheet .plan-settings-error:empty {
+    display: none;
+}
+
+/* Use real SVG icons instead of CSS-generated images */
+
+#screen-profile #profileComplianceRoot .event-item-icon svg {
+    display: block !important;
+}
+
+#screen-profile #profileComplianceRoot .event-item-icon::before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Horizontal compliance cards */
+#screen-profile #profileComplianceRoot {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    scrollbar-color: #555b66 transparent;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+}
+
+#screen-profile #profileComplianceRoot .profile-event-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 26px auto 24px auto;
+    align-content: start;
+    align-items: center;
+    flex: 0 0 calc((100% - 16px) / 3);
+    width: calc((100% - 16px) / 3);
+    min-width: 0;
+    min-height: 126px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    gap: 5px;
+    background: #1e2027;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 12px;
+    box-shadow: none;
+    text-align: left;
+    scroll-snap-align: start;
+}
+
+#screen-profile #profileComplianceRoot .profile-event-item:hover {
+    background: #24262e;
+}
+
+#screen-profile #profileComplianceRoot .event-item-icon {
+    grid-row: 1;
+    justify-self: start;
+}
+
+#screen-profile #profileComplianceRoot .event-item-text {
+    display: contents;
+}
+
+#screen-profile #profileComplianceRoot .event-item-title {
+    grid-row: 2;
+    min-width: 0;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+#screen-profile #profileComplianceRoot .event-item-aside {
+    grid-row: 3;
+    margin: 0;
+    max-width: 100%;
+    justify-content: flex-start;
+}
+
+#screen-profile #profileComplianceRoot .event-item-days-chip {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.2;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#screen-profile #profileComplianceRoot .event-item-status {
+    grid-row: 4;
+    margin: 0;
+    font-size: 10px;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Compliance carousel overflow */
+#screen-profile #profileComplianceRoot > .profile-event-item {
+    flex: 0 0 calc((100% - 16px) / 3);
+    width: calc((100% - 16px) / 3);
+    scroll-snap-align: start;
+}
+
+#screen-profile #profileComplianceRoot:has(> .profile-event-item:nth-child(4)) > .profile-event-item {
+    flex-basis: 36%;
+    width: 36%;
+}
+
+
+
+/* Inset compliance panel */
+
+#screen-profile .profile-unified-card .events-card {
+    background: #111217;
+    border: 0;
+    border-radius: 14px;
+    padding: 8px;
+    box-sizing: border-box;
+    box-shadow: none;
+}
+
+#screen-profile #profileEventsCollapsible {
+    max-height: none;
+    opacity: 1;
+    pointer-events: auto;
+    transition: none;
+}
+
+#screen-profile #profileComplianceRoot {
+    padding: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+#screen-profile #profileComplianceRoot::-webkit-scrollbar {
+    display: none;
+}
+
+#screen-profile #profileComplianceRoot .profile-event-item {
+    background: #202128;
+    border: 1px solid #30323a;
+    border-radius: 12px;
+}
+
+#screen-profile #profileComplianceRoot .profile-event-item:hover {
+    background: #262830;
+}
+
+#screen-profile #profileEventsScrollIndicator {
+    position: relative;
+    width: 64px;
+    height: 3px;
+    margin: 10px auto 2px;
+    background: #292c34;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+#screen-profile #profileEventsScrollIndicator[hidden] {
+    display: none !important;
+}
+
+#screen-profile .profile-events-scroll-thumb {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #626975;
+    border-radius: 999px;
+}
+
+#screen-profile .profile-unified-card .profile-bottom-actions {
+    margin: 8px 0 0;
+    padding: 0;
+}
+
+#screen-profile #profileAddEventBtn {
+    width: 100%;
+    height: 40px;
+    min-height: 40px;
+    background: #1c1e25;
+    border: 1px solid #2c2f38;
+    border-radius: 10px;
+    color: #a5adba;
+    box-shadow: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#screen-profile #profileAddEventBtn:hover {
+    background: #25272f;
+}

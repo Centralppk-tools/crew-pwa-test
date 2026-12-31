@@ -20,7 +20,7 @@
 
     function normalizeSlashBackslashes(text) {
         // Встречаются опечатки вида 7001\7002-7019\7020
-        return String(text || '').replace(/(\d{4})\\(\d{4})/g, '$1/$2');
+        return String(text || '').replace(/(?<=\d)\\(?=\d)/g, '/');
     }
 
     /**
@@ -153,7 +153,7 @@
         );
         if (/пасс/i.test(lower)) {
             masked = masked.replace(
-                /(^|[\s,(.;])с\s+п\.?\s*№?\s*(\d{4})(?!\d)/gi,
+                /(^|[\s,(.;])(?:с\s+)?п\.?\s*№?\s*(\d{4})(?!\d)/gi,
                 '$1__REF_PASS_$2__'
             );
         }
@@ -215,7 +215,24 @@
 
         const actLower = restored.toLowerCase();
         const consist = extractConsistLabel(restored);
-        const station = extractStationLabel(restored);
+        const passengerDestination = restored.match(
+            /(?:^|\s)пасс(?:ажиром)?\.?\s+до\s+(?:ст\.?\s+)?(.+?)(?=\s+п\.?\s*\d{4}|\s+состав\s|$)/i
+        )?.[1]?.trim();
+        const station = passengerDestination || extractStationLabel(restored);
+        const boundary = restored.match(/^(до|из)\s+(?:ст\.?\s+)?([а-яёa-z][а-яёa-z0-9.\-\s]*)$/i);
+        if (boundary && !/^(?:депо|парка|отстоя|тупиков)$/i.test(boundary[2])) {
+            return {
+                kind: 'work-boundary',
+                side: boundary[1].toLowerCase() === 'до' ? 'end' : 'start',
+                station: boundary[2]
+                    .replace(/\s+на\s+тех(?:ническую)?\.?\s+стоянку\s*$/i, '')
+                    .trim()
+                    .replace(/^Павловского Посада$/i, 'Павловский Посад'),
+                label: restored,
+                raw: restored,
+                weekdayHint,
+            };
+        }
         const primaryRef = refTrains.length ? refTrains[0].train : '';
 
         let kind = 'note';
@@ -249,7 +266,7 @@
         } else if (/пасс/i.test(actLower)) {
             kind = 'passenger';
             const inDepot = /в\s+депо/i.test(actLower) ? ' в депо' : '';
-            const stText = station
+            const stText = passengerDestination ? `до ${passengerDestination}` : station
                 ? (/[А-ЯЁа-яё]{3,}/.test(station) && !/^(Мкур|НИ|КЛ|АП)$/.test(station) ? `до ст. ${station}` : `в ${station}`)
                 : '';
             const consistSuffix = consist ? ` · состав ${consist}` : '';
@@ -279,6 +296,7 @@
         };
         if (consist) step.consist = consist;
         if (station) step.station = station;
+        if (kind === 'passenger' && passengerDestination) step.destination = passengerDestination;
         if (primaryRef) step.refTrain = primaryRef;
         if (refTrains.length > 1) step.refTrains = refTrains.map((r) => r.train);
         if (weekdayHint) step.weekdayHint = weekdayHint;

@@ -117,10 +117,6 @@
             ? raw
             : rel;
         const urls = [];
-        if (isLocalDevHost()) {
-            const local = localRel.startsWith('./') || localRel.startsWith('/') ? localRel : `./${localRel}`;
-            urls.push(local);
-        }
         const crewUrl = crewDataUrlForRel(rel);
         if (crewUrl) urls.push(crewUrl);
         if (useDirectS3() && !useCrewDataMirror()) {

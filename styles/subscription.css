@@ -210,6 +210,21 @@
     box-sizing: border-box;
 }
 
+@media (prefers-color-scheme: light) {
+    #mkedTrialWelcome .sub-modal {
+        background: #fff;
+        border-color: rgba(10, 16, 24, 0.12);
+    }
+
+    #mkedTrialWelcome .sub-modal__title {
+        color: #0a1018;
+    }
+
+    #mkedTrialWelcome .sub-modal__text {
+        color: #374151;
+    }
+}
+
 .sub-modal--plan {
     padding-top: 14px;
 }

@@ -1,0 +1,2289 @@
+{
+  "depotId": "mned",
+  "depot_brakes": {
+    "depot": "mned",
+    "source": "МЦД-4 · Горьковское и Киевское направления",
+    "departures": [
+      {
+        "from": "Москва-Курская",
+        "to": "Нижегородская",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "2 км 2-5 пк",
+          "speedKmh": "40-60",
+          "sourceId": 1,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Серп и Молот",
+          "speedKmh": "40-80",
+          "sourceId": 2,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Нижегородская",
+        "to": "Кусково",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "7 км пк 4-5",
+          "speedKmh": "40-60",
+          "sourceId": 3,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "7 км пк 9-10",
+          "speedKmh": "40-80",
+          "sourceId": 4,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Железнодорожная",
+        "to": "Купавна",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "26 км 4-7 пк",
+          "speedKmh": "40-60",
+          "sourceId": 5,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Черное",
+          "speedKmh": "40-80",
+          "sourceId": 6,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Кусково",
+        "to": "Балашиха",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "11 км 2-4 пк",
+          "speedKmh": "40-60",
+          "sourceId": 9,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "11 км 8-10 пк",
+          "speedKmh": "40-80",
+          "sourceId": 10,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        },
+        "requireOnRoute": "Балашиха"
+      },
+      {
+        "from": "Ногинск",
+        "to": "Захарово",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "16 км 2-5 пк",
+          "speedKmh": "35-40",
+          "sourceId": 11,
+          "sourcePage": 1,
+          "speedText": "35–40 км/ч"
+        },
+        "ept": {
+          "location": "После ПТ",
+          "speedKmh": "35-40",
+          "sourceId": 12,
+          "sourcePage": 1,
+          "speedText": "35–40 км/ч"
+        }
+      },
+      {
+        "from": "Фрязево",
+        "to": "Павловский Посад",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "pt": {
+          "location": "55 км 5-6 пк",
+          "speedKmh": "40-60",
+          "sourceId": 13,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "56 км 1-2 пк; 56 км 5-6 пк",
+          "speedKmh": "40-80",
+          "sourceId": 14,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        },
+        "requireOnRoute": "Павловский Посад"
+      },
+      {
+        "from": "Владимир",
+        "to": "Юрьевец",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "190 км 3-1 пк",
+          "speedKmh": "40-60",
+          "sourceId": 15,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. ст. Юрьевец",
+          "speedKmh": "40-80",
+          "sourceId": 16,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Петушки",
+        "to": "Покров",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "124 км 5-3 пк",
+          "speedKmh": "40-60",
+          "sourceId": 17,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Леоново",
+          "speedKmh": "40-80",
+          "sourceId": 18,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Крутое",
+        "to": "Орехово-Зуево",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "91 км 10-8 пк",
+          "speedKmh": "40-60",
+          "sourceId": 19,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "91 км 5-3 пк",
+          "speedKmh": "40-80",
+          "sourceId": 20,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Электрогорск",
+        "to": "Павловский Посад",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "15 км 6-3 пк",
+          "speedKmh": "40-60",
+          "sourceId": 21,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. 14КМ",
+          "speedKmh": "40-80",
+          "sourceId": 22,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Захарово",
+        "to": "Электросталь",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "9 км 10-8 пк",
+          "speedKmh": "40-60",
+          "sourceId": 23,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Машиностроитель",
+          "speedKmh": "40-80",
+          "sourceId": 24,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Ногинск",
+        "to": "Электросталь",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "9 км 10-8 пк",
+          "speedKmh": "40-60",
+          "sourceId": 23,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Машиностроитель",
+          "speedKmh": "40-80",
+          "sourceId": 24,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Фрязево",
+        "to": "Храпуново",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "53 км 4-3 пк",
+          "speedKmh": "40-60",
+          "sourceId": 25,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Есино",
+          "speedKmh": "40-80",
+          "sourceId": 26,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Железнодорожная",
+        "to": "Реутов",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "23 км 8-4 пк",
+          "speedKmh": "40-60",
+          "sourceId": 27,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Кучино",
+          "speedKmh": "40-80",
+          "sourceId": 28,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Балашиха",
+        "to": "Стройка",
+        "direction": "Горьковский ход",
+        "parity": "нечёт",
+        "pt": {
+          "location": "11 км 3-1 пк",
+          "speedKmh": "40-60",
+          "sourceId": 29,
+          "sourcePage": 1,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После пробы ПТ до пл. Горенки",
+          "speedKmh": "40-80",
+          "sourceId": 30,
+          "sourcePage": 1,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Москва-Киевская",
+        "to": "Москва-Сортировочная",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "2 км 4-10 пк",
+          "speedKmh": "40-60",
+          "sourceId": 35,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "4 км 2-7 пк",
+          "speedKmh": "40-80",
+          "sourceId": 36,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        },
+        "via": "Поклонная"
+      },
+      {
+        "from": "Солнечная",
+        "to": "Внуково",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "19 км 1-5 пк",
+          "speedKmh": "40-60",
+          "sourceId": 37,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "21 км 1-5 пк",
+          "speedKmh": "40-80",
+          "sourceId": 38,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Аэропорт Внуково",
+        "to": "Терминал-Внуково",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "5 км 4-8 пк",
+          "speedKmh": "40-60",
+          "sourceId": 39,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        }
+      },
+      {
+        "from": "Лесной Городок",
+        "to": "Толстопальцево",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "29 км 4-9 пк",
+          "speedKmh": "40-60",
+          "sourceId": 40,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "31 км 5-9 пк",
+          "speedKmh": "40-80",
+          "sourceId": 41,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Апрелевка",
+        "to": "Селятино",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "43 км 2-6 пк",
+          "speedKmh": "40-60",
+          "sourceId": 42,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "44 км 1-5 пк",
+          "speedKmh": "40-80",
+          "sourceId": 43,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Бекасово-1",
+        "to": "Нара",
+        "direction": "Киевское направление",
+        "parity": "нечёт",
+        "pt": {
+          "location": "63 км 2-4 пк",
+          "speedKmh": "40-60",
+          "sourceId": 44,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "64 км 2-5 пк",
+          "speedKmh": "40-80",
+          "sourceId": 45,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Апрелевка",
+        "to": "Крёкшино",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "40 км 7-4 пк",
+          "speedKmh": "40-60",
+          "sourceId": 46,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "40 км 4-1 пк",
+          "speedKmh": "40-80",
+          "sourceId": 47,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Аэропорт Внуково",
+        "to": "Лесной Городок",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "4 км 8-4 пк",
+          "speedKmh": "40-60",
+          "sourceId": 48,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "3 км 8-4 пк",
+          "speedKmh": "40-80",
+          "sourceId": 49,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Терминал-Внуково",
+        "to": "Аэропорт Внуково",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "6 км 8-6 пк",
+          "speedKmh": "40-60",
+          "sourceId": 50,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "5 км 8-6 пк",
+          "speedKmh": "40-60",
+          "sourceId": 51,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        }
+      },
+      {
+        "from": "Лесной Городок",
+        "to": "Внуково",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "27 км 3 пк - 27 км 1 пк",
+          "speedKmh": "30-40",
+          "sourceId": 52,
+          "sourcePage": 2,
+          "speedText": "30–40 км/ч"
+        },
+        "ept": {
+          "location": "24 км 9-6 пк",
+          "speedKmh": "40-80",
+          "sourceId": 53,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      },
+      {
+        "from": "Новопеределкино",
+        "to": "Солнечная",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "2 км 7-5 пк",
+          "speedKmh": "30-40",
+          "sourceId": 54,
+          "sourcePage": 2,
+          "speedText": "30–40 км/ч"
+        },
+        "ept": {
+          "location": "1 км 10-7 пк",
+          "speedKmh": "30-40",
+          "sourceId": 55,
+          "sourcePage": 2,
+          "speedText": "30–40 км/ч"
+        }
+      },
+      {
+        "from": "Солнечная",
+        "to": "Очаково-1",
+        "direction": "Киевское направление",
+        "parity": "чёт",
+        "pt": {
+          "location": "15 км 5-1 пк",
+          "speedKmh": "40-60",
+          "sourceId": 56,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "14 км 4-2 пк",
+          "speedKmh": "40-80",
+          "sourceId": 57,
+          "sourcePage": 2,
+          "speedText": "40–80 км/ч"
+        }
+      }
+    ],
+    "terminalArrivals": [
+      {
+        "station": "Балашиха",
+        "pt": {
+          "location": "9 км пк 1 по 9 пк",
+          "speedKmh": "Уст.",
+          "sourceId": 31,
+          "sourcePage": 1,
+          "speedText": "Уст."
+        }
+      },
+      {
+        "station": "Москва-Курская",
+        "pt": {
+          "location": "5 км 4 пк - 4 км 4 пк",
+          "speedKmh": "Уст.",
+          "sourceId": 32,
+          "sourcePage": 1,
+          "speedText": "Уст."
+        }
+      },
+      {
+        "station": "Электрогорск",
+        "pt": {
+          "location": "13 км 5-10 пк",
+          "speedKmh": "Уст.",
+          "sourceId": 33,
+          "sourcePage": 1,
+          "speedText": "Уст."
+        },
+        "via": "Павловский Посад"
+      },
+      {
+        "station": "Ногинск",
+        "pt": {
+          "location": "13 км 5-10 пк",
+          "speedKmh": "Уст.",
+          "sourceId": 34,
+          "sourcePage": 1,
+          "speedText": "Уст."
+        },
+        "via": "Фрязево"
+      },
+      {
+        "station": "Москва-Киевская",
+        "pt": {
+          "location": "5 км 4-1 пк",
+          "speedKmh": "40-60",
+          "sourceId": 58,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        }
+      },
+      {
+        "station": "Калуга-1",
+        "pt": {
+          "location": "159 км 6-10 пк",
+          "speedKmh": "40-60",
+          "sourceId": 59,
+          "sourcePage": 2,
+          "speedText": "40–60 км/ч"
+        }
+      }
+    ],
+    "directionalDepartures": [
+      {
+        "label": "На Балашиху",
+        "direction": "Горьковский ход",
+        "parity": "чёт",
+        "to": "Балашиха",
+        "via": "Стройка",
+        "pt": {
+          "location": "6 км, пк 4–5",
+          "sourceId": 7,
+          "sourcePage": 1,
+          "speedKmh": "40-60",
+          "speedText": "40–60 км/ч"
+        },
+        "ept": {
+          "location": "После ПТ до платформы Стройка",
+          "sourceId": 8,
+          "sourcePage": 1,
+          "speedKmh": "40-80",
+          "speedText": "40–80 км/ч"
+        }
+      }
+    ],
+    "sourceSha256": "34bca43fe2b36e714234feabb911a9471ff58befa283aa3da201845cdc07665e"
+  },
+  "brakes": {
+    "from_moscow": [],
+    "to_moscow": [],
+    "dead_ends": []
+  },
+  "stations_path": [
+    {
+      "station": "Поклонная",
+      "kind": "station",
+      "code": "2001034",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Минская",
+      "kind": "station",
+      "code": "2001175",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Матвеевское",
+      "kind": "halt",
+      "code": "2000105",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Аминьевская",
+      "kind": "halt",
+      "code": "2001145",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Очаково-1",
+      "kind": "station",
+      "code": "2000215",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Мещерская",
+      "kind": "halt",
+      "code": "2000690",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Солнечная",
+      "kind": "station",
+      "code": "2000315",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Переделкино",
+      "kind": "halt",
+      "code": "2001795",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Мичуринец",
+      "kind": "halt",
+      "code": "2001143",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Внуково",
+      "kind": "station",
+      "code": "2002950",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Лесной Городок",
+      "kind": "station",
+      "code": "2000730",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Толстопальцево",
+      "kind": "halt",
+      "code": "2000036",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Кокошкино",
+      "kind": "station",
+      "code": "2000525",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Санино",
+      "kind": "halt",
+      "code": "2001681",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Крёкшино",
+      "kind": "station",
+      "code": "2002088",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Победа",
+      "kind": "halt",
+      "code": "2001119",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Апрелевка",
+      "kind": "station",
+      "code": "2000440",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Кутузовская",
+      "kind": "station",
+      "code": "2001222",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва-Сити МЦД-4",
+      "kind": "station",
+      "code": "2001217",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Беговая",
+      "kind": "halt",
+      "code": "2001060",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва Белорусская",
+      "kind": "station",
+      "code": "2000006",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Савеловская D4",
+      "kind": "halt",
+      "code": "2000744",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Марьина Роща",
+      "kind": "halt",
+      "code": "2001196",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Рижская",
+      "kind": "halt",
+      "code": "2000605",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Пл. Трёх Вокзалов",
+      "kind": "station",
+      "code": "2001210",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Москва Курская",
+      "kind": "station",
+      "code": "2000001",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Серп и Молот",
+      "kind": "halt",
+      "code": "2001230",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Нижегородская",
+      "kind": "station",
+      "code": "2001280",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Чухлинка",
+      "kind": "halt",
+      "code": "2001310",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Кусково",
+      "kind": "halt",
+      "code": "2001066",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Новогиреево",
+      "kind": "halt",
+      "code": "2001150",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Реутов",
+      "kind": "station",
+      "code": "2001036",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk",
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Никольское",
+      "kind": "halt",
+      "code": "2000515",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Салтыковская",
+      "kind": "halt",
+      "code": "2001370",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Кучино",
+      "kind": "halt",
+      "code": "2001190",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ольгино",
+      "kind": "halt",
+      "code": "2001185",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Железнодорожная",
+      "kind": "station",
+      "code": "2001070",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Черное",
+      "kind": "halt",
+      "code": "2000640",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Заря",
+      "kind": "halt",
+      "code": "2002000",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Купавна",
+      "kind": "station",
+      "code": "2000530",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Вишняково",
+      "kind": "halt",
+      "code": "2000107",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Электроугли",
+      "kind": "station",
+      "code": "2001325",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Посёлок Воровского",
+      "kind": "halt",
+      "code": "2001006",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Храпуново",
+      "kind": "station",
+      "code": "2001845",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Есино",
+      "kind": "halt",
+      "code": "2001212",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Фрязево",
+      "kind": "station",
+      "code": "2001076",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_zakharovo",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Казанское",
+      "kind": "halt",
+      "code": "2001211",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Вохна",
+      "kind": "halt",
+      "code": "2001047",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Павловский Посад",
+      "kind": "station",
+      "code": "2001330",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir",
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Назарьево",
+      "kind": "halt",
+      "code": "2001177",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Дрезна",
+      "kind": "halt",
+      "code": "2001900",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Кабаново",
+      "kind": "halt",
+      "code": "2000033",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 87 км",
+      "kind": "halt",
+      "code": "2002001",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Орехово-Зуево",
+      "kind": "station",
+      "code": "2000912",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Крутое",
+      "kind": "station",
+      "code": "2001925",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Воиново",
+      "kind": "halt",
+      "code": "2001147",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Усад",
+      "kind": "halt",
+      "code": "2000018",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Глубоково",
+      "kind": "halt",
+      "code": "2001229",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Покров",
+      "kind": "halt",
+      "code": "2001038",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Новое Перепечино",
+      "kind": "halt",
+      "code": "2000719",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Омутище",
+      "kind": "halt",
+      "code": "2001247",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Леоново",
+      "kind": "halt",
+      "code": "2001268",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Петушки",
+      "kind": "station",
+      "code": "2060336",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Костерево",
+      "kind": "halt",
+      "code": "2060337",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Болдино",
+      "kind": "halt",
+      "code": "2060338",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Сушнево",
+      "kind": "halt",
+      "code": "2061489",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Ундол",
+      "kind": "halt",
+      "code": "2060339",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Угор",
+      "kind": "halt",
+      "code": "2060794",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Колокша",
+      "kind": "halt",
+      "code": "2060341",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Юрьевец",
+      "kind": "halt",
+      "code": "2060342",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Владимир",
+      "kind": "station",
+      "code": "2060340",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_vladimir"
+      ]
+    },
+    {
+      "station": "Металлург",
+      "kind": "halt",
+      "code": "2001132",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Электросталь",
+      "kind": "halt",
+      "code": "2000450",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Машиностроитель",
+      "kind": "halt",
+      "code": "2000660",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Ногинск",
+      "kind": "station",
+      "code": "2001415",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Захарово",
+      "kind": "station",
+      "code": "2001121",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_zakharovo"
+      ]
+    },
+    {
+      "station": "Ленская",
+      "kind": "halt",
+      "code": "2002094",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ковригино",
+      "kind": "halt",
+      "code": "2000317",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Ост.Пункт 14 км",
+      "kind": "halt",
+      "code": "2001338",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Электрогорск",
+      "kind": "station",
+      "code": "2000011",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_electrogorsk"
+      ]
+    },
+    {
+      "station": "Стройка",
+      "kind": "halt",
+      "code": "2000169",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Горенки",
+      "kind": "halt",
+      "code": "2001059",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    },
+    {
+      "station": "Балашиха",
+      "kind": "station",
+      "code": "2001940",
+      "km": null,
+      "piket": null,
+      "sections": [
+        "mcd4_balashikha"
+      ]
+    }
+  ],
+  "routes": [],
+  "route_reference": {
+    "mcd4_vladimir": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Казанское",
+        "Вохна",
+        "Павловский Посад",
+        "Назарьево",
+        "Дрезна",
+        "Кабаново",
+        "Ост.Пункт 87 км",
+        "Орехово-Зуево",
+        "Крутое",
+        "Воиново",
+        "Усад",
+        "Глубоково",
+        "Покров",
+        "Новое Перепечино",
+        "Омутище",
+        "Леоново",
+        "Петушки",
+        "Костерево",
+        "Болдино",
+        "Сушнево",
+        "Ундол",
+        "Угор",
+        "Колокша",
+        "Юрьевец",
+        "Владимир"
+      ],
+      "to_moscow": [
+        "Владимир",
+        "Юрьевец",
+        "Колокша",
+        "Угор",
+        "Ундол",
+        "Сушнево",
+        "Болдино",
+        "Костерево",
+        "Петушки",
+        "Леоново",
+        "Омутище",
+        "Новое Перепечино",
+        "Покров",
+        "Глубоково",
+        "Усад",
+        "Воиново",
+        "Крутое",
+        "Орехово-Зуево",
+        "Ост.Пункт 87 км",
+        "Кабаново",
+        "Дрезна",
+        "Назарьево",
+        "Павловский Посад",
+        "Вохна",
+        "Казанское",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_zakharovo": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Металлург",
+        "Электросталь",
+        "Машиностроитель",
+        "Ногинск",
+        "Захарово"
+      ],
+      "to_moscow": [
+        "Захарово",
+        "Ногинск",
+        "Машиностроитель",
+        "Электросталь",
+        "Металлург",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_electrogorsk": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Никольское",
+        "Салтыковская",
+        "Кучино",
+        "Ольгино",
+        "Железнодорожная",
+        "Черное",
+        "Заря",
+        "Купавна",
+        "Вишняково",
+        "Электроугли",
+        "Посёлок Воровского",
+        "Храпуново",
+        "Есино",
+        "Фрязево",
+        "Казанское",
+        "Вохна",
+        "Павловский Посад",
+        "Ленская",
+        "Ковригино",
+        "Ост.Пункт 14 км",
+        "Электрогорск"
+      ],
+      "to_moscow": [
+        "Электрогорск",
+        "Ост.Пункт 14 км",
+        "Ковригино",
+        "Ленская",
+        "Павловский Посад",
+        "Вохна",
+        "Казанское",
+        "Фрязево",
+        "Есино",
+        "Храпуново",
+        "Посёлок Воровского",
+        "Электроугли",
+        "Вишняково",
+        "Купавна",
+        "Заря",
+        "Черное",
+        "Железнодорожная",
+        "Ольгино",
+        "Кучино",
+        "Салтыковская",
+        "Никольское",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    },
+    "mcd4_balashikha": {
+      "from_moscow": [
+        "Апрелевка",
+        "Победа",
+        "Крёкшино",
+        "Санино",
+        "Кокошкино",
+        "Толстопальцево",
+        "Лесной Городок",
+        "Внуково",
+        "Мичуринец",
+        "Переделкино",
+        "Солнечная",
+        "Мещерская",
+        "Очаково-1",
+        "Аминьевская",
+        "Матвеевское",
+        "Минская",
+        "Поклонная",
+        "Кутузовская",
+        "Москва-Сити МЦД-4",
+        "Беговая",
+        "Москва Белорусская",
+        "Савеловская D4",
+        "Марьина Роща",
+        "Рижская",
+        "Пл. Трёх Вокзалов",
+        "Москва Курская",
+        "Серп и Молот",
+        "Нижегородская",
+        "Чухлинка",
+        "Кусково",
+        "Новогиреево",
+        "Реутов",
+        "Стройка",
+        "Горенки",
+        "Балашиха"
+      ],
+      "to_moscow": [
+        "Балашиха",
+        "Горенки",
+        "Стройка",
+        "Реутов",
+        "Новогиреево",
+        "Кусково",
+        "Чухлинка",
+        "Нижегородская",
+        "Серп и Молот",
+        "Москва Курская",
+        "Пл. Трёх Вокзалов",
+        "Рижская",
+        "Марьина Роща",
+        "Савеловская D4",
+        "Москва Белорусская",
+        "Беговая",
+        "Москва-Сити МЦД-4",
+        "Кутузовская",
+        "Поклонная",
+        "Минская",
+        "Матвеевское",
+        "Аминьевская",
+        "Очаково-1",
+        "Мещерская",
+        "Солнечная",
+        "Переделкино",
+        "Мичуринец",
+        "Внуково",
+        "Лесной Городок",
+        "Толстопальцево",
+        "Кокошкино",
+        "Санино",
+        "Крёкшино",
+        "Победа",
+        "Апрелевка"
+      ]
+    }
+  },
+  "line_sections": {
+    "version": 1,
+    "updatedAt": "2026-12-02",
+    "description": "Общие участки МЦД-4 и Горьковского направления для МНЭД",
+    "origin": {
+      "title": "Москва Киевская",
+      "yandexCode": "s2000007"
+    },
+    "sections": [
+      {
+        "id": "mcd4_vladimir",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Владимир",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Казанское",
+          "Вохна",
+          "Павловский Посад",
+          "Назарьево",
+          "Дрезна",
+          "Кабаново",
+          "Ост.Пункт 87 км",
+          "Орехово-Зуево",
+          "Крутое",
+          "Воиново",
+          "Усад",
+          "Глубоково",
+          "Покров",
+          "Новое Перепечино",
+          "Омутище",
+          "Леоново",
+          "Петушки",
+          "Костерево",
+          "Болдино",
+          "Сушнево",
+          "Ундол",
+          "Угор",
+          "Колокша",
+          "Юрьевец",
+          "Владимир"
+        ]
+      },
+      {
+        "id": "mcd4_zakharovo",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Захарово",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Металлург",
+          "Электросталь",
+          "Машиностроитель",
+          "Ногинск",
+          "Захарово"
+        ]
+      },
+      {
+        "id": "mcd4_electrogorsk",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Электрогорск",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Никольское",
+          "Салтыковская",
+          "Кучино",
+          "Ольгино",
+          "Железнодорожная",
+          "Черное",
+          "Заря",
+          "Купавна",
+          "Вишняково",
+          "Электроугли",
+          "Посёлок Воровского",
+          "Храпуново",
+          "Есино",
+          "Фрязево",
+          "Казанское",
+          "Вохна",
+          "Павловский Посад",
+          "Ленская",
+          "Ковригино",
+          "Ост.Пункт 14 км",
+          "Электрогорск"
+        ]
+      },
+      {
+        "id": "mcd4_balashikha",
+        "title": "МЦД-4: Апрелевка — Железнодорожная — Балашиха",
+        "from_moscow": [
+          "Апрелевка",
+          "Победа",
+          "Крёкшино",
+          "Санино",
+          "Кокошкино",
+          "Толстопальцево",
+          "Лесной Городок",
+          "Внуково",
+          "Мичуринец",
+          "Переделкино",
+          "Солнечная",
+          "Мещерская",
+          "Очаково-1",
+          "Аминьевская",
+          "Матвеевское",
+          "Минская",
+          "Поклонная",
+          "Кутузовская",
+          "Москва-Сити МЦД-4",
+          "Беговая",
+          "Москва Белорусская",
+          "Савеловская D4",
+          "Марьина Роща",
+          "Рижская",
+          "Пл. Трёх Вокзалов",
+          "Москва Курская",
+          "Серп и Молот",
+          "Нижегородская",
+          "Чухлинка",
+          "Кусково",
+          "Новогиреево",
+          "Реутов",
+          "Стройка",
+          "Горенки",
+          "Балашиха"
+        ]
+      }
+    ]
+  }
+}

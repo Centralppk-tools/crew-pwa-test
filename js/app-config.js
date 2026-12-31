@@ -1,7 +1,7 @@
-window.APP_BUILD_ID = '6.1.12';
+window.APP_BUILD_ID = '6.2.9-b1798726960389-d34563a0';
 
 window.APP_CONFIG = {
-    APP_BUILD_ID: '6.1.12',
+    APP_BUILD_ID: '6.2.9-b1798726960389-d34563a0',
     yandexProxy: '',
     yandexClientToken: '',
     webPushVapidPublicKey: 'BAPWYGUxo-sOl6osknXeMQy3J7YEutFIey-S9fNc1fFgMa7CSe-waVrXeFLVDv4uvbErUDYaRVjDxZ9GDeRvH8o',
@@ -25,6 +25,16 @@ window.APP_CONFIG = {
     }
 };
 
+if ((window.location.protocol === 'http:' && ['127.0.0.1', 'localhost'].includes(window.location.hostname)) || window.location.hostname === 'test-6111.digipom.ru' || window.DIGIPOM_RUNTIME?.environment === 'TEST') {
+    window.APP_CONFIG.crewApi.baseUrl = window.location.origin;
+    Object.assign(window.APP_CONFIG, {
+        cloudtipsLayoutId: '',
+        cloudtipsPaymentUrl: '',
+        cloudtipsFeeApiUrl: '',
+        webPushVapidPublicKey: ''
+    });
+}
+
 window.daYandexProxyBase = function daYandexProxyBase() {
     return '';
 };
@@ -36,3 +46,9 @@ window.daBuildProxyFetchInit = function daBuildProxyFetchInit(init = {}) {
 window.daIsYandexProxyUrl = function daIsYandexProxyUrl() {
     return false;
 };
+
+// digipom-runtime/v1
+if (window.DIGIPOM_RUNTIME?.environment === "TEST") {
+    window.APP_CONFIG.crewApi = { ...window.APP_CONFIG.crewApi, baseUrl: window.location.origin };
+    Object.assign(window.APP_CONFIG, { cloudtipsLayoutId: "", cloudtipsPaymentUrl: "", cloudtipsFeeApiUrl: "", webPushVapidPublicKey: "" });
+}

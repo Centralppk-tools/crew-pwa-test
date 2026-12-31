@@ -15,14 +15,6 @@
         return Boolean(s3Base()) && cfg().useDirectS3 === true;
     }
 
-    function isLocalDevHost() {
-        if (typeof global.AppDataSource?.isLocalDevHost === 'function') {
-            return global.AppDataSource.isLocalDevHost();
-        }
-        const host = String(global.location?.hostname || '');
-        return host === '127.0.0.1' || host === 'localhost';
-    }
-
     function apiBaseUrl() {
         return String(cfg().apiBaseUrl || '').trim().replace(/\/$/, '');
     }
@@ -33,7 +25,7 @@
     }
 
     function stopsBundleStorageEnabled() {
-        return remoteStorageEnabled() || isLocalDevHost() || Boolean(apiBaseUrl());
+        return remoteStorageEnabled() || Boolean(apiBaseUrl());
     }
 
     const dayStopsCache = Object.create(null);
@@ -130,6 +122,10 @@
     }
 
     function depotDataPath(relPath) {
+        if (["mned", "mcd4"].includes(activeDepotId())) {
+            const clean = String(relPath || "").replace(/^\.?\//, "").replace(/^data\//, "");
+            return `data/depots/mked/${clean}`;
+        }
         if (typeof global.AppDataSource?.depotRelPath === 'function') {
             return global.AppDataSource.depotRelPath(relPath);
         }
@@ -151,7 +147,7 @@
         const user = auth?.getStoredUser?.();
         if (user && auth?.profileMatchesSession?.(user) === false) return 'incomplete';
         if (user?.access_allowed === false || user?.needs_card_bind === true) return 'denied';
-        if (!isLocalDevHost() && !useDirectS3()
+        if (!useDirectS3()
             && (!scheduleOwner(user) || user?.access_allowed !== true)) return 'incomplete';
         return global.DaSubscription?.needsSubscriptionBlock?.() ? 'denied' : 'ready';
     }
@@ -403,36 +399,23 @@
         return indexes.some((index) => index && typeof index === 'object' && !Array.isArray(index));
     }
 
-    function fallbackTrainNumber(number) {
-        // В наряде МКЭД рейс Калуга-1 — Москва указан как 6112, в ЦППК — как 6111.
-        return activeDepotId() === 'mked' && normalizeTrainKey(number) === '6112' ? '6111' : '';
+    function matchesTrainNumber(request, actual) {
+        const wanted = normalizeTrainKey(request);
+        const found = normalizeTrainKey(actual);
+        if (!wanted || !found) return false;
+        if (!wanted.includes('/')) return found.split('/').includes(wanted);
+        return trainNumberCandidates(wanted).includes(found);
     }
 
     function trainNumberCandidates(number) {
-        const raw = String(number || '').trim();
-        const normalized = normalizeTrainKey(raw);
-        const list = [];
-        if (normalized && normalized.includes('/')) {
-            list.push(normalized);
-        }
-        const parts = extractUniqueTrainPartNumbers(raw);
-        parts.forEach((p) => {
-            if (!list.includes(p)) list.push(p);
-        });
-        if (!list.length) {
-            const digits = raw.replace(/\D/g, '');
-            if (digits) list.push(digits);
-        }
-        const fallback = fallbackTrainNumber(number);
-        if (fallback) list.push(fallback);
-        return list;
+        const key = normalizeTrainKey(number);
+        const parts = key.split('/');
+        if (parts.length === 3) return [key, parts.slice(0, 2).join('/')];
+        return key ? [key] : [];
     }
 
     function isOppositeSlashTrainNumber(targetNumber, candidateNumber) {
-        const tParts = extractUniqueTrainPartNumbers(targetNumber);
-        const cParts = extractUniqueTrainPartNumbers(candidateNumber);
-        if (tParts.length < 2 || cParts.length < 2) return false;
-        return tParts[0] !== cParts[0] && tParts[0] === cParts[1] && tParts[1] === cParts[0];
+        return Boolean(candidateNumber) && !matchesTrainNumber(targetNumber, candidateNumber);
     }
 
     function collectThreadsFromBundle(bundle, number) {
@@ -484,7 +467,7 @@
             });
         }
         const candidates = trainNumberCandidates(number);
-        const partKeys = extractUniqueTrainPartNumbers(number).map(String);
+        const partKeys = extractUniqueTrainPartNumbers(number);
         const seen = new Set();
         const result = [];
         const tryPush = (entry) => {
@@ -499,21 +482,19 @@
             seen.add(dedupeKey);
             result.push({ ...entry });
         };
-        const fallback = fallbackTrainNumber(number);
         candidates.forEach((c) => {
-            if (c === fallback && result.length) return;
             (bundle._byNumListCache.get(String(c)) || []).forEach(tryPush);
         });
         partKeys.forEach((p) => {
             (bundle._byNumListCache.get(p) || []).forEach(tryPush);
         });
-        return result;
+        const exact = result.filter(item => normalizeTrainKey(item.trainNumber || item.number) === candidates[0]);
+        return exact.length ? exact : result;
     }
 
     function pickThreadFromBundle(bundle, number, voyageCode) {
         if (!isStopsBundleV1(bundle)) return null;
         const byId = bundle.threadsByScheduleId || bundle.byScheduleId || {};
-        const byNum = bundle.threadsByTrainNumber || bundle.trains || {};
         const code = String(voyageCode || '').trim();
         if (code && byId[code]) {
             const hit = byId[code];
@@ -521,33 +502,11 @@
                 return { ...hit };
             }
         }
-        const candidates = trainNumberCandidates(number);
-        for (const num of candidates) {
-            if (num && num !== fallbackTrainNumber(number) && byNum[num]) {
-                const rawEntry = byNum[num];
-                const hit = Array.isArray(rawEntry) ? rawEntry[0] : rawEntry;
-                if (hit && !isOppositeSlashTrainNumber(number, hit?.trainNumber || hit?.number || num)) {
-                    return { ...hit };
-                }
-            }
-        }
-        // Fallback: если в бандле ключ со слэшем (напр. 6848/6847), а ищем часть (6847)
-        const partSet = new Set(extractUniqueTrainPartNumbers(number));
-        if (partSet.size) {
-            for (const [key, val] of Object.entries(byNum)) {
-                if (!key || !key.includes('/')) continue;
-                if (isOppositeSlashTrainNumber(number, key) || isOppositeSlashTrainNumber(number, val?.trainNumber || val?.number)) {
-                    continue;
-                }
-                const keyParts = extractUniqueTrainPartNumbers(key);
-                if (keyParts.some((p) => partSet.has(p))) {
-                    return { ...val };
-                }
-            }
-        }
-        const fallbackEntry = byNum[fallbackTrainNumber(number)];
-        const fallbackHit = Array.isArray(fallbackEntry) ? fallbackEntry[0] : fallbackEntry;
-        return fallbackHit ? { ...fallbackHit } : null;
+        if (code && bundle.source === 'yandex') return null;
+        const matches = collectThreadsFromBundle(bundle, number);
+        const exact = matches.filter(item => normalizeTrainKey(item.trainNumber || item.number) === normalizeTrainKey(number));
+        const pool = exact.length ? exact : matches;
+        return pool.length === 1 ? pool[0] : null;
     }
 
     function todayIsoLocal() {
@@ -679,18 +638,12 @@
         const api = apiBaseUrl();
         const depot = activeDepotId();
         const apiUrl = api
-            ? `${api}/api/stops_bundle?date=${encodeURIComponent(day)}&branch=${encodeURIComponent(depot)}${fresh ? `&t=${Date.now()}` : ''}`
+            ? `${api}/api/stops_bundle?date=${encodeURIComponent(day)}&branch=${encodeURIComponent(["mned", "mcd4"].includes(depot) ? "mked" : depot)}${fresh ? `&t=${Date.now()}` : ''}`
             : '';
         const remoteUrl = remoteStorageEnabled() ? s3Url(`${path}${bust}`) : '';
 
-        if (isLocalDevHost()) {
-            add(`./${path}${bust}`);
-            add(apiUrl);
-            add(remoteUrl);
-        } else {
-            add(remoteUrl);
-            add(apiUrl);
-        }
+        add(remoteUrl);
+        add(apiUrl);
         return urls;
     }
 
@@ -735,7 +688,8 @@
                     });
                     assertScope(scope);
                     const oldBundle = options.oldBundle || dayBundleMem[key];
-                    const contentChanged = String(oldBundle?.updatedAt || oldBundle?.updated_at || '')
+                    const contentChanged = oldBundle?.source !== payload.source
+                        || String(oldBundle?.updatedAt || oldBundle?.updated_at || '')
                         !== String(payload.updatedAt || payload.updated_at || '');
                     applyStopsBundleToCaches(key, payload, contentChanged);
                     void idbPutJson(`bundle:${key}`, dayBundleMem[key], scope);
@@ -854,7 +808,7 @@
         const first = Number(index) === 0;
         const last = Number(total) > 1 && Number(index) === Number(total) - 1;
         if (first || last) return false;
-        return !String(stop.arr || '').trim() && !String(stop.dep || '').trim();
+        return !String(stop.arr || stop.arrival || '').trim() && !String(stop.dep || stop.departure || '').trim();
     }
 
     function mapBoardTrain(train, date, direction) {
@@ -910,6 +864,7 @@
                 station: {
                     title,
                     code: String(stop?.nnst || stop?.stationId || ''),
+                    ...(stop?.esr ? { esr: String(stop.esr) } : {}),
                 },
                 arrival: expanded.arr || null,
                 departure: expanded.dep || null,
@@ -1222,10 +1177,9 @@
         const scope = prepareScope();
         const profile = boardProfileState();
         const relPath = scheduleObjectPath(date);
-        // Keep the protected cache key available when the transport is offline.
         const url = global.DaCrewApi?.useCrewDataMirror?.()
-            ? global.DaCrewApi.dataMirrorUrlForRel(relPath)
-            : remoteStorageEnabled() ? s3Url(relPath) : isLocalDevHost() ? `./${relPath}` : '';
+                ? global.DaCrewApi.dataMirrorUrlForRel(relPath)
+                : remoteStorageEnabled() ? s3Url(relPath) : '';
         if (!url || !scope) {
             global.DaClientDiag?.reportBoardPreflight?.('preflight', profile,
                 profile === 'denied' ? 'denied' : profile === 'ready' ? 'allowed' : 'unknown');
@@ -1268,6 +1222,10 @@
                     offlineLabel: 'Открыть офлайн',
                 }, loadBoard)
                 : await loadBoard();
+            if (payload.source === 'yandex' && payload.updatedAt && dayBundleMem[date]?.updatedAt !== payload.updatedAt) {
+                delete dayBundleMem[date];
+                clearTrainStopsMemForDay(date);
+            }
             return toSchedule(payload);
         } catch (error) {
             assertScope(scope);
@@ -1414,6 +1372,10 @@
         const candidates = trainNumberCandidates(trainNumber);
         if (!day || !candidates.length) return null;
         const cleanUid = String(uid || '').trim();
+        if (dayBundleMem[day]?.source === 'yandex') {
+            const trip = pickThreadFromBundle(dayBundleMem[day], trainNumber, cleanUid);
+            return trip && stopPayloadMatchesDate(trip, day) ? threadFromPayload(trip, trainNumber, day) : null;
+        }
         if (cleanUid && isStopsBundleV1(dayBundleMem[day])) {
             const byId = dayBundleMem[day].threadsByScheduleId || dayBundleMem[day].byScheduleId || {};
             const direct = byId[cleanUid];
@@ -1470,7 +1432,7 @@
         if (!day) return null;
         const { number, uid } = threadLookupKeys(trainData);
         const byNumber = lookupStopsByTrain(day, number, uid);
-        if (byNumber) return byNumber;
+        if (byNumber || dayBundleMem[day]?.source === 'yandex') return byNumber;
         const mem = trainStopsMem[trainStopsKey(day, number)];
         if (mem && stopPayloadMatchesDate(mem, day)) return threadFromPayload(mem, number, date);
         return null;
@@ -1530,6 +1492,9 @@
         const num = normalizeTrainKey(number);
         const candidates = trainNumberCandidates(number);
 
+        if (!fresh && isStopsBundleV1(dayBundleMem[day]) && dayBundleMem[day].source === 'yandex') {
+            return pickThreadFromBundle(dayBundleMem[day], number, uid);
+        }
         if (trainStopsMem[key] && !fresh) {
             if (stopsPayloadHasMiddleClocks(trainStopsMem[key])) {
                 return trainStopsMem[key];
@@ -1695,10 +1660,12 @@
         lookupThreadSync,
         lookupStopsByTrain,
         lookupAllStopsByTrain,
-        fallbackTrainNumber,
+        matchesTrainNumber,
+        hasYandexSchedule: day => Boolean(prepareScope() && dayBundleMem[day]?.source === 'yandex'),
         loadTrainStops,
         dayStopsBundleAvailable,
         isDayStopsBundleUnavailable,
+        hasDayStopsBundle: (day) => Boolean(prepareScope() && isStopsBundleV1(dayBundleMem[day])),
         getStopsFailure: (day) => prepareScope() ? stopsFailures[day] : undefined,
         stopsPayloadHasMiddleClocks,
         hydrateDayStopsCacheOnly,
