@@ -631,20 +631,8 @@
         const path = stopsBundleObjectPath(day);
         if (!path) return [];
         const bust = fresh ? `?t=${Date.now()}` : '';
-        const urls = [];
-        const add = (u) => {
-            if (u && !urls.includes(u)) urls.push(u);
-        };
-        const api = apiBaseUrl();
-        const depot = activeDepotId();
-        const apiUrl = api
-            ? `${api}/api/stops_bundle?date=${encodeURIComponent(day)}&branch=${encodeURIComponent(["mned", "mcd4"].includes(depot) ? "mked" : depot)}${fresh ? `&t=${Date.now()}` : ''}`
-            : '';
-        const remoteUrl = remoteStorageEnabled() ? s3Url(`${path}${bust}`) : '';
-
-        add(remoteUrl);
-        add(apiUrl);
-        return urls;
+        const url = s3Url(`${path}${bust}`);
+        return url ? [url] : [];
     }
 
     function fetchDayStopsBundleFromNetwork(key, options = {}) {

@@ -190,12 +190,6 @@
         margin: 0 !important;
     }
 
-    #screen-schedule .route-header-card .header-top-row {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-        align-items: start;
-        gap: 6px;
-    }
 
     #screen-schedule .route-header-card .date-controls {
         flex: 0 0 auto;

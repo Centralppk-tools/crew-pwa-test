@@ -1643,7 +1643,6 @@
     to { transform: rotate(360deg); }
 }
 
-#screen-schedule .header-top-row,
 #screen-schedule .route-header-top {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);

@@ -10,7 +10,7 @@
     }
 
     function useDirectS3() {
-        return Boolean(s3Base()) && cfg().useDirectS3 === true;
+        return false;
     }
 
     function canFetchProtectedCatalogs() {
@@ -110,33 +110,14 @@
     }
 
     function urlsFor(localPath) {
-        const raw = String(localPath || '').trim();
-        const depotScoped = isDepotScopedCatalog(raw);
-        const rel = depotScoped ? depotRelPath(raw) : raw;
-        const localRel = depotScoped && activeDepotId() === 'yaroslavl' && normalizeRelPath(raw) === 'data/spr.json'
-            ? raw
-            : rel;
-        const urls = [];
-        const crewUrl = crewDataUrlForRel(rel);
-        if (crewUrl) urls.push(crewUrl);
-        if (useDirectS3() && !useCrewDataMirror()) {
-            urls.push(s3UrlForRel(rel));
-        }
-        if (!urls.length && isLocalDevHost()) {
-            const local = localRel.startsWith('./') || localRel.startsWith('/') ? localRel : `./${localRel}`;
-            urls.push(local);
-        }
-        return urls.filter((u) => !isRootDepotConfigCandidate(u));
+        const url = crewDataUrlForRel(normalizeRelPath(localPath));
+        return url ? [url] : [];
     }
 
     function resolveAssetUrl(relOrAbs) {
         const raw = String(relOrAbs || '').trim();
         if (!raw || /^https?:\/\//i.test(raw)) return raw;
-        const rel = raw.replace(/^\.\//, '');
-        const crewUrl = crewDataUrlForRel(rel);
-        if (crewUrl) return crewUrl;
-        if (useDirectS3() && !useCrewDataMirror()) return s3UrlForRel(rel);
-        return raw.startsWith('./') ? raw : `./${rel}`;
+        return crewDataUrlForRel(normalizeRelPath(raw));
     }
 
     function resolveFetchCacheMode(url, options = {}) {
@@ -221,7 +202,7 @@
     }
 
     async function fetchJson(localPath, options = {}) {
-        if (options.requireAuth !== false && !isLocalDevHost() && !canFetchProtectedCatalogs() && !useDirectS3()) {
+        if (!canFetchProtectedCatalogs()) {
             const err = new Error('auth_required');
             err.code = 'auth_required';
             throw err;
