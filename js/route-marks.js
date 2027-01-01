@@ -73,7 +73,7 @@
     }
 
     function extractConsistLabel(text) {
-        const m1 = text.match(/состав\s+(\d{1,3})\s*(м|мар)\.?(?=\s|$|[,.;])/i);
+        const m1 = text.match(/состав\s+(\d{1,3})\s*(м|марш?)\.?(?=\s|$|[,.;])/i);
         if (m1) {
             const num = m1[1];
             const unit = m1[2].toLowerCase().startsWith('мар') ? ' мар.' : 'м';
@@ -220,7 +220,7 @@
         )?.[1]?.trim();
         const station = passengerDestination || extractStationLabel(restored);
         const boundary = restored.match(/^(до|из)\s+(?:ст\.?\s+)?([а-яёa-z][а-яёa-z0-9.\-\s]*)$/i);
-        if (boundary && !/^(?:депо|парка|отстоя|тупиков)$/i.test(boundary[2])) {
+        if (boundary && !consist && !/^(?:депо|парка|отстоя|тупиков)$/i.test(boundary[2])) {
             return {
                 kind: 'work-boundary',
                 side: boundary[1].toLowerCase() === 'до' ? 'end' : 'start',

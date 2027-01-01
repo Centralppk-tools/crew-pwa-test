@@ -1,7 +1,7 @@
-window.APP_BUILD_ID = '6.2.9-b1798802744615-99e6ae6b';
+window.APP_BUILD_ID = '6.2.9-b1798811016236-6eea0b5b';
 
 window.APP_CONFIG = {
-    APP_BUILD_ID: '6.2.9-b1798802744615-99e6ae6b',
+    APP_BUILD_ID: '6.2.9-b1798811016236-6eea0b5b',
     yandexProxy: '',
     yandexClientToken: '',
     webPushVapidPublicKey: 'BAPWYGUxo-sOl6osknXeMQy3J7YEutFIey-S9fNc1fFgMa7CSe-waVrXeFLVDv4uvbErUDYaRVjDxZ9GDeRvH8o',
