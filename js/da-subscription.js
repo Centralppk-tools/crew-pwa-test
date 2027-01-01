@@ -480,12 +480,18 @@
             if (titleEl) {
                 const offeredDays = user?.subscription_ui?.daysLeft;
                 titleEl.textContent = offeredDays === 30
-                    ? 'Активируйте 30 дней бесплатно'
+                    ? (user?.depot_id === 'mcd4'
+                        ? 'Новогодний подарок — 30 дней бесплатно!'
+                        : 'Активируйте 30 дней бесплатно')
                     : offeredDays === 21 || (ref && user?.depot_id !== 'mked')
                         ? 'Активируйте 21 день бесплатно'
                         : 'Активируйте 14 дней бесплатно';
             }
-            if (leadEl) leadEl.textContent = ACTIVATE_LEAD;
+            if (leadEl) leadEl.textContent =
+                user?.depot_id === 'mcd4' &&
+                user?.subscription_ui?.daysLeft === 30
+                    ? 'В честь Нового года и подключения МЦД-4 дарю месяц бесплатного доступа к DigiPom. ' + ACTIVATE_LEAD
+                    : ACTIVATE_LEAD;
             const trustGate = document.getElementById('subActivateTrustText');
             if (trustGate) trustGate.textContent = TRUST_GATE_TEXT;
             syncReceiptEmailUi('subActivate');
